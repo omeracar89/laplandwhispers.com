@@ -135,7 +135,7 @@ DOCK = '''<div class="dock" style="visibility: {{ dock.vis }}; opacity: {{ dock.
 FOOTER = '''<footer style="z-index: @Z@; background: var(--pine); padding: 30px var(--pad) 46px; border-top: 1px solid ''' + LINE + '''; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 36px; font-size: 13px; color: #a9adb3">
 <span style="margin-inline-end: auto; padding: 8px 0">''' + lockup('12px', '#f4f5f6') + '''</span>
 <span>Kilpisjärvi and Inari, Finnish Lapland</span>
-<a href="mailto:bookings@laplandwhispers.com" style="padding: 12px 0">bookings@laplandwhispers.com</a>
+<a href="mailto:service@laplandwhispers.com" style="padding: 12px 0">service@laplandwhispers.com</a>
 <a href="https://www.instagram.com/laplandwhispers" style="padding: 12px 0">Instagram</a>
 <a href="''' + LIVE + '''" style="padding: 12px 0">Live stream</a>
 </footer>
@@ -358,7 +358,7 @@ home += '''
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: var(--voice); font-weight: 300; font-size: clamp(32px, 3.4vw, 50px); line-height: 1.05; letter-spacing: -0.014em">Request your dates</h2>
 <p style="margin: 0; max-width: 38ch; ''' + BODY + '''">Tell us when you would like to come and who is travelling. We reply personally with availability and a price for your dates.</p>
-<p style="margin: 0; font-size: 13.5px; line-height: 1.5; color: #a9adb3">Or write to <a href="mailto:bookings@laplandwhispers.com" style="color: #f4f5f6">bookings@laplandwhispers.com</a></p>
+<p style="margin: 0; font-size: 13.5px; line-height: 1.5; color: #a9adb3">Or write to <a href="mailto:service@laplandwhispers.com" style="color: #f4f5f6">service@laplandwhispers.com</a></p>
 </div>
 <form style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); align-content: start; gap: 24px 28px">
 ''' + field('f-name', 'Name', 'text', 'name') + '\n' + field('f-email', 'Email', 'email', 'email') + '\n' + field('f-house', 'House', options=['Kilpisjärvi', 'Inari, by arrangement']) + '\n' + field('f-guests', 'Guests', options=['2', '3', '4', '5', '6']) + '\n' + field('f-dates', 'Preferred dates') + '\n' + field('f-country', 'Country', 'text', 'country-name') + '\n' + SEND.replace('@TEXT@', 'Send request') + '''
@@ -532,7 +532,7 @@ inari += '''
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: var(--voice); font-weight: 300; font-size: clamp(32px, 3.4vw, 50px); line-height: 1.05; letter-spacing: -0.014em">Propose a project</h2>
 <p style="margin: 0; max-width: 38ch; ''' + BODY + '''">Tell us what you would do here, when, and with how many people. We read every proposal ourselves and answer personally.</p>
-<p style="margin: 0; font-size: 13.5px; line-height: 1.5; color: #a9adb3">Or write to <a href="mailto:bookings@laplandwhispers.com" style="color: #f4f5f6">bookings@laplandwhispers.com</a></p>
+<p style="margin: 0; font-size: 13.5px; line-height: 1.5; color: #a9adb3">Or write to <a href="mailto:service@laplandwhispers.com" style="color: #f4f5f6">service@laplandwhispers.com</a></p>
 </div>
 <form style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); align-content: start; gap: 24px 28px">
 ''' + field('a-name', 'Name', 'text', 'name') + '\n' + field('a-email', 'Email', 'email', 'email') + '\n' + field('a-when', 'When') + '\n' + field('a-people', 'How many people') + '\n' + field('a-what', 'What do you have in mind?', 'area', wide=True) + '\n' + SEND.replace('@TEXT@', 'Send proposal') + '''

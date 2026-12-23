@@ -7,7 +7,7 @@ None = jätetään ennalleen kaikilla kielillä.
 ORDER = ('fi', 'ja', 'zh', 'ko', 'ar')
 
 KEEP = {'Lapland Whispers', 'Lapland', 'Whispers', 'Kilpisjärvi', 'Inari', 'Live', 'Instagram', 'EN',
-        'bookings@laplandwhispers.com', '2', '3', '4', '5', '6'}
+        'service@laplandwhispers.com', '2', '3', '4', '5', '6'}
 
 T = {
     # ------------------------------------------------------------ titles and descriptions
