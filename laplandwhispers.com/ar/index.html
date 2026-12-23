@@ -90,7 +90,7 @@ select option{color:#0a0f16}
 <div id="top" class="reel" style="width: 100%; background: var(--ground); color: #f4f5f6">
 
 <!-- FILM -->
-<section class="fr" aria-label="الفيلم" style="z-index: 14">
+<section class="fr" aria-label="الفيلم" style="z-index: 15">
 <video data-film="1" src="/assets/film-loop.mp4" data-full="/assets/film.mp4" poster="/assets/poster.webp" preload="metadata" muted loop autoplay playsinline aria-label="فيلم Lapland Whispers: جبل سانا وأقصى شمال لابلاند على مدار عام." style="object-fit: cover; background: #000000"></video>
 
 <header style="position: absolute; z-index: 3; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px clamp(12px, 2.4vw, 34px); padding: 14px var(--pad) 72px; background: linear-gradient(to bottom, rgba(6,10,16,0.66) 0%, rgba(6,10,16,0.5) 45%, rgba(6,10,16,0) 100%); color: #ffffff; text-shadow: 0 0 18px rgba(6,10,16,0.6)">
@@ -98,7 +98,7 @@ select option{color:#0a0f16}
 <nav class="wide" aria-label="الأقسام" style="flex-wrap: wrap; gap: 0 30px; font-size: 13.5px; letter-spacing: 0.02em">
 <a href="#house" style="padding: 13px 0; text-decoration: none">Kilpisjärvi</a>
 <a href="/ar/inari/" style="padding: 13px 0; text-decoration: none">Inari</a>
-<a href="https://www.youtube.com/@laplandwhispers/live" style="padding: 13px 0; text-decoration: none">Live</a>
+<a href="#live" style="padding: 13px 0; text-decoration: none">Live</a>
 </nav>
 <details class="hd-lang">
 <summary aria-label="اللغة: العربية">
@@ -122,13 +122,27 @@ select option{color:#0a0f16}
 <p style="margin: 0; max-width: 46ch; font-family: var(--voice); font-size: clamp(17px, 1.45vw, 21px); line-height: 1.5; color: rgba(255,255,255,0.92)">منزلان خاصان في أقصى شمال فنلندا.</p>
 </div>
 <div style="flex: 0 1 250px; display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding-bottom: 4px">
-<button type="button" class="btn" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; min-height: 44px; padding: 0 22px; border: 1px solid rgba(244,245,246,0.62); border-radius: 0; background: transparent; color: #f4f5f6; cursor: pointer; font-family: var(--facts); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-decoration: none">
+<a class="btn btn-solid" href="#live" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; min-height: 44px; padding: 0 22px; border: 1px solid rgba(244,245,246,0.62); border-radius: 0; background: transparent; color: #f4f5f6; cursor: pointer; font-family: var(--facts); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-decoration: none; width: 100%; background: #f4f5f6; color: #0a0f16; border-color: #f4f5f6; text-shadow: none"><span class="dot" data-live hidden aria-hidden="true"></span>شاهد البث المباشر من المنزل</a>
+<button type="button" class="btn" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; min-height: 44px; padding: 0 22px; border: 1px solid rgba(244,245,246,0.62); border-radius: 0; background: transparent; color: #f4f5f6; cursor: pointer; font-family: var(--facts); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-decoration: none; width: 100%">
 <svg aria-hidden="true" width="9" height="11" viewBox="0 0 9 11" fill="currentColor" style="flex: none"><path d="M0 0l9 5.5-9 5.5z"></path></svg>شاهد الفيلم بالصوت</button>
 <p style="margin: 0; font-size: 13px; line-height: 1.5; color: rgba(255,255,255,0.86)">لابلاند على مدار عام. دقيقتان وثانيتان.</p>
 </div>
 </div>
 
 
+</section>
+
+<!-- LIVE CAMERA: js/site.js fills in what /api/live reports. Without it the page links to YouTube. -->
+<section id="live" style="z-index: 14; background: var(--pine); padding: clamp(72px, 8vw, 132px) var(--pad) 0">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 64px; max-width: 1360px; margin: 0 auto clamp(28px, 3vw, 44px)">
+<h2 style="margin: 0; font-family: var(--voice); font-weight: 250; font-size: clamp(38px, 5vw, 76px); line-height: 1.02; letter-spacing: -0.022em">مباشرة من المنزل</h2>
+<p style="margin: 0; max-width: 23em; font-family: var(--voice); font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: #d5d8dc">كاميرا في الفناء الأمامي لمنزلنا في كيلبيسيارفي، موجّهة نحو البحيرة والسماء المفتوحة.</p>
+</div>
+<div class="live" role="group" aria-label="الكاميرا المباشرة في كيلبيسيارفي">
+<img src="/assets/live.webp" width="1771" height="996" decoding="async" alt="المنزل ليلًا مضاء من الداخل، وفوقه الشفق القطبي والنجوم">
+<p class="live-now" data-live hidden><span class="dot" aria-hidden="true"></span><span>مباشر الآن</span><span class="live-clock">Kilpisjärvi</span></p>
+<a class="btn btn-solid live-go" href="https://www.youtube.com/@laplandwhispers/live" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; min-height: 44px; padding: 0 22px; border: 1px solid rgba(244,245,246,0.62); border-radius: 0; background: transparent; color: #f4f5f6; cursor: pointer; font-family: var(--facts); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-decoration: none; background: #f4f5f6; color: #0a0f16; border-color: #f4f5f6"><svg aria-hidden="true" width="9" height="11" viewBox="0 0 9 11" fill="currentColor" style="flex: none"><path d="M0 0l9 5.5-9 5.5z"></path></svg><span data-out>شاهد على YouTube</span><span data-here hidden>شغّل البث المباشر</span></a>
+</div>
 </section>
 
 <!-- THE QUESTION -->
@@ -180,7 +194,7 @@ select option{color:#0a0f16}
 <figure class="fr" style="z-index: 6">
 <picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_saana.webp"><img src="/assets/k_saana.webp" srcset="/assets/k_saana-1600.webp 1600w, /assets/k_saana.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="جبل سانا المغطى بالثلج في ضوء شتوي أزرق وقمته وردية، وأضواء القرية أسفله والمنزل في المقدمة بنافذة مضاءة" style="object-position: 50% 70%"></picture>
 <figcaption class="cap" style="padding: clamp(80px, 8vw, 120px) var(--pad) clamp(24px, 2.6vw, 38px); background: linear-gradient(to top, rgba(6,10,16,0.72) 0%, rgba(6,10,16,0.34) 50%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 48px">
-<a href="https://www.youtube.com/@laplandwhispers/live" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 9px; padding: 10px 0; font-size: 14px; font-weight: 500; color: #ffffff"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e8782a"></span>شاهد سماء الليلة مباشرة من المنزل</a>
+<a href="#live" style="align-self: flex-start; display: inline-flex; align-items: center; gap: 9px; padding: 10px 0; font-size: 14px; font-weight: 500; color: #ffffff"><span aria-hidden="true" style="flex: none; width: 8px; height: 8px; border-radius: 50%; background: #e8782a"></span>شاهد سماء الليلة مباشرة من المنزل</a>
 </figcaption>
 </figure>
 

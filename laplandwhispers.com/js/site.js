@@ -70,6 +70,34 @@
     film.addEventListener('ended', function () { if (stage.classList.contains('sounding')) quiet(); });
   }
 
+  // Live camera: ask our own server whether it is on air. YouTube loads only when the visitor presses play.
+  var live = document.querySelector('.live');
+  if (live && window.fetch) {
+    fetch('/api/live').then(function (r) { return r.ok ? r.json() : {}; }).then(function (s) {
+      if (!s.live) return;
+      Array.prototype.forEach.call(document.querySelectorAll('[data-live]'), function (el) { el.hidden = false; });
+      var clock = live.querySelector('.live-clock'), place = clock.textContent;
+      var tick = function () {
+        try { clock.textContent = place + ' ' + new Intl.DateTimeFormat(lang === 'ar' ? 'ar-u-nu-latn' : lang, { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Europe/Helsinki' }).format(new Date()); } catch (e) {}
+      };
+      tick(); setInterval(tick, 15000);
+      if (!s.embed || !/^[\w-]{11}$/.test(s.id)) return;
+      var go = live.querySelector('.live-go');
+      go.querySelector('[data-out]').hidden = true; go.querySelector('[data-here]').hidden = false;
+      go.setAttribute('role', 'button');
+      go.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+        e.preventDefault();
+        var f = document.createElement('iframe');
+        f.title = live.getAttribute('aria-label');
+        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+        f.referrerPolicy = 'strict-origin-when-cross-origin';
+        f.src = 'https://www.youtube-nocookie.com/embed/' + s.id + '?autoplay=1&mute=1&playsinline=1&rel=0';
+        live.textContent = ''; live.appendChild(f); f.focus();
+      });
+    }).catch(function () {});
+  }
+
   // Keyboard focus inside the layered frames: bring the frame fully into view.
   document.addEventListener('focusin', function (e) {
     var t = e.target; if (!t || !t.closest || !t.matches || !t.matches(':focus-visible')) return;

@@ -34,3 +34,13 @@ dt{flex:none;white-space:nowrap}
 /* Captions moved to the top where the subject of the photograph sits at the bottom. */
 .cap-top{top:0;bottom:auto}
 @media (max-width:720px) and (max-aspect-ratio:5/6){.cap-top-m{top:0;bottom:auto;padding-top:26px!important;background:none!important}}
+
+/* Live camera on the front page. */
+.dot{flex:none;width:9px;height:9px;border-radius:50%;background:#e8782a}
+.dot[hidden],.live [hidden]{display:none!important}
+.live{position:relative;max-width:min(1360px,150vh);margin:0 auto;aspect-ratio:16/9;overflow:hidden;background:#05080c;color:#fff}
+.live img,.live iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;object-fit:cover}
+.live-now{position:absolute;top:clamp(12px,1.8vw,26px);inset-inline-start:clamp(14px,2vw,30px);margin:0;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;text-shadow:0 0 12px rgba(6,10,16,.8)}
+.live-clock{margin-inline-start:8px;font-weight:400;font-variant-numeric:tabular-nums}
+.live-go{position:absolute!important;bottom:clamp(14px,2vw,30px);inset-inline-start:clamp(14px,2vw,30px)}
+.live-go::after{content:"";position:absolute;inset:-100vmax}
