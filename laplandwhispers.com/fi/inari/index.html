@@ -32,7 +32,7 @@
 @font-face{font-family:'Albert Sans';src:url('/fonts/albert-sans-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Albert Sans';src:url('/fonts/albert-sans-latin-ext-wght-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
-:root{color-scheme:dark;--voice:'Newsreader','Hiragino Mincho ProN','Songti SC','AppleMyungjo','Geeza Pro',Georgia,serif;--facts:'Albert Sans','Hiragino Sans','PingFang SC','Apple SD Gothic Neo','Geeza Pro',system-ui,sans-serif;--pad:clamp(20px,4.5vw,64px);--ground:#0a0f16;--pine:#123026;--glow:#e7b98b;--frame:max(min(55vw,100vh),34vw)}
+:root{color-scheme:dark;--voice:'Newsreader','Hiragino Mincho ProN','Songti SC','AppleMyungjo','Geeza Pro',Georgia,serif;--facts:'Albert Sans','Hiragino Sans','PingFang SC','Apple SD Gothic Neo','Geeza Pro',system-ui,sans-serif;--pad:clamp(20px,4.5vw,64px);--ground:#0a0f16;--pine:#123026;--glow:#e7b98b;--frame:max(min(62vw,100vh),34vw)}
 @media (max-width:1100px){:root{--frame:max(min(75vw,100vh),34vw)}}
 @media (max-width:720px) and (max-aspect-ratio:5/6){:root{--frame:min(160vw,92vh)}}
 @supports (height:1svh){@media (max-width:720px) and (max-aspect-ratio:5/6){:root{--frame:min(160vw,92svh)}}}
@@ -89,7 +89,7 @@ select option{color:#0a0f16}
 <div id="top" class="reel" style="width: 100%; background: var(--ground); color: #f4f5f6">
 
 <!-- ARRIVAL -->
-<section class="fr" aria-label="Inari" style="z-index: 16">
+<section class="fr" aria-label="Inari" style="z-index: 10">
 <picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_drone_m.webp"><img src="/assets/i_drone_d.webp" srcset="/assets/i_drone_d-1600.webp 1600w, /assets/i_drone_d.webp 3200w" sizes="100vw" fetchpriority="high" alt="Ilmakuva hämärässä: valaistu A-talo ja saunamökki yksin lumisessa metsässä, savu nousee piipusta" style="object-position: 50% 100%"></picture>
 <header style="position: absolute; z-index: 3; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px clamp(12px, 2.4vw, 34px); padding: 14px var(--pad) 72px; background: linear-gradient(to bottom, rgba(6,10,16,0.66) 0%, rgba(6,10,16,0.5) 45%, rgba(6,10,16,0) 100%); color: #ffffff; text-shadow: 0 0 18px rgba(6,10,16,0.6)">
 <a href="/fi/" aria-label="Lapland Whispers" style="margin-inline-end: auto; padding: 8px 0; text-decoration: none"><span style="display: flex; flex-direction: column; align-items: center; font-family: var(--facts); font-size: 12px; font-weight: 500; line-height: 1.6; letter-spacing: 0.46em; text-transform: uppercase; color: #ffffff"><span style="margin-inline-end: -0.46em">Lapland</span><span style="margin-inline-end: -0.46em">Whispers</span></span></a>
@@ -119,125 +119,52 @@ select option{color:#0a0f16}
 <span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Toinen talo</span>
 <h1 style="margin: 0; font-family: var(--voice); font-weight: 250; font-size: clamp(64px, 8.2vw, 124px); line-height: 0.92; letter-spacing: -0.03em">Inari</h1>
 </div>
-<p style="margin: 0; flex: 0 1 430px; padding-bottom: 8px; font-family: var(--voice); font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: rgba(255,255,255,0.94)">A-talo sähköverkon ulkopuolella, yksin vanhassa metsässä järven rannalla. Ei naapureita, ei verkkovirtaa, ei tietä talvella.</p>
+<p style="margin: 0; flex: 0 1 430px; padding-bottom: 8px; font-family: var(--voice); font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: rgba(255,255,255,0.94)">A-talo vanhassa metsässä järven rannalla, sähköverkon ulkopuolella.</p>
 </div>
 </section>
 
 <!-- WHAT IT IS -->
-<section style="z-index: 15; background: var(--pine); padding: clamp(72px, 7vw, 104px) var(--pad) clamp(64px, 6vw, 88px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px clamp(40px, 6vw, 96px)">
-<h2 style="margin: 0; flex: 3 1 420px; min-width: 0; max-width: 15em; font-family: var(--voice); font-weight: 250; font-size: clamp(34px, 4.4vw, 66px); line-height: 1.03; letter-spacing: -0.02em">Täällä päivän tekee itse: puita uuniin, aurinkoa paneeleihin, vettä kaivosta.</h2>
+<section style="z-index: 9; background: var(--pine); padding: clamp(96px, 11vw, 180px) var(--pad); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px clamp(40px, 6vw, 96px)">
+<h2 style="margin: 0; flex: 3 1 420px; min-width: 0; max-width: 15em; font-family: var(--voice); font-weight: 250; font-size: clamp(34px, 4.4vw, 66px); line-height: 1.03; letter-spacing: -0.02em">Puut uuniin, vesi kaivosta.</h2>
 <div style="flex: 2 1 320px; min-width: 0; max-width: 460px; display: flex; flex-direction: column; gap: 16px; padding-top: 10px">
-<p style="margin: 0; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">Mökki seisoo omalla rannallaan ilman naapureita ja verkkosähköä. Sitä ei vuokrata öiksi.</p>
-<p style="margin: 0; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">Joka vuosi otamme tänne kaksi tai kolme projektia: kuvauksia, työpajoja, pieniä retriittejä. Ihmisiä, joille hiljaisuus on osa työtä.</p>
+<p style="margin: 0; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">Otamme tänne vuosittain kaksi tai kolme projektia: kuvauksia, työpajoja ja pieniä retriittejä.</p>
 <a class="btn" href="#apply" style="align-self: flex-start; margin-top: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; min-height: 44px; padding: 0 22px; border: 1px solid rgba(244,245,246,0.62); border-radius: 0; background: transparent; color: #f4f5f6; cursor: pointer; font-family: var(--facts); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-decoration: none">Ehdota projektia</a>
 </div>
 </section>
 
-<figure class="fr" style="z-index: 14">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_living_m.webp"><img src="/assets/i_living_d.webp" srcset="/assets/i_living_d-1600.webp 1600w, /assets/i_living_d.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Olohuone päivänvalossa: vaaleat puuseinät, valkoinen sohva, lampaantaljatuoli ja korkeat ikkunat lumiseen maisemaan" style="object-position: 50% 58%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Sisällä</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Yksi iso huone oleskeluun ja ruoanlaittoon. Päivänvalo hoitaa loput.</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Olohuone.</span>
-</figcaption>
-</figure>
-<figure class="fr third" style="z-index: 13">
-<img src="/assets/i_stove.webp" loading="lazy" decoding="async" alt="Valkoinen puuhella tummanpunaisten laattojen edessä, vieressä polttopuita" style="object-position: 50% 50%">
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Lämpö</span>
-<span style="max-width: 19em; min-height: 3.6em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Puuhella lämmittää talon ja kypsentää illallisen.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Keittiö.</span>
-</figcaption>
-</figure>
-<figure class="fr third" style="z-index: 12">
-<img src="/assets/i_loft.webp" loading="lazy" decoding="async" alt="Sänky katon alla, edessä maisemaikkuna täynnä lumisia mäntyjä" style="object-position: 50% 50%">
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Uni</span>
-<span style="max-width: 19em; min-height: 3.6em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Parvella parivuode, erillisessä makuuhuoneessa toinen.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Katon alla.</span>
-</figcaption>
-</figure>
-<figure class="fr third" style="z-index: 11">
-<img src="/assets/i_sauna.webp" loading="lazy" decoding="async" alt="Tumma puusauna sisältä: kiukaassa palaa tuli, ikkunasta näkyy jäätynyt järvi" style="object-position: 50% 50%">
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Sauna</span>
-<span style="max-width: 19em; min-height: 3.6em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Saunalla on oma mökki rannassa, ja sen yläkerrassa nukkuu kaksi.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Saunamökki, näkymä järvelle.</span>
-</figcaption>
-</figure>
-<figure class="fr" style="z-index: 10">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_night_m.webp"><img src="/assets/i_night_d.webp" srcset="/assets/i_night_d-1600.webp 1600w, /assets/i_night_d.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Saunamökki yöllä huurteisten puiden keskellä, tuli hehkuu ikkunassa ja kipinöitä nousee piipusta" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Pimeän tultua</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Sauna lämpiää. Kaikki muu on metsää.</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Saunamökki.</span>
-</figcaption>
-</figure>
-
-<!-- THE YEAR OUTSIDE -->
-<figure class="fr" style="z-index: 9">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_moon_m.webp"><img src="/assets/i_moon.webp" srcset="/assets/i_moon-1600.webp 1600w, /assets/i_moon.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Keltainen täysikuu violetinsinisellä taivaalla lumisen metsän yllä" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Täysikuu</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Aurinko ei nouse. Kuu nousee.</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Inari. 3.1.2026.</span>
-</figcaption>
-</figure>
 <figure class="fr" style="z-index: 8">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_river_m.webp"><img src="/assets/i_river.webp" srcset="/assets/i_river-1600.webp 1600w, /assets/i_river.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Pieni joki sakeassa sumussa, mäntyjä rannalla ja kellertävää syyssaraa" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Syksy</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Sumua veden yllä, eikä tuulta.</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Joki ja mäntymetsää.</span>
-</figcaption>
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_living_m.webp"><img src="/assets/i_living_d.webp" srcset="/assets/i_living_d-1600.webp 1600w, /assets/i_living_d.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Olohuone päivänvalossa: vaaleat puuseinät, valkoinen sohva, lampaantaljatuoli ja korkeat ikkunat lumiseen maisemaan" style="object-position: 50% 50%"></picture>
 </figure>
 <figure class="fr half" style="z-index: 7">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_stream_m.webp"><img src="/assets/i_stream.webp" loading="lazy" decoding="async" alt="Paksu lumi puron päällä, keskellä sulaa vettä, auringonvaloa takana olevan metsän latvoissa" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(226,226,232,0.82) 0%, rgba(226,226,232,0.5) 45%, rgba(226,226,232,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--pine)">Talvi</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance; color: var(--pine)">Puro pysyy sulana lumen alla.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: var(--pine)">Aurinko puiden latvoissa.</span>
-</figcaption>
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_stove.webp"><img src="/assets/i_stove.webp" loading="lazy" decoding="async" alt="Valkoinen puuhella tummanpunaisten laattojen edessä, vieressä polttopuita" style="object-position: 50% 50%"></picture>
 </figure>
 <figure class="fr half" style="z-index: 6">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_pine_m.webp"><img src="/assets/i_pine.webp" loading="lazy" decoding="async" alt="Suuri mänty paksun lumen painamana vaaleaa taivasta vasten" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(240,238,234,0.82) 0%, rgba(240,238,234,0.5) 45%, rgba(240,238,234,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--pine)">Tykkylumi</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance; color: var(--pine)">Yksi mänty kantaa koko talvea.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: var(--pine)">Luminen mänty.</span>
-</figcaption>
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_loft.webp"><img src="/assets/i_loft.webp" loading="lazy" decoding="async" alt="Sänky katon alla, edessä maisemaikkuna täynnä lumisia mäntyjä" style="object-position: 50% 50%"></picture>
 </figure>
 <figure class="fr" style="z-index: 5">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_sled_m.webp"><img src="/assets/i_sled.webp" srcset="/assets/i_sled-1600.webp 1600w, /assets/i_sled.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Näkymä moottorikelkan ohjaustangon yli kuutamoiselle hangelle, edessä mäntyjä ja revontulia" style="object-position: 50% 60%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Matkalla</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Talvella tie on kelkkaura.</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Kuutamoinen hanki, revontulia.</span>
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_night_m.webp"><img src="/assets/i_night_d.webp" srcset="/assets/i_night_d-1600.webp 1600w, /assets/i_night_d.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Saunamökki yöllä huurteisten puiden keskellä, tuli hehkuu ikkunassa ja kipinöitä nousee piipusta" style="object-position: 50% 50%"></picture>
+<figcaption class="cap" style="padding: clamp(80px, 8vw, 120px) var(--pad) clamp(24px, 2.6vw, 38px); background: linear-gradient(to top, rgba(6,10,16,0.72) 0%, rgba(6,10,16,0.34) 50%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 48px">
+<span style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Sauna on lämpiämässä.</span>
 </figcaption>
 </figure>
-<figure class="fr half" style="z-index: 4">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_star_m.webp"><img src="/assets/i_star.webp" loading="lazy" decoding="async" alt="Huurteinen mänty tähtitaivaan ja vihreän revontulivyön alla, kuun valaisema hanki" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Keskitalvi</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Kuutamo, huurre ja vihreä taivas.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">26.12.2020.</span>
+<figure class="fr" style="z-index: 4">
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_river_m.webp"><img src="/assets/i_river.webp" srcset="/assets/i_river-1600.webp 1600w, /assets/i_river.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Pieni joki sakeassa sumussa, mäntyjä rannalla ja kellertävää syyssaraa" style="object-position: 50% 50%"></picture>
+<figcaption class="cap" style="padding: clamp(80px, 8vw, 120px) var(--pad) clamp(24px, 2.6vw, 38px); background: linear-gradient(to top, rgba(6,10,16,0.72) 0%, rgba(6,10,16,0.34) 50%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 48px">
+<span style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Syksy.</span>
 </figcaption>
 </figure>
-<figure class="fr half" style="z-index: 3">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_aframe_m.webp"><img src="/assets/i_aframe.webp" loading="lazy" decoding="async" alt="Valaistu A-talo pimeässä metsässä revontulivöiden alla" style="object-position: 50% 50%"></picture>
-<figcaption class="cap cap-top" style="padding: clamp(26px, 2.8vw, 40px) var(--pad) clamp(88px, 10vw, 150px); background: linear-gradient(to bottom, rgba(6,10,16,0.7) 0%, rgba(6,10,16,0.42) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Maaliskuu</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Ikkunoissa on valo. Taivaalla myös.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">4.3.2021.</span>
+<figure class="fr" style="z-index: 3">
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_moon_m.webp"><img src="/assets/i_moon.webp" srcset="/assets/i_moon-1600.webp 1600w, /assets/i_moon.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Keltainen täysikuu violetinsinisellä taivaalla lumisen metsän yllä" style="object-position: 50% 50%"></picture>
+<figcaption class="cap" style="padding: clamp(80px, 8vw, 120px) var(--pad) clamp(24px, 2.6vw, 38px); background: linear-gradient(to top, rgba(6,10,16,0.72) 0%, rgba(6,10,16,0.34) 50%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 48px">
+<span style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Tammikuun alku.</span>
 </figcaption>
 </figure>
 
 <!-- HONESTLY -->
-<section style="z-index: 2; background: var(--pine); padding: clamp(64px, 6.4vw, 92px) var(--pad) clamp(56px, 6vw, 84px)">
+<section style="z-index: 2; background: var(--pine); padding: clamp(96px, 11vw, 180px) var(--pad)">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 36px clamp(40px, 6vw, 96px)">
 <div style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Ennen kuin kysyt</h2>
-<p style="margin: 0; max-width: 20em; font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.1vw, 30px); line-height: 1.2; letter-spacing: -0.008em">Tämä talo vaatii jotain myös sinulta. Tiedä mitä, ennen kuin tulet.</p>
+<h2 style="margin: 0; font-family: var(--voice); font-weight: 300; font-size: clamp(32px, 3.4vw, 50px); line-height: 1.05; letter-spacing: -0.014em">Hyvä tietää</h2>
 </div>
 <dl style="flex: 3 1 460px; min-width: 0; margin: 0">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 11px 0; border-top: 1px solid rgba(244,245,246,0.26)"><dt style="font-size: 13.5px; color: #a9adb3">Lämpö</dt><dd style="margin: 0; text-align: end; text-wrap: balance; font-family: var(--voice); font-size: 19px">Puuhella. Sinä pidät tulen yllä.</dd></div>
@@ -250,7 +177,7 @@ select option{color:#0a0f16}
 <div id="apply" style="margin-top: clamp(52px, 5.4vw, 78px); border-top: 1px solid rgba(244,245,246,0.26); padding-top: clamp(40px, 4vw, 58px); display: flex; flex-wrap: wrap; gap: 36px clamp(40px, 6vw, 96px)">
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: var(--voice); font-weight: 300; font-size: clamp(32px, 3.4vw, 50px); line-height: 1.05; letter-spacing: -0.014em">Ehdota projektia</h2>
-<p style="margin: 0; max-width: 38ch; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">Kerro, mitä tekisit täällä, milloin ja kuinka monen kanssa. Luemme jokaisen ehdotuksen itse ja vastaamme henkilökohtaisesti.</p>
+<p style="margin: 0; max-width: 38ch; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">Kerro, mitä tekisit täällä, milloin ja kuinka monen kanssa.</p>
 <p style="margin: 0; font-size: 13.5px; line-height: 1.5; color: #a9adb3">Tai kirjoita osoitteeseen <a href="mailto:bookings@laplandwhispers.com" style="color: #f4f5f6">bookings@laplandwhispers.com</a></p>
 </div>
 <form data-enquiry="inari" method="post" action="/api/enquiry" novalidate style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); align-content: start; gap: 24px 28px">

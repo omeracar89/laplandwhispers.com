@@ -32,7 +32,7 @@
 @font-face{font-family:'Albert Sans';src:url('/fonts/albert-sans-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Albert Sans';src:url('/fonts/albert-sans-latin-ext-wght-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
-:root{color-scheme:dark;--voice:'Newsreader','Hiragino Mincho ProN','Songti SC','AppleMyungjo','Geeza Pro',Georgia,serif;--facts:'Albert Sans','Hiragino Sans','PingFang SC','Apple SD Gothic Neo','Geeza Pro',system-ui,sans-serif;--pad:clamp(20px,4.5vw,64px);--ground:#0a0f16;--pine:#123026;--glow:#e7b98b;--frame:max(min(55vw,100vh),34vw)}
+:root{color-scheme:dark;--voice:'Newsreader','Hiragino Mincho ProN','Songti SC','AppleMyungjo','Geeza Pro',Georgia,serif;--facts:'Albert Sans','Hiragino Sans','PingFang SC','Apple SD Gothic Neo','Geeza Pro',system-ui,sans-serif;--pad:clamp(20px,4.5vw,64px);--ground:#0a0f16;--pine:#123026;--glow:#e7b98b;--frame:max(min(62vw,100vh),34vw)}
 @media (max-width:1100px){:root{--frame:max(min(75vw,100vh),34vw)}}
 @media (max-width:720px) and (max-aspect-ratio:5/6){:root{--frame:min(160vw,92vh)}}
 @supports (height:1svh){@media (max-width:720px) and (max-aspect-ratio:5/6){:root{--frame:min(160vw,92svh)}}}
@@ -89,7 +89,7 @@ select option{color:#0a0f16}
 <div id="top" class="reel" style="width: 100%; background: var(--ground); color: #f4f5f6">
 
 <!-- ARRIVAL -->
-<section class="fr" aria-label="Inari" style="z-index: 16">
+<section class="fr" aria-label="Inari" style="z-index: 10">
 <picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_drone_m.webp"><img src="/assets/i_drone_d.webp" srcset="/assets/i_drone_d-1600.webp 1600w, /assets/i_drone_d.webp 3200w" sizes="100vw" fetchpriority="high" alt="黄昏航拍：积雪森林中独立的A字形木屋与桑拿小屋亮着灯，烟囱升起炊烟" style="object-position: 50% 100%"></picture>
 <header style="position: absolute; z-index: 3; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px clamp(12px, 2.4vw, 34px); padding: 14px var(--pad) 72px; background: linear-gradient(to bottom, rgba(6,10,16,0.66) 0%, rgba(6,10,16,0.5) 45%, rgba(6,10,16,0) 100%); color: #ffffff; text-shadow: 0 0 18px rgba(6,10,16,0.6)">
 <a href="/zh/" aria-label="Lapland Whispers" style="margin-inline-end: auto; padding: 8px 0; text-decoration: none"><span style="display: flex; flex-direction: column; align-items: center; font-family: var(--facts); font-size: 12px; font-weight: 500; line-height: 1.6; letter-spacing: 0.46em; text-transform: uppercase; color: #ffffff"><span style="margin-inline-end: -0.46em">Lapland</span><span style="margin-inline-end: -0.46em">Whispers</span></span></a>
@@ -119,125 +119,52 @@ select option{color:#0a0f16}
 <span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">第二座房子</span>
 <h1 style="margin: 0; font-family: var(--voice); font-weight: 250; font-size: clamp(64px, 8.2vw, 124px); line-height: 0.92; letter-spacing: -0.03em">伊纳里</h1>
 </div>
-<p style="margin: 0; flex: 0 1 430px; padding-bottom: 8px; font-family: var(--voice); font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: rgba(255,255,255,0.94)">古老森林中、湖岸边独自伫立的离网A字形木屋。没有邻居，没有电网，冬天也没有路。</p>
+<p style="margin: 0; flex: 0 1 430px; padding-bottom: 8px; font-family: var(--voice); font-size: clamp(18px, 1.45vw, 21px); line-height: 1.5; color: rgba(255,255,255,0.94)">古老森林中、湖畔的离网A字形木屋。</p>
 </div>
 </section>
 
 <!-- WHAT IT IS -->
-<section style="z-index: 15; background: var(--pine); padding: clamp(72px, 7vw, 104px) var(--pad) clamp(64px, 6vw, 88px); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px clamp(40px, 6vw, 96px)">
-<h2 style="margin: 0; flex: 3 1 420px; min-width: 0; max-width: 15em; font-family: var(--voice); font-weight: 250; font-size: clamp(34px, 4.4vw, 66px); line-height: 1.03; letter-spacing: -0.02em">在这里，一天由您亲手打造：炉中的柴，板上的阳光，井里的水。</h2>
+<section style="z-index: 9; background: var(--pine); padding: clamp(96px, 11vw, 180px) var(--pad); display: flex; flex-wrap: wrap; align-items: flex-start; gap: 32px clamp(40px, 6vw, 96px)">
+<h2 style="margin: 0; flex: 3 1 420px; min-width: 0; max-width: 15em; font-family: var(--voice); font-weight: 250; font-size: clamp(34px, 4.4vw, 66px); line-height: 1.03; letter-spacing: -0.02em">炉中添柴，井里打水。</h2>
 <div style="flex: 2 1 320px; min-width: 0; max-width: 460px; display: flex; flex-direction: column; gap: 16px; padding-top: 10px">
-<p style="margin: 0; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">木屋坐落在自己的湖岸上，没有邻居，也没有市电。它不按晚出租。</p>
-<p style="margin: 0; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">每年我们在这里接待两三个项目：拍摄、工作坊、小型静修。来的都是把寂静当作工作一部分的人。</p>
+<p style="margin: 0; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">我们每年在此接待两三个项目：拍摄、工作坊、小型静修。</p>
 <a class="btn" href="#apply" style="align-self: flex-start; margin-top: 8px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; box-sizing: border-box; min-height: 44px; padding: 0 22px; border: 1px solid rgba(244,245,246,0.62); border-radius: 0; background: transparent; color: #f4f5f6; cursor: pointer; font-family: var(--facts); font-size: 13px; font-weight: 500; letter-spacing: 0.04em; text-decoration: none">提出您的计划</a>
 </div>
 </section>
 
-<figure class="fr" style="z-index: 14">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_living_m.webp"><img src="/assets/i_living_d.webp" srcset="/assets/i_living_d-1600.webp 1600w, /assets/i_living_d.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="日光下的客厅：浅色木墙、白色沙发、羊皮椅，高窗外是雪" style="object-position: 50% 58%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">室内</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">起居与烹饪共用一间大屋，其余交给日光。</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">客厅。</span>
-</figcaption>
-</figure>
-<figure class="fr third" style="z-index: 13">
-<img src="/assets/i_stove.webp" loading="lazy" decoding="async" alt="深红色瓷砖前的白色柴火灶，旁边堆着木柴" style="object-position: 50% 50%">
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">供暖</span>
-<span style="max-width: 19em; min-height: 3.6em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">柴火炉既暖房子，也煮晚餐。</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">厨房。</span>
-</figcaption>
-</figure>
-<figure class="fr third" style="z-index: 12">
-<img src="/assets/i_loft.webp" loading="lazy" decoding="async" alt="屋顶下的床，正对满是雪松的观景窗" style="object-position: 50% 50%">
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">睡眠</span>
-<span style="max-width: 19em; min-height: 3.6em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">阁楼有一张双人床，独立卧室里还有一张。</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">屋顶之下。</span>
-</figcaption>
-</figure>
-<figure class="fr third" style="z-index: 11">
-<img src="/assets/i_sauna.webp" loading="lazy" decoding="async" alt="深色木质桑拿房内：炉火正燃，窗外是冰湖" style="object-position: 50% 50%">
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">桑拿</span>
-<span style="max-width: 19em; min-height: 3.6em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">桑拿在岸边有自己的小屋，楼上可睡两人。</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">桑拿小屋，望向湖面。</span>
-</figcaption>
-</figure>
-<figure class="fr" style="z-index: 10">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_night_m.webp"><img src="/assets/i_night_d.webp" srcset="/assets/i_night_d-1600.webp 1600w, /assets/i_night_d.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="夜里挂霜林木间的桑拿小屋，窗中火光，烟囱飞出火星" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">入夜之后</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">桑拿亮着灯，其余皆是森林。</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">桑拿小屋。</span>
-</figcaption>
-</figure>
-
-<!-- THE YEAR OUTSIDE -->
-<figure class="fr" style="z-index: 9">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_moon_m.webp"><img src="/assets/i_moon.webp" srcset="/assets/i_moon-1600.webp 1600w, /assets/i_moon.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="积雪森林之上，紫蓝色天空中的一轮黄色满月" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">满月</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">太阳不升起，月亮会。</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">伊纳里。2026年1月3日。</span>
-</figcaption>
-</figure>
 <figure class="fr" style="z-index: 8">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_river_m.webp"><img src="/assets/i_river.webp" srcset="/assets/i_river-1600.webp 1600w, /assets/i_river.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="浓雾中的小河，岸边的松树与秋日泛黄的莎草" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">秋</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">水上有雾，没有风。</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">河流与松林。</span>
-</figcaption>
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_living_m.webp"><img src="/assets/i_living_d.webp" srcset="/assets/i_living_d-1600.webp 1600w, /assets/i_living_d.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="日光下的客厅：浅色木墙、白色沙发、羊皮椅，高窗外是雪" style="object-position: 50% 50%"></picture>
 </figure>
 <figure class="fr half" style="z-index: 7">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_stream_m.webp"><img src="/assets/i_stream.webp" loading="lazy" decoding="async" alt="厚雪覆盖的小溪露出一片水面，后方林梢映着阳光" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(226,226,232,0.82) 0%, rgba(226,226,232,0.5) 45%, rgba(226,226,232,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--pine)">冬</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance; color: var(--pine)">积雪之下，溪水未冻。</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: var(--pine)">林梢上的阳光。</span>
-</figcaption>
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_stove.webp"><img src="/assets/i_stove.webp" loading="lazy" decoding="async" alt="深红色瓷砖前的白色柴火灶，旁边堆着木柴" style="object-position: 50% 50%"></picture>
 </figure>
 <figure class="fr half" style="z-index: 6">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_pine_m.webp"><img src="/assets/i_pine.webp" loading="lazy" decoding="async" alt="淡色天空下，被厚雪压弯的大松树" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(240,238,234,0.82) 0%, rgba(240,238,234,0.5) 45%, rgba(240,238,234,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--pine)">厚雪</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance; color: var(--pine)">一棵松树，扛起整个冬天。</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: var(--pine)">积雪的松树。</span>
-</figcaption>
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_loft.webp"><img src="/assets/i_loft.webp" loading="lazy" decoding="async" alt="屋顶下的床，正对满是雪松的观景窗" style="object-position: 50% 50%"></picture>
 </figure>
 <figure class="fr" style="z-index: 5">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_sled_m.webp"><img src="/assets/i_sled.webp" srcset="/assets/i_sled-1600.webp 1600w, /assets/i_sled.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="从雪地摩托车把望去，月光下的雪地，前方是松树与极光" style="object-position: 50% 60%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
-<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">在路上</span>
-<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">冬天，路就是雪地摩托的辙痕。</span>
-<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">月下雪地与极光。</span>
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_night_m.webp"><img src="/assets/i_night_d.webp" srcset="/assets/i_night_d-1600.webp 1600w, /assets/i_night_d.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="夜里挂霜林木间的桑拿小屋，窗中火光，烟囱飞出火星" style="object-position: 50% 50%"></picture>
+<figcaption class="cap" style="padding: clamp(80px, 8vw, 120px) var(--pad) clamp(24px, 2.6vw, 38px); background: linear-gradient(to top, rgba(6,10,16,0.72) 0%, rgba(6,10,16,0.34) 50%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 48px">
+<span style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">桑拿正热。</span>
 </figcaption>
 </figure>
-<figure class="fr half" style="z-index: 4">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_star_m.webp"><img src="/assets/i_star.webp" loading="lazy" decoding="async" alt="星空与一道绿色极光下挂霜的松树，月光照亮雪地" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">隆冬</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">月光、寒霜与绿色的天空。</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">2020年12月26日。</span>
+<figure class="fr" style="z-index: 4">
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_river_m.webp"><img src="/assets/i_river.webp" srcset="/assets/i_river-1600.webp 1600w, /assets/i_river.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="浓雾中的小河，岸边的松树与秋日泛黄的莎草" style="object-position: 50% 50%"></picture>
+<figcaption class="cap" style="padding: clamp(80px, 8vw, 120px) var(--pad) clamp(24px, 2.6vw, 38px); background: linear-gradient(to top, rgba(6,10,16,0.72) 0%, rgba(6,10,16,0.34) 50%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 48px">
+<span style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">秋天。</span>
 </figcaption>
 </figure>
-<figure class="fr half" style="z-index: 3">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_aframe_m.webp"><img src="/assets/i_aframe.webp" loading="lazy" decoding="async" alt="幽暗森林中亮着灯的A字形木屋，上空是一道道极光" style="object-position: 50% 50%"></picture>
-<figcaption class="cap cap-top" style="padding: clamp(26px, 2.8vw, 40px) var(--pad) clamp(88px, 10vw, 150px); background: linear-gradient(to bottom, rgba(6,10,16,0.7) 0%, rgba(6,10,16,0.42) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">三月</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">窗亮着，天空也亮着。</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">2021年3月4日。</span>
+<figure class="fr" style="z-index: 3">
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_moon_m.webp"><img src="/assets/i_moon.webp" srcset="/assets/i_moon-1600.webp 1600w, /assets/i_moon.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="积雪森林之上，紫蓝色天空中的一轮黄色满月" style="object-position: 50% 50%"></picture>
+<figcaption class="cap" style="padding: clamp(80px, 8vw, 120px) var(--pad) clamp(24px, 2.6vw, 38px); background: linear-gradient(to top, rgba(6,10,16,0.72) 0%, rgba(6,10,16,0.34) 50%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 48px">
+<span style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">一月初。</span>
 </figcaption>
 </figure>
 
 <!-- HONESTLY -->
-<section style="z-index: 2; background: var(--pine); padding: clamp(64px, 6.4vw, 92px) var(--pad) clamp(56px, 6vw, 84px)">
+<section style="z-index: 2; background: var(--pine); padding: clamp(96px, 11vw, 180px) var(--pad)">
 <div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 36px clamp(40px, 6vw, 96px)">
 <div style="flex: 2 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
-<h2 style="margin: 0; font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">在您询问之前</h2>
-<p style="margin: 0; max-width: 20em; font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.1vw, 30px); line-height: 1.2; letter-spacing: -0.008em">这座房子对您也有所要求。来之前，请先了解。</p>
+<h2 style="margin: 0; font-family: var(--voice); font-weight: 300; font-size: clamp(32px, 3.4vw, 50px); line-height: 1.05; letter-spacing: -0.014em">入住须知</h2>
 </div>
 <dl style="flex: 3 1 460px; min-width: 0; margin: 0">
 <div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 11px 0; border-top: 1px solid rgba(244,245,246,0.26)"><dt style="font-size: 13.5px; color: #a9adb3">供暖</dt><dd style="margin: 0; text-align: end; text-wrap: balance; font-family: var(--voice); font-size: 19px">柴火炉。由您照看炉火。</dd></div>
@@ -250,7 +177,7 @@ select option{color:#0a0f16}
 <div id="apply" style="margin-top: clamp(52px, 5.4vw, 78px); border-top: 1px solid rgba(244,245,246,0.26); padding-top: clamp(40px, 4vw, 58px); display: flex; flex-wrap: wrap; gap: 36px clamp(40px, 6vw, 96px)">
 <div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
 <h2 style="margin: 0; font-family: var(--voice); font-weight: 300; font-size: clamp(32px, 3.4vw, 50px); line-height: 1.05; letter-spacing: -0.014em">提出您的计划</h2>
-<p style="margin: 0; max-width: 38ch; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">请告诉我们您想在这里做什么、何时来、几个人。每一份提案我们都会亲自阅读并回复。</p>
+<p style="margin: 0; max-width: 38ch; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">请告诉我们您想在这里做什么、何时来、多少人。</p>
 <p style="margin: 0; font-size: 13.5px; line-height: 1.5; color: #a9adb3">或写信至 <a href="mailto:bookings@laplandwhispers.com" style="color: #f4f5f6">bookings@laplandwhispers.com</a></p>
 </div>
 <form data-enquiry="inari" method="post" action="/api/enquiry" novalidate style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr)); align-content: start; gap: 24px 28px">

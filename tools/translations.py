@@ -17,12 +17,12 @@ T = {
         'Lapland Whispers – 芬兰拉普兰基尔皮斯耶尔维（Kilpisjärvi）私人原木别墅',
         'Lapland Whispers – 핀란드 라플란드 킬피스얘르비의 프라이빗 통나무 빌라',
         'Lapland Whispers – فيلا خشبية خاصة في كيلبيسيارفي، لابلاند الفنلندية'),
-    'A private log villa for six under Saana fell in Kilpisjärvi, two to two and a half hours from Tromsø, and an off-grid A-frame by a lake in Inari. No resort, no queues, no tour buses.': (
-        'Yksityinen hirsihuvila kuudelle Saanan juurella Kilpisjärvellä, kahden tai kahden ja puolen tunnin ajomatkan päässä Tromssasta, ja sähköverkon ulkopuolinen A-talo järven rannalla Inarissa. Ei hotellialuetta, ei jonoja, ei turistibusseja.',
-        'キルピスヤルヴィ、サーナ山の麓に建つ6名様までの一棟貸しログヴィラ。トロムソから車で2時間から2時間半。イナリの湖畔には、オフグリッドのAフレームも。リゾートも、行列も、観光バスもありません。',
-        '基尔皮斯耶尔维萨纳山脚下的私人原木别墅，可住六人，距特罗姆瑟两到两个半小时车程；另有一座位于伊纳里湖畔的离网A字形木屋。没有度假村，没有排队，没有旅游大巴。',
-        '킬피스얘르비 사나산 아래 자리한 6인용 프라이빗 통나무 빌라. 트롬쇠에서 차로 2시간에서 2시간 반. 이나리 호숫가에는 오프그리드 A프레임이 있습니다. 리조트도, 줄도, 관광버스도 없습니다.',
-        'فيلا خشبية خاصة لستة أشخاص عند سفح جبل سانا في كيلبيسيارفي، على بُعد ساعتين إلى ساعتين ونصف من ترومسو، وكوخ على شكل حرف A خارج شبكة الكهرباء على ضفة بحيرة في إيناري. لا منتجعات، لا طوابير، لا حافلات سياحية.'),
+    'A private log villa for six under Saana fell in Kilpisjärvi, two to two and a half hours from Tromsø, and an off-grid A-frame by a lake in Inari.': (
+        'Yksityinen hirsihuvila kuudelle Saanan juurella Kilpisjärvellä, kahden tai kahden ja puolen tunnin ajomatkan päässä Tromssasta, ja sähköverkon ulkopuolinen A-talo järven rannalla Inarissa.',
+        'キルピスヤルヴィ、サーナ山の麓に建つ6名様までの一棟貸しログヴィラ。トロムソから車で2時間から2時間半。イナリの湖畔には、オフグリッドのAフレームも。',
+        '基尔皮斯耶尔维萨纳山脚下的私人原木别墅，可住六人，距特罗姆瑟两到两个半小时车程；另有一座位于伊纳里湖畔的离网A字形木屋。',
+        '킬피스얘르비 사나산 아래 자리한 6인용 프라이빗 통나무 빌라. 트롬쇠에서 차로 2시간에서 2시간 반. 이나리 호숫가에는 오프그리드 A프레임이 있습니다.',
+        'فيلا خشبية خاصة لستة أشخاص عند سفح جبل سانا في كيلبيسيارفي، على بُعد ساعتين إلى ساعتين ونصف من ترومسو، وكوخ على شكل حرف A خارج شبكة الكهرباء على ضفة بحيرة في إيناري.'),
     'Inari – an off-grid A-frame for projects | Lapland Whispers': (
         'Inari – A-talo erämaassa projekteille | Lapland Whispers',
         'イナリ – プロジェクトのためのオフグリッドAフレーム | Lapland Whispers',
@@ -65,68 +65,19 @@ T = {
         'Lapland Whispers 필름. 사나산과 라플란드 최북단의 한 해.',
         'فيلم Lapland Whispers: جبل سانا وأقصى شمال لابلاند على مدار عام.'),
     'The quiet side of Lapland.': ('Lapin hiljainen puoli.', 'ラップランドの、静かな側へ。', '拉普兰安静的一面。', '라플란드의 고요한 쪽.', 'الجانب الهادئ من لابلاند.'),
-    'Two private houses in the far north of Finland. No resort, no queues, no tour buses. A fell, a frozen lake and the sky.': (
-        'Kaksi yksityistä taloa Suomen pohjoisimmassa kolkassa. Ei hotellialuetta, ei jonoja, ei turistibusseja. Tunturi, jäätynyt järvi ja taivas.',
-        'フィンランド最北の地に佇む、二つのプライベートハウス。リゾートも、行列も、観光バスもありません。あるのは山と凍った湖、そして空だけ。',
-        '芬兰极北的两座私人度假屋。没有度假村，没有排队，没有旅游大巴。只有山丘、冰湖和天空。',
-        '핀란드 최북단의 프라이빗 하우스 두 채. 리조트도, 줄도, 관광버스도 없습니다. 산과 얼어붙은 호수, 그리고 하늘뿐입니다.',
-        'منزلان خاصان في أقصى شمال فنلندا. لا منتجعات، لا طوابير، لا حافلات سياحية. جبل وبحيرة متجمدة وسماء.'),
     'Watch the film with sound': ('Katso filmi äänen kanssa', '音声つきでフィルムを見る', '有声观看影片', '소리와 함께 필름 보기', 'شاهد الفيلم بالصوت'),
     'Lapland through one year. 2 min 2 s.': ('Lapin vuosi. 2 min 2 s.', 'ラップランドの一年。2分2秒。', '拉普兰的一年。2分2秒。', '라플란드의 한 해. 2분 2초.', 'لابلاند على مدار عام. دقيقتان وثانيتان.'),
 
     # ------------------------------------------------------------ home: the question
     'Do you want to just visit Lapland,': ('Haluatko vain käydä Lapissa', 'ラップランドを、ただ訪れますか。', '您只想到此一游，', '라플란드를 그저 다녀가시겠습니까,', 'هل تريد أن تزور لابلاند فحسب،'),
     'or immerse yourself in it?': ('vai uppoutua siihen?', 'それとも、深く浸りますか。', '还是想真正沉浸在拉普兰？', '아니면 그 안에 깊이 머무시겠습니까?', 'أم أن تنغمس فيها؟'),
-    'Most travellers meet Lapland in Rovaniemi or Levi: Santa Claus Village, resort streets, an aurora hunt by coach. That Lapland is real, and it is good at what it does.': (
-        'Useimmat kohtaavat Lapin Rovaniemellä tai Levillä: Joulupukin Pajakylä, hiihtokeskuksen kadut, revontuliretki bussilla. Sekin Lappi on totta, ja se osaa asiansa.',
-        '多くの旅人が出会うのは、ロヴァニエミやレヴィのラップランドです。サンタクロース村、リゾートの街並み、バスで行くオーロラ観賞。それも本物のラップランドで、その役割を見事に果たしています。',
-        '多数旅行者在罗瓦涅米或列维认识拉普兰：圣诞老人村、度假区的街道、乘大巴追极光。那也是真实的拉普兰，而且它做得很好。',
-        '대부분의 여행자는 로바니에미나 레비에서 라플란드를 만납니다. 산타클로스 마을, 리조트 거리, 버스를 타고 떠나는 오로라 투어. 그것도 진짜 라플란드이고, 제 몫을 훌륭히 해냅니다.',
-        'يتعرّف معظم المسافرين على لابلاند في روفانييمي أو ليفي: قرية سانتا كلوز، وشوارع المنتجعات، ورحلات الشفق القطبي بالحافلة. تلك لابلاند حقيقية أيضًا، وهي تُحسن ما تقدّمه.'),
-    'Ours starts further north, where the forest gives way to open fell. One house, nobody else in it, and a day with nothing on it but the light.': (
-        'Meidän Lappimme alkaa pohjoisempaa, sieltä missä metsä vaihtuu avotunturiksi. Yksi talo, ei muita vieraita, ja päivä, jossa ei ole ohjelmassa muuta kuin valo.',
-        '私たちのラップランドは、さらに北、森が途切れて山肌がひらけるところから始まります。家は一棟、ほかに誰もいません。一日の予定は、光だけ。',
-        '我们的拉普兰始于更北的地方，森林在那里让位于开阔的山野。一座房子，没有别的客人；一天的行程里，只有光。',
-        '우리의 라플란드는 더 북쪽, 숲이 끝나고 탁 트인 산이 시작되는 곳에서 시작됩니다. 집 한 채, 다른 손님은 없고, 하루의 일정은 오직 빛뿐입니다.',
-        'أما لابلاند التي نعرفها فتبدأ أبعد شمالًا، حيث تنحسر الغابة أمام الجبال المكشوفة. منزل واحد لا يشارككم فيه أحد، ويوم ليس في جدوله سوى الضوء.'),
 
     # ------------------------------------------------------------ home: one day in December
-    'A green band of northern lights over snow-covered Saana, the village lights at its foot': (
-        'Vihreä revontulivyö lumisen Saanan yllä, kylän valot sen juurella', '雪に覆われたサーナ山にかかる緑のオーロラ。麓には村の灯り', '积雪的萨纳山上空一道绿色极光，山脚是村庄的灯火', '눈 덮인 사나산 위의 초록빛 오로라 띠, 산기슭의 마을 불빛', 'شريط أخضر من الشفق القطبي فوق سانا المكسو بالثلج وأضواء القرية عند سفحه'),
-    'Northern lights over Saana and the village. 18 December 2026.': (
-        'Revontulet Saanan ja kylän yllä. 18.12.2026.', 'サーナ山と村の上のオーロラ。2026年12月18日。', '萨纳山与村庄上空的极光。2026年12月18日。', '사나산과 마을 위의 오로라. 2026년 12월 18일.', 'الشفق القطبي فوق سانا والقرية. 18 ديسمبر 2026.'),
     "See tonight's sky, live from the house": ('Katso tämän illan taivas suorana talolta', '今夜の空を、家からのライブ映像で', '从房子直播，看今晚的天空', '집에서 생중계하는 오늘 밤 하늘 보기', 'شاهد سماء الليلة مباشرة من المنزل'),
-    'The kitchen island and leather chairs at night, a fire burning in the hanging fireplace': (
-        'Keittiösaareke ja nahkatuolit illalla, tuli palaa riipputakassa', '夜のキッチンアイランドと革の椅子。吊り下げ式の暖炉に火が燃えている', '夜晚的厨房中岛与皮椅，悬挂式壁炉里燃着火', '밤의 주방 아일랜드와 가죽 의자, 매달린 벽난로에서 타오르는 불', 'جزيرة المطبخ والكراسي الجلدية ليلًا، ونار مشتعلة في الموقد المعلّق'),
-    'Evening': ('Ilta', '夕べ', '傍晚', '저녁', 'المساء'),
-    'Light the fire. There is nowhere you need to be.': ('Sytytä tuli. Sinun ei tarvitse olla missään.', '火を灯す。行かなければならない場所は、どこにもない。', '点起炉火。您不必赶去任何地方。', '불을 지피세요. 가야 할 곳은 어디에도 없습니다.', 'أشعل النار. لا مكان عليك أن تكون فيه.'),
-    'Kitchen and living room. 17 December 2026.': ('Keittiö ja olohuone. 17.12.2026.', 'キッチンとリビング。2026年12月17日。', '厨房与客厅。2026年12月17日。', '주방과 거실. 2026년 12월 17일.', 'المطبخ وغرفة المعيشة. 17 ديسمبر 2026.'),
     'The house lit from within at night, bands of northern lights and a bright star above it, frosted birches beside it': (
         'Talo yöllä sisältä valaistuna, yllä revontulia ja kirkas tähti, vieressä huurteisia koivuja', '夜、内側から灯る家。頭上にオーロラの帯と明るい星、傍らに霜をまとった白樺', '夜里灯火通明的房子，上空是极光与一颗亮星，旁边是挂霜的桦树', '안에서 불을 밝힌 밤의 집, 그 위의 오로라와 밝은 별, 옆에는 서리 내린 자작나무', 'المنزل مضاء من الداخل ليلًا، وفوقه أشرطة الشفق ونجم ساطع، وبجانبه أشجار بتولا يكسوها الصقيع'),
-    'Night': ('Yö', '夜', '夜', '밤', 'الليل'),
-    "Some nights, this. Nobody can promise it, and we won't.": (
-        'Joinakin öinä tämä. Kukaan ei voi luvata sitä, emmekä mekään lupaa.', '夜によっては、これが見えます。約束は誰にもできません。私たちもいたしません。', '有些夜晚，会是这样。没有人能保证，我们也不会。', '어떤 밤에는 이런 하늘입니다. 누구도 약속할 수 없고, 저희도 약속하지 않습니다.', 'في بعض الليالي، هذا المشهد. لا أحد يستطيع أن يعد به، ونحن لا نعد.'),
-    '17 December 2026. On dark, cloudless nights the aurora shows at Kilpisjärvi about three nights in four. Source: Finnish Meteorological Institute.': (
-        '17.12.2026. Pimeinä ja pilvettöminä öinä revontulet näkyvät Kilpisjärvellä noin kolmena yönä neljästä. Lähde: Ilmatieteen laitos.',
-        '2026年12月17日。暗く雲のない夜なら、キルピスヤルヴィでは4晩のうち約3晩でオーロラが現れます。出典：フィンランド気象研究所。',
-        '2026年12月17日。在黑暗无云的夜晚，基尔皮斯耶尔维大约每四晚有三晚可见极光。来源：芬兰气象研究所。',
-        '2026년 12월 17일. 어둡고 구름 없는 밤이면 킬피스얘르비에서는 나흘 중 약 사흘 밤 오로라가 나타납니다. 출처: 핀란드 기상연구소.',
-        '17 ديسمبر 2026. في الليالي المظلمة الصافية يظهر الشفق في كيلبيسيارفي نحو ثلاث ليالٍ من كل أربع. المصدر: المعهد الفنلندي للأرصاد الجوية.'),
-    'Columns of light rising into a starry sky behind the lit house, frost-covered birches on both sides': (
-        'Valopylväitä kohoaa tähtitaivaalle valaistun talon takana, huurteisia koivuja molemmin puolin', '灯りのともる家の背後、星空へ立ちのぼる光の柱。両脇に霜をまとった白樺', '灯火中的房子背后，光柱升入星空，两侧是挂霜的桦树', '불 켜진 집 뒤로 별이 뜬 하늘에 솟은 빛기둥, 양옆의 서리 덮인 자작나무', 'أعمدة من الضوء ترتفع إلى سماء مرصّعة بالنجوم خلف المنزل المضاء، وعلى الجانبين أشجار بتولا يكسوها الصقيع'),
-    'Cold nights': ('Pakkasyöt', '凍てつく夜', '严寒之夜', '추운 밤', 'ليالي الصقيع'),
-    'Light pillars. Ice crystals in the air stand the village lights on end.': (
-        'Valopylväitä. Ilman jääkiteet nostavat kylän valot pystyyn.', '光の柱。空気中の氷の結晶が、村の灯りをまっすぐに立ち上がらせます。', '光柱。空气中的冰晶，让村庄的灯火直立起来。', '빛기둥. 공기 중의 얼음 결정이 마을 불빛을 곧추세웁니다.', 'أعمدة ضوئية. بلورات الجليد في الهواء تجعل أضواء القرية تنتصب عاليًا.'),
-    'Behind the house. 14 December 2026.': ('Talon takana. 14.12.2026.', '家の裏手。2026年12月14日。', '房子背后。2026年12月14日。', '집 뒤편. 2026년 12월 14일.', 'خلف المنزل. 14 ديسمبر 2026.'),
 
     # ------------------------------------------------------------ home: the year
-    'December is one month of twelve.': ('Joulukuu on yksi kuukausi kahdestatoista.', '十二月は、十二か月のうちのひと月。', '十二月，只是十二个月中的一个月。', '12월은 열두 달 중 한 달일 뿐입니다.', 'ديسمبر شهر واحد من اثني عشر شهرًا.'),
-    'The light that leaves in December comes back, and by June it does not leave at all. Each season is a different place. These photographs are from Lapland, from the rest of the year.': (
-        'Joulukuussa lähtevä valo palaa, eikä kesäkuussa enää lähde lainkaan. Jokainen vuodenaika on oma paikkansa. Nämä kuvat ovat Lapista, vuoden muilta kuukausilta.',
-        '十二月に去った光はやがて戻り、六月にはもう沈むことがありません。季節ごとに、まるで別の場所になります。ここからは、十二月以外のラップランドの写真です。',
-        '十二月离去的光会回来，到了六月便不再离开。每个季节都是另一个地方。以下照片摄于拉普兰一年中的其他时节。',
-        '12월에 떠난 빛은 돌아오고, 6월이면 아예 떠나지 않습니다. 계절마다 다른 곳이 됩니다. 여기부터는 한 해의 나머지 계절에 담은 라플란드의 사진입니다.',
-        'الضوء الذي يغادر في ديسمبر يعود، وفي يونيو لا يغادر أبدًا. كل فصل مكان مختلف. هذه الصور من لابلاند، من بقية أشهر السنة.'),
     'Polar night': ('Kaamos', '極夜', '极夜', '극야', 'الليل القطبي'),
     'December to early January': ('Joulukuusta tammikuun alkuun', '12月から1月上旬', '12月至1月上旬', '12월부터 1월 초', 'ديسمبر حتى أوائل يناير'),
     'Snow and long light': ('Hanget ja pitkä valo', '雪と長い光', '积雪与漫长日光', '눈과 긴 햇빛', 'الثلج والضوء الطويل'),
@@ -135,77 +86,54 @@ T = {
     'Late May to late July': ('Toukokuun lopulta heinäkuun loppupuolelle', '5月下旬から7月下旬', '5月下旬至7月下旬', '5월 하순부터 7월 하순', 'أواخر مايو حتى أواخر يوليو'),
     'Autumn colour': ('Ruska', '紅葉', '秋色', '단풍', 'ألوان الخريف'),
     'September': ('Syyskuu', '9月', '9月', '9월', 'سبتمبر'),
-    'A white reindeer with tall antlers walking through golden autumn grass beside a foggy lake': (
-        'Valkoinen, suurisarvinen poro kävelee kullankeltaisessa syysheinikossa sumuisen järven rannalla', '霧の湖のほとり、黄金色の秋草の中を歩く、大きな角を持つ白いトナカイ', '一头长着高大鹿角的白色驯鹿走过雾湖边金黄的秋草', '안개 낀 호숫가의 황금빛 가을 풀밭을 걷는 큰 뿔의 흰 순록', 'رنّة بيضاء بقرون طويلة تمشي في عشب خريفي ذهبي بجانب بحيرة يغطيها الضباب'),
-    'Late September': ('Syyskuun loppu', '九月の終わり', '九月下旬', '9월 하순', 'أواخر سبتمبر'),
-    'Gold grass, fog on the lake, and someone passing through.': ('Kultainen heinikko, sumua järvellä, ja joku kulkee ohi.', '黄金色の草、湖の霧、そして通りすがりのひとり。', '金色的草，湖上的雾，还有一位过客。', '황금빛 풀, 호수의 안개, 그리고 지나가는 누군가.', 'عشب ذهبي، وضباب على البحيرة، وعابر سبيل.'),
-    'White reindeer. 28 September 2017.': ('Valkoinen poro. 28.9.2017.', '白いトナカイ。2017年9月28日。', '白色驯鹿。2017年9月28日。', '흰 순록. 2017년 9월 28일.', 'رنّة بيضاء. 28 سبتمبر 2017.'),
-    'A coffee pot beside an open fire, fish cooking on a wooden board, autumn-coloured ground and a fell behind': (
-        'Kahvipannu avotulen vieressä, kala kypsymässä puulaudalla, ruskan värinen maa ja tunturi taustalla', '焚き火のそばのコーヒーポット、木の板で焼かれる魚、秋色の大地と背後の山', '篝火旁的咖啡壶，木板上烤着的鱼，秋色的大地与远处的山', '모닥불 옆의 커피 주전자, 나무판 위에서 익는 생선, 가을빛 땅과 뒤편의 산', 'إبريق قهوة بجانب نار مكشوفة، وسمك يُطهى على لوح خشبي، وأرض بألوان الخريف وجبل في الخلف'),
-    'Autumn': ('Syksy', '秋', '秋', '가을', 'الخريف'),
-    'Coffee by the fire. Fish on a board.': ('Kahvi tulilla. Kala laudalla.', '火のそばにコーヒー。板の上に魚。', '火边煮着咖啡，木板上烤着鱼。', '불 곁에는 커피, 나무판 위에는 생선.', 'قهوة بجانب النار. وسمك على لوح خشب.'),
-    'Open fire on autumn ground.': ('Avotuli ruskan keskellä.', '秋の大地での焚き火。', '秋日大地上的篝火。', '가을 땅 위의 모닥불.', 'نار مكشوفة على أرض خريفية.'),
-    'A still lake in pale rose light, mist along the forest shore and one dark rock in the water': (
-        'Tyyni järvi vaaleanpunertavassa valossa, usvaa metsärannassa ja yksi tumma kivi vedessä', '淡い薔薇色の光の中の静かな湖。森の岸辺に靄、水面に黒い岩がひとつ', '淡玫瑰色光线中的平静湖面，林岸薄雾，水中一块深色岩石', '옅은 장밋빛 속의 잔잔한 호수, 숲 기슭의 물안개와 물 위의 검은 바위 하나', 'بحيرة ساكنة في ضوء وردي شاحب، وضباب على ضفة الغابة وصخرة داكنة وسط الماء'),
-    'Open water': ('Avovesi', '水のある季節', '湖水初开', '물이 열리면', 'الماء المكشوف'),
-    'Mist on a forest lake.': ('Usvaa metsäjärvellä.', '森の湖にかかる靄。', '林中湖上的薄雾。', '숲속 호수의 물안개.', 'ضباب على بحيرة في الغابة.'),
 
     # ------------------------------------------------------------ Inari: the year outside
     'A small river in thick fog, pines on the bank and yellow autumn sedge': (
         'Pieni joki sakeassa sumussa, mäntyjä rannalla ja kellertävää syyssaraa', '濃い霧の中の小さな川。岸辺の松と黄色く色づいた秋のスゲ', '浓雾中的小河，岸边的松树与秋日泛黄的莎草', '짙은 안개 속의 작은 강, 강가의 소나무와 노랗게 물든 가을 사초', 'نهر صغير في ضباب كثيف، وأشجار صنوبر على الضفة وعشب سعادى أصفر خريفي'),
-    'Fog on the water, and no wind.': ('Sumua veden yllä, eikä tuulta.', '水面に霧。風はない。', '水上有雾，没有风。', '물 위에는 안개, 바람은 없습니다.', 'ضباب على الماء، ولا ريح.'),
-    'River and pine forest.': ('Joki ja mäntymetsää.', '川と松の森。', '河流与松林。', '강과 소나무 숲.', 'نهر وغابة صنوبر.'),
-    'Deep snow over a stream with a patch of open water, sunlight on the tops of the forest behind': (
-        'Paksu lumi puron päällä, keskellä sulaa vettä, auringonvaloa takana olevan metsän latvoissa', '深い雪に覆われた小川と、のぞく水面。背後の森の梢に陽の光', '厚雪覆盖的小溪露出一片水面，后方林梢映着阳光', '깊은 눈에 덮인 개울과 드러난 물, 뒤편 숲 꼭대기에 닿은 햇빛', 'ثلج عميق فوق جدول تظهر منه بقعة ماء، وضوء الشمس على قمم الغابة في الخلف'),
-    'Winter': ('Talvi', '冬', '冬', '겨울', 'الشتاء'),
-    'The stream stays open under the snow.': ('Puro pysyy sulana lumen alla.', '雪の下で、小川は凍らずに流れている。', '积雪之下，溪水未冻。', '눈 아래에서도 개울은 얼지 않습니다.', 'يبقى الجدول جاريًا تحت الثلج.'),
-    'Sun on the treetops.': ('Aurinko puiden latvoissa.', '梢にあたる陽の光。', '林梢上的阳光。', '나무 꼭대기의 햇빛.', 'الشمس على قمم الأشجار.'),
-    'A large pine bent under thick snow against a pale sky': (
-        'Suuri mänty paksun lumen painamana vaaleaa taivasta vasten', '淡い空を背に、厚い雪にたわむ大きな松', '淡色天空下，被厚雪压弯的大松树', '옅은 하늘을 배경으로 두꺼운 눈에 휘어진 큰 소나무', 'شجرة صنوبر كبيرة منحنية تحت ثلج كثيف أمام سماء شاحبة'),
-    'Heavy snow': ('Tykkylumi', '重い雪', '厚雪', '무거운 눈', 'ثلج ثقيل'),
-    'One pine, carrying the whole winter.': ('Yksi mänty kantaa koko talvea.', '一本の松が、冬をまるごと背負う。', '一棵松树，扛起整个冬天。', '소나무 한 그루가 겨울을 통째로 지고 있습니다.', 'شجرة صنوبر واحدة تحمل الشتاء كله.'),
-    'Snow-laden pine.': ('Luminen mänty.', '雪をまとった松。', '积雪的松树。', '눈 쌓인 소나무.', 'شجرة صنوبر مثقلة بالثلج.'),
-    'View over the handlebars of a snowmobile on moonlit snow, pines and northern lights ahead': (
-        'Näkymä moottorikelkan ohjaustangon yli kuutamoiselle hangelle, edessä mäntyjä ja revontulia', 'スノーモービルのハンドル越しに見る、月明かりの雪原と松、そしてオーロラ', '从雪地摩托车把望去，月光下的雪地，前方是松树与极光', '스노모빌 핸들 너머로 보이는 달빛 어린 눈밭, 앞쪽의 소나무와 오로라', 'منظر من فوق مقود دراجة ثلجية على ثلج يضيئه القمر، وأمامها أشجار صنوبر وشفق قطبي'),
-    'On the move': ('Matkalla', '移動', '在路上', '이동', 'على الطريق'),
-    'In winter, the road is a snowmobile track.': ('Talvella tie on kelkkaura.', '冬、道はスノーモービルの跡になる。', '冬天，路就是雪地摩托的辙痕。', '겨울이면 길은 스노모빌 자국입니다.', 'في الشتاء، الطريق هو أثر الدراجة الثلجية.'),
-    'Moonlit snow, northern lights.': ('Kuutamoinen hanki, revontulia.', '月明かりの雪とオーロラ。', '月下雪地与极光。', '달빛 어린 눈과 오로라.', 'ثلج تحت ضوء القمر وشفق قطبي.'),
-    'A frosted pine under a starry sky with a green band of northern lights, snow lit by the moon': (
-        'Huurteinen mänty tähtitaivaan ja vihreän revontulivyön alla, kuun valaisema hanki', '星空と緑のオーロラの帯の下に立つ霜の松。月に照らされた雪', '星空与一道绿色极光下挂霜的松树，月光照亮雪地', '별이 뜬 하늘과 초록빛 오로라 띠 아래 서리 내린 소나무, 달빛에 밝은 눈', 'شجرة صنوبر يكسوها الصقيع تحت سماء مرصّعة بالنجوم وشريط أخضر من الشفق، والثلج يضيئه القمر'),
-    'Midwinter': ('Keskitalvi', '真冬', '隆冬', '한겨울', 'عزّ الشتاء'),
-    'Moonlight, frost and a green sky.': ('Kuutamo, huurre ja vihreä taivas.', '月明かり、霜、そして緑の空。', '月光、寒霜与绿色的天空。', '달빛과 서리, 그리고 초록빛 하늘.', 'ضوء القمر والصقيع وسماء خضراء.'),
-    '26 December 2020.': ('26.12.2020.', '2020年12月26日。', '2020年12月26日。', '2020년 12월 26일.', '26 ديسمبر 2020.'),
-    'A lit A-frame house in dark forest under bands of northern lights': (
-        'Valaistu A-talo pimeässä metsässä revontulivöiden alla', '暗い森の中、オーロラの帯の下で灯るAフレームの家', '幽暗森林中亮着灯的A字形木屋，上空是一道道极光', '어두운 숲속, 오로라 띠 아래 불 켜진 A프레임 집', 'منزل على شكل حرف A مضاء في غابة مظلمة تحت أشرطة الشفق القطبي'),
-    'March': ('Maaliskuu', '三月', '三月', '3월', 'مارس'),
-    'The windows are lit. So is the sky.': ('Ikkunoissa on valo. Taivaalla myös.', '窓に灯り。空にも。', '窗亮着，天空也亮着。', '창에 불이 켜졌습니다. 하늘에도.', 'النوافذ مضاءة. وكذلك السماء.'),
-    '4 March 2021.': ('4.3.2021.', '2021年3月4日。', '2021年3月4日。', '2021년 3월 4일.', '4 مارس 2021.'),
 
     'Saana fell in autumn colours reflected in a still lake, seen through yellow birch leaves': (
         'Ruskan värinen Saana heijastuu tyyneen järveen, etualalla keltaisia koivunlehtiä', '黄色い白樺の葉越しに見る、静かな湖に映る紅葉のサーナ山', '透过金黄的桦树叶，看秋色中的萨纳山倒映在平静的湖面', '노란 자작나무 잎 사이로 보이는, 잔잔한 호수에 비친 단풍 든 사나산', 'سانا بألوان الخريف منعكسًا في بحيرة ساكنة، من خلال أوراق بتولا صفراء'),
-    'In September, Saana turns gold.': ('Syyskuussa Saana muuttuu kultaiseksi.', '九月、サーナ山は金色になる。', '九月，萨纳山变成金色。', '9월이면 사나산은 금빛이 됩니다.', 'في سبتمبر يصير سانا ذهبيًا.'),
-    'Saana, 1,029 m. 18 September 2026.': ('Saana, 1 029 m. 18.9.2026.', 'サーナ山、標高1,029m。2026年9月18日。', '萨纳山，海拔1029米。2026年9月18日。', '사나산, 해발 1,029m. 2026년 9월 18일.', 'سانا، 1029 مترًا. 18 سبتمبر 2026.'),
-    'In December, it is night by three in the afternoon.': ('Joulukuussa on yö jo kolmelta iltapäivällä.', '十二月は、午後三時にはもう夜。', '十二月，下午三点已是黑夜。', '12월에는 오후 세 시면 이미 밤입니다.', 'في ديسمبر يحلّ الليل في الثالثة بعد الظهر.'),
     'A white reindeer with velvet antlers on a green slope below Saana, cloud resting on the summit': (
         'Valkoinen poro, sarvet nahassa, vihreällä rinteellä Saanan alla, pilvi lepää huipulla', '雲のかかるサーナ山の麓、緑の斜面に立つ袋角の白いトナカイ', '萨纳山下的绿坡上，一头长着茸角的白色驯鹿，山顶云雾缭绕', '구름이 걸린 사나산 아래 초록 비탈에 선, 벨벳 뿔의 흰 순록', 'رنّة بيضاء بقرون مخملية على منحدر أخضر أسفل سانا، وغيمة تستقر على القمة'),
-    'June': ('Kesäkuu', '六月', '六月', '6월', 'يونيو'),
-    'In June the sun never sets. The reindeer keep their own hours.': ('Kesäkuussa aurinko ei laske. Porot elävät omassa rytmissään.', '六月、太陽は沈まない。トナカイは自分の時間で生きている。', '六月，太阳不落。驯鹿有自己的作息。', '6월에는 해가 지지 않습니다. 순록은 저마다의 시간대로 삽니다.', 'في يونيو لا تغرب الشمس. وللرنّة مواعيدها الخاصة.'),
-    'White reindeer below Saana. 15 June 2026.': ('Valkoinen poro Saanan alla. 15.6.2026.', 'サーナ山の麓の白いトナカイ。2026年6月15日。', '萨纳山下的白色驯鹿。2026年6月15日。', '사나산 아래의 흰 순록. 2026년 6월 15일.', 'رنّة بيضاء أسفل سانا. 15 يونيو 2026.'),
-    'Not one ripple.': ('Ei väreen värettä.', 'さざ波ひとつない。', '没有一丝涟漪。', '잔물결 하나 없습니다.', 'لا تموّج واحد.'),
     'A yellow full moon in a violet and blue sky over snow-covered forest': (
         'Keltainen täysikuu violetinsinisellä taivaalla lumisen metsän yllä', '雪に覆われた森の上、紫と青の空に浮かぶ黄色い満月', '积雪森林之上，紫蓝色天空中的一轮黄色满月', '눈 덮인 숲 위, 보랏빛과 푸른빛 하늘에 뜬 노란 보름달', 'بدر أصفر في سماء بنفسجية وزرقاء فوق غابة مكسوة بالثلج'),
-    'Full moon': ('Täysikuu', '満月', '满月', '보름달', 'البدر'),
-    'The sun stays down. The moon does not.': ('Aurinko ei nouse. Kuu nousee.', '太陽は昇らない。月は昇る。', '太阳不升起，月亮会。', '해는 뜨지 않습니다. 달은 뜹니다.', 'الشمس لا تشرق. أما القمر فيطلع.'),
-    'Inari. 3 January 2026.': ('Inari. 3.1.2026.', 'イナリ。2026年1月3日。', '伊纳里。2026年1月3日。', '이나리. 2026년 1월 3일.', 'إيناري. 3 يناير 2026.'),
+
+    # ------------------------------------------------------------ lighter pages, December 2026
+    'Two private houses in the far north of Finland.': ('Kaksi yksityistä taloa pohjoisimmassa Suomessa.', 'フィンランド最北部にある、二軒の私邸。', '芬兰最北端的两座私宅。', '핀란드 최북단의 프라이빗 하우스 두 채.', 'منزلان خاصان في أقصى شمال فنلندا.'),
+    'Kilpisjärvi is further north than most people go. The forest ends here and the open fell begins.': (
+        'Kilpisjärvi on pohjoisempana kuin minne useimmat matkaavat. Metsä loppuu ja avotunturi alkaa.', 'キルピスヤルヴィは、多くの旅行者が訪れる場所よりもさらに北。森がここで終わり、開けた山々が始まります。', '基尔皮斯耶尔维比大多数人到过的地方更北。森林到此为止，开阔的山野由此开始。', '킬피스얘르비는 대부분의 여행자가 가는 곳보다 더 북쪽입니다. 숲은 여기서 끝나고, 탁 트인 산이 시작됩니다.', 'كيلبيسيارفي أبعد شمالًا مما يصل إليه معظم الناس. هنا تنتهي الغابة وتبدأ الجبال المفتوحة.'),
+    'Saana in September.': ('Saana syyskuussa.', '九月のサーナ山。', '九月的萨纳山。', '9월의 사나산.', 'سانا في سبتمبر.'),
+    'A crescent moon in a violet and rose sky over the frozen lake, lit cabin windows in the snow below': (
+        'Kuunsirppi violetin ja roosan sävyisellä taivaalla jäätyneen järven yllä, alhaalla lumessa mökkien valaistuja ikkunoita', '凍った湖の上、菫色と薔薇色の空に浮かぶ三日月。眼下の雪の中に灯る家々の窓', '冰封湖面上空，紫色与玫瑰色天幕中的一弯新月，下方雪地里亮着小屋的窗', '얼어붙은 호수 위 보랏빛과 장밋빛 하늘의 초승달, 아래 눈 속에 불 켜진 오두막 창문들', 'هلال في سماء بنفسجية ووردية فوق البحيرة المتجمدة، وفي الأسفل نوافذ أكواخ مضاءة وسط الثلج'),
+    'Three in the afternoon, December.': ('Joulukuu, kello kolme iltapäivällä.', '十二月、午後三時。', '十二月，下午三点。', '12월, 오후 세 시.', 'ديسمبر، الثالثة بعد الظهر.'),
+    'The living room: a fire in the hanging stove against a grey stone wall, sheepskins on low chairs, a long stone table': (
+        'Olohuone: tuli riipputakassa harmaan kiviseinän edessä, lampaantaljoja matalilla tuoleilla, pitkä kivipöytä', 'リビング。灰色の石壁の前の吊り下げ式暖炉に火が燃え、低い椅子には羊の毛皮、長い石のテーブル', '客厅：灰色石墙前的悬挂式壁炉燃着火，矮椅上铺着羊皮，一张长石桌', '거실: 회색 돌벽 앞 매달린 난로의 불, 낮은 의자 위의 양털, 긴 돌 테이블', 'غرفة المعيشة: نار في الموقد المعلّق أمام جدار حجري رمادي، وجلود خراف على كراسٍ منخفضة، وطاولة حجرية طويلة'),
+    'Northern lights and stars above snow-covered Saana, seen through the living room window': (
+        'Revontulia ja tähtiä lumisen Saanan yllä olohuoneen ikkunasta nähtynä', 'リビングの窓から見る、雪のサーナ山の上のオーロラと星', '从客厅窗户望见的极光与繁星，下方是积雪的萨纳山', '거실 창문으로 보이는, 눈 덮인 사나산 위의 오로라와 별', 'الشفق القطبي والنجوم فوق سانا المكسو بالثلج، من نافذة غرفة المعيشة'),
+    'Steam rising in turquoise light from the outdoor hot tub under a starry sky': (
+        'Höyry nousee turkoosissa valossa ulkopaljusta tähtitaivaan alla', '星空の下、ターコイズ色の光に照らされて屋外のホットタブから立ちのぼる湯気', '星空下，户外热水浴桶在青绿色灯光中升起蒸汽', '별이 뜬 하늘 아래, 야외 온수 욕조에서 청록빛 속에 피어오르는 김', 'بخار يتصاعد في ضوء فيروزي من حوض الاستحمام الساخن الخارجي تحت سماء مرصّعة بالنجوم'),
+    'A new log villa, minutes from the village.': ('Uusi hirsihuvila, kylälle on muutama minuutti.', '新築のログヴィラ。村まではほんの数分です。', '全新的原木别墅，距村庄只有几分钟。', '새로 지은 통나무 빌라. 마을까지 몇 분 거리입니다.', 'فيلا خشبية جديدة، على بُعد دقائق من القرية.'),
+    'The year in Lapland': ('Lapin vuosi', 'ラップランドの一年', '拉普兰的一年', '라플란드의 한 해', 'السنة في لابلاند'),
+    'June. The sun stays up all night.': ('Kesäkuu. Aurinko on ylhäällä koko yön.', '六月。太陽は一晩中沈みません。', '六月。太阳整夜不落。', '6월. 해가 밤새 떠 있습니다.', 'يونيو. الشمس لا تغيب طوال الليل.'),
+    'An off-grid A-frame by a lake. We open it two or three times a year.': (
+        'A-talo järven rannalla, sähköverkon ulkopuolella. Avaamme sen kaksi tai kolme kertaa vuodessa.', '湖畔に建つオフグリッドのAフレーム。扉を開くのは年に2、3回です。', '湖畔的离网A字形木屋。我们每年只开放两三次。', '호숫가의 오프그리드 A프레임. 한 해에 두세 번 문을 엽니다.', 'كوخ على شكل حرف A على ضفة بحيرة، خارج شبكة الكهرباء. نفتحه مرتين أو ثلاثًا في السنة.'),
+    'The house is ours, and it is yours alone while you stay. We answer your messages ourselves.': (
+        'Talo on meidän, ja vierailusi ajan se on vain teidän. Vastaamme viesteihin itse.', '私たち自身の家を、ご滞在中は貸し切りでお使いいただけます。メッセージには私たちが直接お返事します。', '这是我们自己的房子，入住期间完全归您使用。您的信息由我们亲自回复。', '저희가 소유한 집이며, 머무시는 동안에는 온전히 여러분만의 집입니다. 메시지에는 저희가 직접 답합니다.', 'المنزل ملكنا، وهو لكم وحدكم طوال إقامتكم. نردّ على رسائلكم بأنفسنا.'),
+    'Tell us when you would like to come and how many you are. We will reply with a price.': (
+        'Kerro, milloin haluaisit tulla ja montako teitä on. Vastaamme ja kerromme hinnan.', 'ご希望の時期と人数をお知らせください。料金をお返事します。', '请告诉我们您想何时来、一行几人。我们会回复价格。', '언제, 몇 분이 오고 싶으신지 알려주세요. 요금을 답해 드립니다.', 'أخبرونا متى تودّون القدوم وكم عددكم. وسنردّ عليكم بالسعر.'),
+    'An off-grid A-frame by a lake, in old forest.': ('A-talo vanhassa metsässä järven rannalla, sähköverkon ulkopuolella.', '古い森の湖畔に建つ、オフグリッドのAフレーム。', '古老森林中、湖畔的离网A字形木屋。', '오래된 숲속, 호숫가의 오프그리드 A프레임.', 'كوخ على شكل حرف A في غابة عتيقة على ضفة بحيرة، خارج شبكة الكهرباء.'),
+    'Wood for the stove, water from the well.': ('Puut uuniin, vesi kaivosta.', '薪をくべ、井戸から水を汲む。', '炉中添柴，井里打水。', '난로에는 장작을, 물은 우물에서.', 'حطب للموقد، وماء من البئر.'),
+    'We host two or three projects here each year: shoots, workshops, small retreats.': (
+        'Otamme tänne vuosittain kaksi tai kolme projektia: kuvauksia, työpajoja ja pieniä retriittejä.', '毎年2、3件のプロジェクトをお迎えしています。撮影、ワークショップ、少人数のリトリートなど。', '我们每年在此接待两三个项目：拍摄、工作坊、小型静修。', '해마다 두세 건의 프로젝트를 맞이합니다. 촬영, 워크숍, 소규모 리트릿입니다.', 'نستضيف هنا كل سنة مشروعين أو ثلاثة: جلسات تصوير وورش عمل وخلوات صغيرة.'),
+    'The sauna is on.': ('Sauna on lämpiämässä.', 'サウナに火が入りました。', '桑拿正热。', '사우나에 불을 지폈습니다.', 'الساونا دافئة.'),
+    'Autumn.': ('Syksy.', '秋。', '秋天。', '가을.', 'الخريف.'),
+    'Early January.': ('Tammikuun alku.', '一月のはじめ。', '一月初。', '1월 초.', 'أوائل يناير.'),
+    'Good to know': ('Hyvä tietää', '知っておいていただきたいこと', '入住须知', '알아두실 점', 'معلومات مفيدة'),
+    'Tell us what you would do here, when, and with how many people.': (
+        'Kerro, mitä tekisit täällä, milloin ja kuinka monen kanssa.', 'ここで何を、いつ、何名でなさりたいかをお聞かせください。', '请告诉我们您想在这里做什么、何时来、多少人。', '이곳에서 무엇을, 언제, 몇 명이 함께하고 싶으신지 알려주세요.', 'أخبرونا بما تودّون القيام به هنا، ومتى، ومع كم شخص.'),
 
     # ------------------------------------------------------------ home: the house
     'The house under Saana': ('Talo Saanan juurella', 'サーナ山の麓の家', '萨纳山下的房子', '사나산 아래의 집', 'المنزل عند سفح سانا'),
-    'A newly built log villa. Dark timber outside, stone and a fire inside, glass on the side that faces Saana. The village is minutes away.': (
-        'Uusi hirsihuvila. Ulkona tummaa puuta, sisällä kiveä ja tuli, Saanan puolella lasia. Kylä on muutaman minuutin päässä.',
-        '新築のログヴィラ。外は黒い木、内には石と火、サーナ山に向く側はガラス。村までは数分です。',
-        '新建的原木别墅。外面是深色木材，里面是石材与炉火，朝向萨纳山的一侧是玻璃。村庄就在几分钟之外。',
-        '새로 지은 통나무 빌라. 밖은 짙은 목재, 안은 돌과 불, 사나산을 향한 쪽은 유리입니다. 마을까지는 몇 분 거리입니다.',
-        'فيلا خشبية حديثة البناء. خشب داكن في الخارج، وحجر ونار في الداخل، وزجاج في الجهة المطلّة على سانا. القرية على بُعد دقائق.'),
     'Guests': ('Vieraita', '定員', '入住人数', '인원', 'الضيوف'),
     'Six': ('Kuusi', '6名', '六人', '6명', 'ستة'),
     'Bedrooms': ('Makuuhuoneita', '寝室', '卧室', '침실', 'غرف النوم'),
@@ -216,15 +144,7 @@ T = {
     'Hot tub, glazed terraces': ('Palju, lasitetut terassit', '屋外ホットタブ、ガラス張りのテラス', '户外热水浴池、玻璃露台', '온수 욕조, 유리 테라스', 'حوض ماء ساخن وشرفات زجاجية'),
     'dt|Inside': ('Sisällä', '屋内', '室内', '실내', 'في الداخل'),
     'Fireplace, kitchen': ('Takka, keittiö', '暖炉、キッチン', '壁炉、厨房', '벽난로, 주방', 'مدفأة ومطبخ'),
-    'The outdoor hot tub on its deck in blue dusk, Saana fell pink beyond the birches': (
-        'Ulkopalju terassilla sinisessä hämärässä, Saana vaaleanpunaisena koivujen takana', '青い夕暮れのデッキにある屋外ホットタブ。白樺の向こうに桃色のサーナ山', '蓝色暮光中露台上的户外热水浴池，桦树之后是粉色的萨纳山', '푸른 해질녘 데크 위의 야외 온수 욕조, 자작나무 너머 분홍빛 사나산', 'حوض الماء الساخن على منصته في زرقة الغسق، وسانا وردي خلف أشجار البتولا'),
-    'Hot tub, facing Saana': ('Palju, näkymä Saanalle', 'サーナ山に向くホットタブ', '面向萨纳山的热水浴池', '사나산을 마주한 온수 욕조', 'حوض الماء الساخن مقابل سانا'),
-    'Bed under the timber gable of the sleeping loft': ('Sänky makuuparven puisen päädyn alla', 'ロフトの木の切妻屋根の下に置かれたベッド', '睡眠阁楼木质山墙下的床', '침실 다락의 목재 박공 아래 놓인 침대', 'سرير تحت السقف الخشبي المائل لعلّية النوم'),
-    'Sleeping loft': ('Makuuparvi', 'ロフトの寝室', '睡眠阁楼', '침실 다락', 'علّية النوم'),
     'Bedroom with a floor-to-ceiling window onto the snow': ('Makuuhuone, jossa lattiasta kattoon ulottuva ikkuna lumiseen maisemaan', '雪景色に面した床から天井までの窓がある寝室', '卧室，落地窗外是雪景', '눈 풍경이 보이는 통창이 있는 침실', 'غرفة نوم بنافذة من الأرض إلى السقف تطل على الثلج'),
-    'Bedroom': ('Makuuhuone', '寝室', '卧室', '침실', 'غرفة النوم'),
-    'Bathroom in dark stone with a lit mirror': ('Tumma kivinen kylpyhuone ja valaistu peili', '黒い石のバスルームと灯りのついた鏡', '深色石材浴室与带灯的镜子', '어두운 돌로 마감한 욕실과 조명 거울', 'حمّام بحجر داكن ومرآة مضاءة'),
-    'Bathroom': ('Kylpyhuone', 'バスルーム', '浴室', '욕실', 'الحمّام'),
 
     # ------------------------------------------------------------ home: second house, credits
     'From the air at dusk: a lit A-frame cabin and its sauna cabin alone in snow-covered forest, smoke rising from the chimney': (
@@ -232,26 +152,8 @@ T = {
     'The second house': ('Toinen talo', '二つ目の家', '第二座房子', '두 번째 집', 'المنزل الثاني'),
     'h1|Inari': ('Inari', 'イナリ', '伊纳里', '이나리', 'إيناري'),
     'h2|Inari': ('Inari', 'イナリ', '伊纳里', '이나리', 'إيناري'),
-    'An off-grid A-frame alone in old forest, on the shore of a lake. We open it two or three times a year.': (
-        'A-talo sähköverkon ulkopuolella, yksin vanhassa metsässä järven rannalla. Avaamme sen kaksi tai kolme kertaa vuodessa.',
-        '古い森の中、湖のほとりにぽつんと建つオフグリッドのAフレーム。扉を開くのは、年に2、3回だけです。',
-        '古老森林中、湖岸边独自伫立的离网A字形木屋。我们每年只开放两三次。',
-        '오래된 숲속 호숫가에 홀로 선 오프그리드 A프레임. 한 해에 두세 번만 문을 엽니다.',
-        'كوخ على شكل حرف A خارج شبكة الكهرباء، وحيد في غابة عتيقة على ضفة بحيرة. نفتحه مرتين أو ثلاثًا في السنة.'),
     'See the second house': ('Katso toinen talo', '二つ目の家を見る', '看看第二座房子', '두 번째 집 보기', 'تعرّف على المنزل الثاني'),
     'A private house': ('Yksityinen talo', '一軒の私邸', '一座私宅', '개인의 집', 'منزل خاص'),
-    'This is a private house, not a hotel. There is no reception, no butler and no chef. There is a key, a warm house and a host who answers personally.': (
-        'Tämä on yksityinen talo, ei hotelli. Täällä ei ole vastaanottoa, hovimestaria eikä kokkia. On avain, lämmin talo ja isäntä, joka vastaa itse.',
-        'ここはホテルではなく、一軒の私邸です。フロントも、バトラーも、シェフもいません。あるのは鍵と、暖かい家と、自らお返事するホストです。',
-        '这是一座私宅，不是酒店。没有前台，没有管家，也没有厨师。有的是一把钥匙、一座温暖的房子，和一位亲自回复您的主人。',
-        '이곳은 호텔이 아니라 개인의 집입니다. 프런트도, 집사도, 셰프도 없습니다. 열쇠 하나와 따뜻한 집, 그리고 직접 답하는 호스트가 있습니다.',
-        'هذا منزل خاص وليس فندقًا. لا استقبال هنا ولا خادم ولا طاهٍ. هناك مفتاح ومنزل دافئ ومضيف يردّ عليكم بنفسه.'),
-    'If you want a concierge on call, we are the wrong place, and we would rather say so now.': (
-        'Jos kaipaat conciergea, olemme väärä paikka, ja sanomme sen mieluummin nyt.',
-        'いつでも呼べるコンシェルジュをお望みなら、ここは合いません。それを先にお伝えしておきたいのです。',
-        '如果您需要随叫随到的礼宾服务，这里并不合适，我们宁愿现在就说明白。',
-        '언제든 부를 수 있는 컨시어지를 원하신다면 이곳은 맞지 않습니다. 그 말씀을 미리 드리고 싶습니다.',
-        'إن كنتم تريدون خدمة كونسيرج تحت الطلب فلسنا المكان المناسب، ونفضّل أن نقول ذلك الآن.'),
     'Getting here': ('Saapuminen', 'アクセス', '如何抵达', '오시는 길', 'كيفية الوصول'),
     'Fly to': ('Lennä', '空港', '飞往', '도착 공항', 'المطار'),
     'Tromsø, Norway': ('Tromssaan, Norjaan', 'ノルウェー、トロムソ', '挪威特罗姆瑟', '노르웨이 트롬쇠', 'ترومسو، النرويج'),
@@ -264,12 +166,6 @@ T = {
 
     # ------------------------------------------------------------ forms
     'Request your dates': ('Kysy ajankohtaa', 'ご希望の日程をお知らせください', '咨询您的日期', '원하시는 일정을 알려주세요', 'اطلب تواريخك'),
-    'Tell us when you would like to come and who is travelling. We reply personally with availability and a price for your dates.': (
-        'Kerro, milloin haluaisit tulla ja keitä on matkassa. Vastaamme itse ja kerromme, onko talo vapaa ja mitä ajankohtasi maksaa.',
-        'ご希望の時期と、ご一緒される方をお知らせください。空き状況とその日程の料金を、私たちが直接お返事します。',
-        '请告诉我们您想何时来、与谁同行。我们会亲自回复，告知是否有空房以及您所选日期的价格。',
-        '언제, 누구와 오고 싶으신지 알려주세요. 이용 가능 여부와 해당 일정의 요금을 저희가 직접 답해 드립니다.',
-        'أخبرونا متى تودّون القدوم ومن سيسافر معكم. نردّ عليكم شخصيًا بالمواعيد المتاحة والسعر لتواريخكم.'),
     'Or write to': ('Tai kirjoita osoitteeseen', 'メールでも承ります：', '或写信至', '이메일로도 보내실 수 있습니다:', 'أو راسلونا على'),
     'Name': ('Nimi', 'お名前', '姓名', '이름', 'الاسم'),
     'Email': ('Sähköposti', 'メールアドレス', '电子邮箱', '이메일', 'البريد الإلكتروني'),
@@ -284,61 +180,15 @@ T = {
 
     # ------------------------------------------------------------ inari
     'Propose a project': ('Ehdota projektia', '企画を提案する', '提出您的计划', '프로젝트 제안하기', 'اقترح مشروعًا'),
-    'An off-grid A-frame alone in old forest, on the shore of a lake. No neighbours, no mains power, no road in winter.': (
-        'A-talo sähköverkon ulkopuolella, yksin vanhassa metsässä järven rannalla. Ei naapureita, ei verkkovirtaa, ei tietä talvella.',
-        '古い森の中、湖のほとりにぽつんと建つオフグリッドのAフレーム。隣人も、電力網も、冬の道もありません。',
-        '古老森林中、湖岸边独自伫立的离网A字形木屋。没有邻居，没有电网，冬天也没有路。',
-        '오래된 숲속 호숫가에 홀로 선 오프그리드 A프레임. 이웃도, 전력망도, 겨울 길도 없습니다.',
-        'كوخ على شكل حرف A خارج شبكة الكهرباء، وحيد في غابة عتيقة على ضفة بحيرة. لا جيران، ولا كهرباء عامة، ولا طريق في الشتاء.'),
-    'Here you make the day yourself: wood in the stove, sun on the panels, water from the well.': (
-        'Täällä päivän tekee itse: puita uuniin, aurinkoa paneeleihin, vettä kaivosta.',
-        'ここでは、一日を自分の手でつくります。ストーブに薪を、パネルに陽を、井戸から水を。',
-        '在这里，一天由您亲手打造：炉中的柴，板上的阳光，井里的水。',
-        '여기서는 하루를 직접 만듭니다. 스토브에는 장작을, 패널에는 햇빛을, 우물에서는 물을.',
-        'هنا تصنعون يومكم بأنفسكم: حطب في الموقد، وشمس على الألواح، وماء من البئر.'),
-    'The cabin stands on its own shore, with no neighbours and no mains electricity. It is not rented by the night.': (
-        'Mökki seisoo omalla rannallaan ilman naapureita ja verkkosähköä. Sitä ei vuokrata öiksi.',
-        '小屋は専用の岸辺に建ち、隣家も電力網もありません。一泊単位での貸し出しはしていません。',
-        '木屋坐落在自己的湖岸上，没有邻居，也没有市电。它不按晚出租。',
-        '오두막은 전용 물가에 서 있으며, 이웃도 전력망도 없습니다. 하룻밤 단위로는 빌려드리지 않습니다.',
-        'يقف الكوخ على ضفته الخاصة، بلا جيران وبلا كهرباء عامة. ولا يؤجَّر بالليلة.'),
-    'Each year we host two or three projects here: shoots, workshops, small retreats. People for whom the silence is part of the work.': (
-        'Joka vuosi otamme tänne kaksi tai kolme projektia: kuvauksia, työpajoja, pieniä retriittejä. Ihmisiä, joille hiljaisuus on osa työtä.',
-        '毎年ここに迎えるのは、2、3件のプロジェクトだけ。撮影、ワークショップ、小さなリトリート。静けさが仕事の一部である人たちのための場所です。',
-        '每年我们在这里接待两三个项目：拍摄、工作坊、小型静修。来的都是把寂静当作工作一部分的人。',
-        '해마다 이곳에서 두세 개의 프로젝트를 맞이합니다. 촬영, 워크숍, 작은 리트릿. 고요함이 작업의 일부인 사람들입니다.',
-        'نستضيف هنا كل عام مشروعين أو ثلاثة: جلسات تصوير، وورش عمل، وخلوات صغيرة. لأناس يعدّون الصمت جزءًا من عملهم.'),
     'The living room in daylight: pale timber walls, a white sofa, a sheepskin chair and tall windows onto the snow': (
         'Olohuone päivänvalossa: vaaleat puuseinät, valkoinen sohva, lampaantaljatuoli ja korkeat ikkunat lumiseen maisemaan', '昼の光のリビング。淡い木の壁、白いソファ、羊毛皮の椅子、雪景色に面した高い窓', '日光下的客厅：浅色木墙、白色沙发、羊皮椅，高窗外是雪', '낮 빛이 드는 거실: 밝은 목재 벽, 흰 소파, 양털 의자, 눈이 보이는 높은 창', 'غرفة المعيشة في ضوء النهار: جدران خشبية فاتحة وأريكة بيضاء وكرسي من فرو الغنم ونوافذ عالية تطل على الثلج'),
-    'Inside': ('Sisällä', '室内', '室内', '실내', 'في الداخل'),
-    'One large room for living and cooking. Daylight does the rest.': (
-        'Yksi iso huone oleskeluun ja ruoanlaittoon. Päivänvalo hoitaa loput.', '暮らしと料理のための、大きな一部屋。あとは陽の光にまかせます。', '起居与烹饪共用一间大屋，其余交给日光。', '생활하고 요리하는 큰 방 하나. 나머지는 햇빛이 합니다.', 'غرفة واحدة كبيرة للمعيشة والطهي، وضوء النهار يتكفّل بالباقي.'),
-    'Living room.': ('Olohuone.', 'リビング。', '客厅。', '거실.', 'غرفة المعيشة.'),
     'A white wood-burning range against dark red tiles, firewood stacked beside it': (
         'Valkoinen puuhella tummanpunaisten laattojen edessä, vieressä polttopuita', '深い赤のタイルを背にした白い薪の調理ストーブと、積まれた薪', '深红色瓷砖前的白色柴火灶，旁边堆着木柴', '짙은 붉은색 타일 앞의 흰 장작 레인지와 옆에 쌓인 장작', 'موقد حطب أبيض أمام بلاط أحمر داكن وبجانبه حطب مكدّس'),
     'Heat': ('Lämpö', '暖', '供暖', '난방', 'التدفئة'),
-    'The wood stove heats the house and cooks the dinner.': ('Puuhella lämmittää talon ja kypsentää illallisen.', '薪ストーブが家を暖め、夕食もつくります。', '柴火炉既暖房子，也煮晚餐。', '장작 스토브가 집을 데우고 저녁도 짓습니다.', 'موقد الحطب يدفئ المنزل ويطهو العشاء.'),
-    'Kitchen.': ('Keittiö.', 'キッチン。', '厨房。', '주방.', 'المطبخ.'),
     'A bed under the roof, facing a picture window full of snow-covered pines': (
         'Sänky katon alla, edessä maisemaikkuna täynnä lumisia mäntyjä', '屋根の下のベッド。正面の大きな窓いっぱいに雪をかぶった松', '屋顶下的床，正对满是雪松的观景窗', '지붕 아래 침대, 눈 덮인 소나무로 가득한 전망창을 마주한 모습', 'سرير تحت السقف أمام نافذة واسعة تملؤها أشجار صنوبر مكسوة بالثلج'),
-    'Sleep': ('Uni', '眠り', '睡眠', '잠자리', 'النوم'),
-    'A loft with a double bed. A separate bedroom with another.': (
-        'Parvella parivuode, erillisessä makuuhuoneessa toinen.', 'ロフトにダブルベッド。別の寝室にもう一台。', '阁楼有一张双人床，独立卧室里还有一张。', '다락에 더블 침대 하나, 별도 침실에 또 하나.', 'علّية بسرير مزدوج، وغرفة نوم منفصلة بسرير آخر.'),
-    'Under the roof.': ('Katon alla.', '屋根の下。', '屋顶之下。', '지붕 아래.', 'تحت السقف.'),
-    'Inside the dark timber sauna: a wood stove with a fire in it, and a window onto the frozen lake': (
-        'Tumma puusauna sisältä: kiukaassa palaa tuli, ikkunasta näkyy jäätynyt järvi', '黒い木のサウナの中。火の入った薪ストーブと、凍った湖に面した窓', '深色木质桑拿房内：炉火正燃，窗外是冰湖', '짙은 목재 사우나 내부: 불이 타는 장작 스토브와 얼어붙은 호수가 보이는 창', 'داخل الساونا الخشبية الداكنة: موقد حطب مشتعل ونافذة تطل على البحيرة المتجمدة'),
-    'Sauna': ('Sauna', 'サウナ', '桑拿', '사우나', 'الساونا'),
-    'The sauna has its own cabin by the shore, with room upstairs for two.': (
-        'Saunalla on oma mökki rannassa, ja sen yläkerrassa nukkuu kaksi.', 'サウナは岸辺の独立した小屋に。2階には二人が眠れます。', '桑拿在岸边有自己的小屋，楼上可睡两人。', '사우나는 물가의 별채에 있고, 위층에서 두 사람이 잘 수 있습니다.', 'للساونا كوخها الخاص على الضفة، وفي طابقه العلوي متسع لشخصين.'),
-    'Sauna cabin, looking at the lake.': ('Saunamökki, näkymä järvelle.', '湖を望むサウナ小屋。', '桑拿小屋，望向湖面。', '호수를 바라보는 사우나 오두막.', 'كوخ الساونا مطلًّا على البحيرة.'),
     'The sauna cabin at night among frost-covered trees, fire glowing in its window and sparks rising from the chimney': (
         'Saunamökki yöllä huurteisten puiden keskellä, tuli hehkuu ikkunassa ja kipinöitä nousee piipusta', '夜、霜をまとった木々に囲まれたサウナ小屋。窓に火が揺れ、煙突から火の粉が舞う', '夜里挂霜林木间的桑拿小屋，窗中火光，烟囱飞出火星', '밤, 서리 덮인 나무 사이의 사우나 오두막. 창에는 불빛이, 굴뚝에는 불티가 오르는 모습', 'كوخ الساونا ليلًا بين أشجار يكسوها الصقيع، والنار تتوهّج في نافذته والشرر يتصاعد من المدخنة'),
-    'After dark': ('Pimeän tultua', '日が暮れて', '入夜之后', '어두워진 뒤', 'بعد حلول الظلام'),
-    'The sauna, lit. Everything else is forest.': ('Sauna lämpiää. Kaikki muu on metsää.', 'サウナに灯り。あとはすべて、森。', '桑拿亮着灯，其余皆是森林。', '불 밝힌 사우나. 나머지는 모두 숲입니다.', 'الساونا مضاءة، وكل ما عداها غابة.'),
-    'Sauna cabin.': ('Saunamökki.', 'サウナ小屋。', '桑拿小屋。', '사우나 오두막.', 'كوخ الساونا.'),
-    'Before you ask': ('Ennen kuin kysyt', 'お問い合わせの前に', '在您询问之前', '문의하시기 전에', 'قبل أن تسألوا'),
-    'This house asks something of you. Know what it is before you come.': (
-        'Tämä talo vaatii jotain myös sinulta. Tiedä mitä, ennen kuin tulet.', 'この家は、訪れる人にも少しの働きを求めます。それが何かを、いらっしゃる前に知っておいてください。', '这座房子对您也有所要求。来之前，请先了解。', '이 집은 손님에게도 몫을 요구합니다. 오시기 전에 그것이 무엇인지 알아두세요.', 'هذا المنزل يطلب منكم شيئًا في المقابل. اعرفوا ما هو قبل أن تأتوا.'),
     'A wood stove. You keep it going.': ('Puuhella. Sinä pidät tulen yllä.', '薪ストーブ。火の番はご自身で。', '柴火炉。由您照看炉火。', '장작 스토브. 불은 직접 지키셔야 합니다.', 'موقد حطب. أنتم من يُبقيه مشتعلًا.'),
     'Power': ('Sähkö', '電気', '电力', '전기', 'الكهرباء'),
     'Solar panels and a battery bank': ('Aurinkopaneelit ja akusto', '太陽光パネルと蓄電池', '太阳能板与蓄电池组', '태양광 패널과 배터리', 'ألواح شمسية وبطاريات'),
@@ -348,12 +198,6 @@ T = {
     'Three double beds': ('Kolme parivuodetta', 'ダブルベッド3台', '三张双人床', '더블 침대 3개', 'ثلاثة أسرّة مزدوجة'),
     'Road': ('Tie', '道', '道路', '길', 'الطريق'),
     'Unmaintained. Snowmobile in winter.': ('Ei kunnossapitoa. Talvella moottorikelkalla.', '整備なし。冬はスノーモービルで。', '无人养护。冬季乘雪地摩托。', '관리되지 않는 길. 겨울에는 스노모빌로.', 'بلا صيانة. بعربة الثلج في الشتاء.'),
-    'Tell us what you would do here, when, and with how many people. We read every proposal ourselves and answer personally.': (
-        'Kerro, mitä tekisit täällä, milloin ja kuinka monen kanssa. Luemme jokaisen ehdotuksen itse ja vastaamme henkilökohtaisesti.',
-        'ここで何を、いつ、何名でなさりたいかをお聞かせください。すべてのご提案を私たち自身が読み、直接お返事します。',
-        '请告诉我们您想在这里做什么、何时来、几个人。每一份提案我们都会亲自阅读并回复。',
-        '이곳에서 무엇을, 언제, 몇 분이서 하고 싶으신지 알려주세요. 모든 제안을 저희가 직접 읽고 답해 드립니다.',
-        'أخبرونا بما تودّون فعله هنا، ومتى، وكم عددكم. نقرأ كل اقتراح بأنفسنا ونردّ شخصيًا.'),
     'When': ('Milloin', '時期', '时间', '시기', 'متى'),
     'How many people': ('Kuinka monta henkeä', '人数', '人数', '인원', 'عدد الأشخاص'),
     'What do you have in mind?': ('Mitä sinulla on mielessä?', 'どのようなことをお考えですか？', '您有什么想法？', '어떤 계획이신가요?', 'ما الذي تفكرون فيه؟'),
