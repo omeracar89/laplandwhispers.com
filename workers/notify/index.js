@@ -5,10 +5,11 @@ export default {
     if (request.method !== 'POST') return new Response('method', { status: 405 });
     const { subject, text, replyTo } = await request.json();
     try {
-      await env.EMAIL.send({
+      const sent = await env.EMAIL.send({
         to: env.NOTIFY_TO, from: { email: env.NOTIFY_FROM, name: 'Lapland Whispers' },
         replyTo, subject, text,
       });
+      console.log('mail sent', sent && sent.messageId);   // look up delivery by this id
       return new Response('sent');
     } catch (e) {
       console.error('mail failed', e.code, e.message);
