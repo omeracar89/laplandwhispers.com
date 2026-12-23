@@ -11,7 +11,8 @@ Staattinen sivusto (HTML, CSS, vähän JavaScriptiä). Julkaisu: Cloudflare Page
 - `css/lang.css`: kielivalikko ja kielikohtainen typografia
 - `assets/`: kuvat (WebP) ja filmi; `fonts/`: Newsreader ja Albert Sans (OFL)
 - `js/site.js`: filmi, mukana kulkeva painike, lomakkeet
-- `functions/api/enquiry.js`: lomakkeen vastaanotto (Pages Function; KV-sidos `ENQUIRIES`, valinnainen sähköpostisidos `EMAIL`)
+- `functions/api/enquiry.js`: lomakkeen vastaanotto (Pages Function; KV-sidos `ENQUIRIES`, palvelusidos `NOTIFIER`)
+- `../workers/notify/`: Worker `laplandwhispers-notify`, joka lähettää kyselyilmoituksen (sidos `EMAIL`, muuttujat `NOTIFY_TO` ja `NOTIFY_FROM`)
 - `_headers`, `_redirects`: välimuisti, esikatselun piilotus hakukoneilta, ohjaukset vanhoista osoitteista
 
 Muut `tools/`-kansion skriptit tuottivat alkuperäiset englanninkieliset sivut. Ne lukevat kuvat työkoneen kansioista, joten sivuja ei rakenneta tästä reposta sellaisenaan.

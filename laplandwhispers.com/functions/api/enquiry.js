@@ -1,6 +1,6 @@
 // POST /api/enquiry – receives the request forms.
 // Every request is stored first (KV binding ENQUIRIES); a notification is then sent if the
-// email binding (EMAIL) is configured. The form only reports success when the request was kept.
+// mail Worker (service binding NOTIFIER, workers/notify) is connected. The form only reports success when the request was kept.
 const LIMIT = 4000;
 const KEEP_SECONDS = 720 * 24 * 3600;   // the privacy notice promises deletion within 24 months
 const clean = (v) => String(v == null ? '' : v).replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').trim().slice(0, LIMIT);
@@ -24,15 +24,16 @@ export async function onRequestPost({ request, env }) {
   if (env.ENQUIRIES) {
     try { await env.ENQUIRIES.put(`${item.at}_${crypto.randomUUID().slice(0, 8)}`, JSON.stringify(item), { expirationTtl: KEEP_SECONDS }); stored = true; } catch (e) { console.error('store failed', e); }
   }
-  if (env.EMAIL && env.NOTIFY_TO && env.NOTIFY_FROM) {
+  if (env.NOTIFIER) {
     const lines = [
       `New ${item.kind === 'inari' ? 'Inari project proposal' : 'Kilpisjärvi request'}`, '',
       `Name: ${item.name}`, `Email: ${item.email}`, `House: ${item.house}`, `Guests: ${item.guests}`,
       `Dates: ${item.dates}`, `Country: ${item.country}`, `Page language: ${item.lang}`, '', item.message, '', `Sent ${item.at} from ${item.page}`,
     ];
     try {
-      await env.EMAIL.send({ to: env.NOTIFY_TO, from: env.NOTIFY_FROM, replyTo: item.email,
-        subject: `Lapland Whispers: ${item.name} (${item.kind})`, text: lines.join('\n') });
+      const r = await env.NOTIFIER.fetch('https://notify/', { method: 'POST', body: JSON.stringify({
+        subject: `Lapland Whispers: ${item.name.replace(/\s+/g, ' ')} (${item.kind})`, text: lines.join('\n'), replyTo: item.email }) });
+      if (!r.ok) throw new Error(await r.text());
       mailed = true;
     } catch (e) { console.error('mail failed', e); }
   }
