@@ -91,16 +91,8 @@ T = {
         'أما لابلاند التي نعرفها فتبدأ أبعد شمالًا، حيث تنحسر الغابة أمام الجبال المكشوفة. منزل واحد لا يشارككم فيه أحد، ويوم ليس في جدوله سوى الضوء.'),
 
     # ------------------------------------------------------------ home: one day in December
-    'Saana fell in deep blue twilight, its summit just catching pink light': (
-        'Saana sinisessä hämärässä, huippu saa juuri vaaleanpunaista valoa', '青い薄明のなかのサーナ山。山頂だけが淡い桃色に染まる', '深蓝暮光中的萨纳山，山顶刚刚染上粉色', '짙푸른 여명 속의 사나산, 정상에 막 분홍빛이 닿은 모습', 'جبل سانا في زرقة الغسق وقمته يلامسها ضوء وردي'),
-    '09:39': ('9.39', '9:39', '09:39', '09:39', '09:39'),
-    'First colour on Saana. The sun itself will not rise today.': (
-        'Ensimmäinen väri Saanalla. Aurinko ei tänään nouse.', 'サーナ山に最初の色。今日、太陽は昇りません。', '萨纳山上的第一抹颜色。今天太阳不会升起。', '사나산에 닿은 첫 빛깔. 오늘 해는 뜨지 않습니다.', 'أول لون على سانا. الشمس نفسها لن تشرق اليوم.'),
-    'Saana, 1,029 m, from above the village. 14 December 2026.': (
-        'Saana, 1 029 m, kylän yläpuolelta. 14.12.2026.', 'サーナ山、標高1,029m。村の上空から。2026年12月14日。', '萨纳山，海拔1029米，摄于村庄上空。2026年12月14日。', '사나산, 해발 1,029m, 마을 위에서. 2026년 12월 14일.', 'سانا، 1029 مترًا، من فوق القرية. 14 ديسمبر 2026.'),
     'A green band of northern lights over snow-covered Saana, the village lights at its foot': (
         'Vihreä revontulivyö lumisen Saanan yllä, kylän valot sen juurella', '雪に覆われたサーナ山にかかる緑のオーロラ。麓には村の灯り', '积雪的萨纳山上空一道绿色极光，山脚是村庄的灯火', '눈 덮인 사나산 위의 초록빛 오로라 띠, 산기슭의 마을 불빛', 'شريط أخضر من الشفق القطبي فوق سانا المكسو بالثلج وأضواء القرية عند سفحه'),
-    'By three in the afternoon it is night.': ('Kolmelta iltapäivällä on yö.', '午後三時には、もう夜。', '下午三点，已是黑夜。', '오후 세 시면 이미 밤입니다.', 'في الثالثة بعد الظهر يحلّ الليل.'),
     'Northern lights over Saana and the village. 18 December 2026.': (
         'Revontulet Saanan ja kylän yllä. 18.12.2026.', 'サーナ山と村の上のオーロラ。2026年12月18日。', '萨纳山与村庄上空的极光。2026年12月18日。', '사나산과 마을 위의 오로라. 2026년 12월 18일.', 'الشفق القطبي فوق سانا والقرية. 18 ديسمبر 2026.'),
     "See tonight's sky, live from the house": ('Katso tämän illan taivas suorana talolta', '今夜の空を、家からのライブ映像で', '从房子直播，看今晚的天空', '집에서 생중계하는 오늘 밤 하늘 보기', 'شاهد سماء الليلة مباشرة من المنزل'),
@@ -153,15 +145,9 @@ T = {
     'Autumn': ('Syksy', '秋', '秋', '가을', 'الخريف'),
     'Coffee by the fire. Fish on a board.': ('Kahvi tulilla. Kala laudalla.', '火のそばにコーヒー。板の上に魚。', '火边煮着咖啡，木板上烤着鱼。', '불 곁에는 커피, 나무판 위에는 생선.', 'قهوة بجانب النار. وسمك على لوح خشب.'),
     'Open fire on autumn ground.': ('Avotuli ruskan keskellä.', '秋の大地での焚き火。', '秋日大地上的篝火。', '가을 땅 위의 모닥불.', 'نار مكشوفة على أرض خريفية.'),
-    'A nearly white open landscape under snow, one small bare plant in the middle': (
-        'Lähes valkoinen, avoin lumimaisema, keskellä yksi pieni lehdetön kasvi', '雪に覆われたほぼ真っ白な平原。中央に小さな裸の草木がひとつ', '积雪覆盖、几乎全白的旷野，中央有一株光秃的小植物', '눈에 덮여 거의 하얗게 보이는 벌판, 한가운데 잎 없는 작은 식물 하나', 'مشهد مفتوح شبه أبيض تحت الثلج، وفي وسطه نبتة صغيرة عارية'),
-    'Snow': ('Lumi', '雪', '雪', '눈', 'الثلج'),
-    'Then white, until the horizon goes.': ('Sitten valkoista, kunnes horisontti katoaa.', 'やがて白く、地平線が消えるまで。', '然后是白，直到地平线消失。', '그리고 하얗게, 지평선이 사라질 때까지.', 'ثم بياض، حتى يختفي الأفق.'),
-    'Open ground under snow.': ('Aukeaa lumen alla.', '雪の下の平原。', '积雪下的旷野。', '눈 덮인 벌판.', 'أرض مفتوحة تحت الثلج.'),
     'A still lake in pale rose light, mist along the forest shore and one dark rock in the water': (
         'Tyyni järvi vaaleanpunertavassa valossa, usvaa metsärannassa ja yksi tumma kivi vedessä', '淡い薔薇色の光の中の静かな湖。森の岸辺に靄、水面に黒い岩がひとつ', '淡玫瑰色光线中的平静湖面，林岸薄雾，水中一块深色岩石', '옅은 장밋빛 속의 잔잔한 호수, 숲 기슭의 물안개와 물 위의 검은 바위 하나', 'بحيرة ساكنة في ضوء وردي شاحب، وضباب على ضفة الغابة وصخرة داكنة وسط الماء'),
     'Open water': ('Avovesi', '水のある季節', '湖水初开', '물이 열리면', 'الماء المكشوف'),
-    'And then the ice is gone.': ('Ja sitten jäät ovat poissa.', 'そして、氷が消える。', '然后，冰就不见了。', '그리고 얼음이 사라집니다.', 'ثم يختفي الجليد.'),
     'Mist on a forest lake.': ('Usvaa metsäjärvellä.', '森の湖にかかる靄。', '林中湖上的薄雾。', '숲속 호수의 물안개.', 'ضباب على بحيرة في الغابة.'),
 
     # ------------------------------------------------------------ Inari: the year outside
@@ -194,6 +180,23 @@ T = {
     'March': ('Maaliskuu', '三月', '三月', '3월', 'مارس'),
     'The windows are lit. So is the sky.': ('Ikkunoissa on valo. Taivaalla myös.', '窓に灯り。空にも。', '窗亮着，天空也亮着。', '창에 불이 켜졌습니다. 하늘에도.', 'النوافذ مضاءة. وكذلك السماء.'),
     '4 March 2021.': ('4.3.2021.', '2021年3月4日。', '2021年3月4日。', '2021년 3월 4일.', '4 مارس 2021.'),
+
+    'Saana fell in autumn colours reflected in a still lake, seen through yellow birch leaves': (
+        'Ruskan värinen Saana heijastuu tyyneen järveen, etualalla keltaisia koivunlehtiä', '黄色い白樺の葉越しに見る、静かな湖に映る紅葉のサーナ山', '透过金黄的桦树叶，看秋色中的萨纳山倒映在平静的湖面', '노란 자작나무 잎 사이로 보이는, 잔잔한 호수에 비친 단풍 든 사나산', 'سانا بألوان الخريف منعكسًا في بحيرة ساكنة، من خلال أوراق بتولا صفراء'),
+    'In September, Saana turns gold.': ('Syyskuussa Saana muuttuu kultaiseksi.', '九月、サーナ山は金色になる。', '九月，萨纳山变成金色。', '9월이면 사나산은 금빛이 됩니다.', 'في سبتمبر يصير سانا ذهبيًا.'),
+    'Saana, 1,029 m. 18 September 2026.': ('Saana, 1 029 m. 18.9.2026.', 'サーナ山、標高1,029m。2026年9月18日。', '萨纳山，海拔1029米。2026年9月18日。', '사나산, 해발 1,029m. 2026년 9월 18일.', 'سانا، 1029 مترًا. 18 سبتمبر 2026.'),
+    'In December, it is night by three in the afternoon.': ('Joulukuussa on yö jo kolmelta iltapäivällä.', '十二月は、午後三時にはもう夜。', '十二月，下午三点已是黑夜。', '12월에는 오후 세 시면 이미 밤입니다.', 'في ديسمبر يحلّ الليل في الثالثة بعد الظهر.'),
+    'A white reindeer with velvet antlers on a green slope below Saana, cloud resting on the summit': (
+        'Valkoinen poro, sarvet nahassa, vihreällä rinteellä Saanan alla, pilvi lepää huipulla', '雲のかかるサーナ山の麓、緑の斜面に立つ袋角の白いトナカイ', '萨纳山下的绿坡上，一头长着茸角的白色驯鹿，山顶云雾缭绕', '구름이 걸린 사나산 아래 초록 비탈에 선, 벨벳 뿔의 흰 순록', 'رنّة بيضاء بقرون مخملية على منحدر أخضر أسفل سانا، وغيمة تستقر على القمة'),
+    'June': ('Kesäkuu', '六月', '六月', '6월', 'يونيو'),
+    'In June the sun never sets. The reindeer keep their own hours.': ('Kesäkuussa aurinko ei laske. Porot elävät omassa rytmissään.', '六月、太陽は沈まない。トナカイは自分の時間で生きている。', '六月，太阳不落。驯鹿有自己的作息。', '6월에는 해가 지지 않습니다. 순록은 저마다의 시간대로 삽니다.', 'في يونيو لا تغرب الشمس. وللرنّة مواعيدها الخاصة.'),
+    'White reindeer below Saana. 15 June 2026.': ('Valkoinen poro Saanan alla. 15.6.2026.', 'サーナ山の麓の白いトナカイ。2026年6月15日。', '萨纳山下的白色驯鹿。2026年6月15日。', '사나산 아래의 흰 순록. 2026년 6월 15일.', 'رنّة بيضاء أسفل سانا. 15 يونيو 2026.'),
+    'Not one ripple.': ('Ei väreen värettä.', 'さざ波ひとつない。', '没有一丝涟漪。', '잔물결 하나 없습니다.', 'لا تموّج واحد.'),
+    'A yellow full moon in a violet and blue sky over snow-covered forest': (
+        'Keltainen täysikuu violetinsinisellä taivaalla lumisen metsän yllä', '雪に覆われた森の上、紫と青の空に浮かぶ黄色い満月', '积雪森林之上，紫蓝色天空中的一轮黄色满月', '눈 덮인 숲 위, 보랏빛과 푸른빛 하늘에 뜬 노란 보름달', 'بدر أصفر في سماء بنفسجية وزرقاء فوق غابة مكسوة بالثلج'),
+    'Full moon': ('Täysikuu', '満月', '满月', '보름달', 'البدر'),
+    'The sun stays down. The moon does not.': ('Aurinko ei nouse. Kuu nousee.', '太陽は昇らない。月は昇る。', '太阳不升起，月亮会。', '해는 뜨지 않습니다. 달은 뜹니다.', 'الشمس لا تشرق. أما القمر فيطلع.'),
+    'Inari. 3 January 2026.': ('Inari. 3.1.2026.', 'イナリ。2026年1月3日。', '伊纳里。2026年1月3日。', '이나리. 2026년 1월 3일.', 'إيناري. 3 يناير 2026.'),
 
     # ------------------------------------------------------------ home: the house
     'The house under Saana': ('Talo Saanan juurella', 'サーナ山の麓の家', '萨纳山下的房子', '사나산 아래의 집', 'المنزل عند سفح سانا'),
