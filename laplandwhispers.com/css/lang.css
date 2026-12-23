@@ -30,3 +30,7 @@
 @media (max-width:380px){.hd-lang summary span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.hd-lang summary{min-width:44px;box-sizing:border-box;justify-content:center}}
 dt{flex:none;white-space:nowrap}
 :root:lang(ja) :is(p,dd){word-break:auto-phrase}
+
+/* Captions moved to the top where the subject of the photograph sits at the bottom. */
+.cap-top{top:0;bottom:auto}
+@media (max-width:720px) and (max-aspect-ratio:5/6){.cap-top-m{top:0;bottom:auto;padding-top:26px!important;background:none!important}}

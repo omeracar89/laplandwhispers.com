@@ -7,7 +7,7 @@ None = jätetään ennalleen kaikilla kielillä.
 ORDER = ('fi', 'ja', 'zh', 'ko', 'ar')
 
 KEEP = {'Lapland Whispers', 'Lapland', 'Whispers', 'Kilpisjärvi', 'Inari', 'Live', 'Instagram', 'EN',
-        'bookings@laplandwhispers.com', '2', '3', '4', '5', '6', '14:58', '14:59'}
+        'bookings@laplandwhispers.com', '2', '3', '4', '5', '6'}
 
 T = {
     # ------------------------------------------------------------ titles and descriptions
@@ -98,14 +98,6 @@ T = {
         'Ensimmäinen väri Saanalla. Aurinko ei tänään nouse.', 'サーナ山に最初の色。今日、太陽は昇りません。', '萨纳山上的第一抹颜色。今天太阳不会升起。', '사나산에 닿은 첫 빛깔. 오늘 해는 뜨지 않습니다.', 'أول لون على سانا. الشمس نفسها لن تشرق اليوم.'),
     'Saana, 1,029 m, from above the village. 14 December 2026.': (
         'Saana, 1 029 m, kylän yläpuolelta. 14.12.2026.', 'サーナ山、標高1,029m。村の上空から。2026年12月14日。', '萨纳山，海拔1029米，摄于村庄上空。2026年12月14日。', '사나산, 해발 1,029m, 마을 위에서. 2026년 12월 14일.', 'سانا، 1029 مترًا، من فوق القرية. 14 ديسمبر 2026.'),
-    'A thin crescent moon in a rose and violet sky above the frozen lake and the fells': (
-        'Ohut kuunsirppi roosan ja violetin sävyisellä taivaalla jäätyneen järven ja tuntureiden yllä', '凍った湖と山並みの上、薔薇色と菫色の空に浮かぶ細い三日月', '冰湖与群山之上，玫瑰色与紫色天空中的一弯细月', '얼어붙은 호수와 산 위, 장밋빛과 보랏빛 하늘에 뜬 가느다란 초승달', 'هلال رقيق في سماء وردية وبنفسجية فوق البحيرة المتجمدة والجبال'),
-    'A thin moon over the frozen lake.': ('Ohut kuu jäätyneen järven yllä.', '凍った湖の上に、細い月。', '冰湖上空的一弯细月。', '얼어붙은 호수 위의 가는 달.', 'قمر رقيق فوق البحيرة المتجمدة.'),
-    '14 December 2026.': ('14.12.2026.', '2026年12月14日。', '2026年12月14日。', '2026년 12월 14일.', '14 ديسمبر 2026.'),
-    'Saana glowing pink in the last light above the lit windows of Kilpisjärvi village': (
-        'Saana hehkuu vaaleanpunaisena viimeisessä valossa Kilpisjärven kylän valaistujen ikkunoiden yllä', 'キルピスヤルヴィ村の窓明かりの向こう、最後の光に桃色に輝くサーナ山', '基尔皮斯耶尔维村的灯火之上，萨纳山在最后的光线中泛着粉色', '불 켜진 킬피스얘르비 마을 창문 위로 마지막 빛에 분홍빛으로 물든 사나산', 'سانا يتوهّج ورديًا في آخر ضوء فوق نوافذ قرية كيلبيسيارفي المضاءة'),
-    'The last colour leaves Saana.': ('Viimeinen väri jättää Saanan.', '最後の色が、サーナ山を離れていく。', '最后一抹颜色离开萨纳山。', '마지막 빛깔이 사나산을 떠납니다.', 'آخر الألوان يغادر سانا.'),
-    'Kilpisjärvi village below. 14 December 2026.': ('Alhaalla Kilpisjärven kylä. 14.12.2026.', '下に見えるのはキルピスヤルヴィ村。2026年12月14日。', '下方是基尔皮斯耶尔维村。2026年12月14日。', '아래는 킬피스얘르비 마을. 2026년 12월 14일.', 'قرية كيلبيسيارفي في الأسفل. 14 ديسمبر 2026.'),
     'A green band of northern lights over snow-covered Saana, the village lights at its foot': (
         'Vihreä revontulivyö lumisen Saanan yllä, kylän valot sen juurella', '雪に覆われたサーナ山にかかる緑のオーロラ。麓には村の灯り', '积雪的萨纳山上空一道绿色极光，山脚是村庄的灯火', '눈 덮인 사나산 위의 초록빛 오로라 띠, 산기슭의 마을 불빛', 'شريط أخضر من الشفق القطبي فوق سانا المكسو بالثلج وأضواء القرية عند سفحه'),
     'By three in the afternoon it is night.': ('Kolmelta iltapäivällä on yö.', '午後三時には、もう夜。', '下午三点，已是黑夜。', '오후 세 시면 이미 밤입니다.', 'في الثالثة بعد الظهر يحلّ الليل.'),
@@ -134,6 +126,74 @@ T = {
     'Light pillars. Ice crystals in the air stand the village lights on end.': (
         'Valopylväitä. Ilman jääkiteet nostavat kylän valot pystyyn.', '光の柱。空気中の氷の結晶が、村の灯りをまっすぐに立ち上がらせます。', '光柱。空气中的冰晶，让村庄的灯火直立起来。', '빛기둥. 공기 중의 얼음 결정이 마을 불빛을 곧추세웁니다.', 'أعمدة ضوئية. بلورات الجليد في الهواء تجعل أضواء القرية تنتصب عاليًا.'),
     'Behind the house. 14 December 2026.': ('Talon takana. 14.12.2026.', '家の裏手。2026年12月14日。', '房子背后。2026年12月14日。', '집 뒤편. 2026년 12월 14일.', 'خلف المنزل. 14 ديسمبر 2026.'),
+
+    # ------------------------------------------------------------ home: the year
+    'December is one month of twelve.': ('Joulukuu on yksi kuukausi kahdestatoista.', '十二月は、十二か月のうちのひと月。', '十二月，只是十二个月中的一个月。', '12월은 열두 달 중 한 달일 뿐입니다.', 'ديسمبر شهر واحد من اثني عشر شهرًا.'),
+    'The light that leaves in December comes back, and by June it does not leave at all. Each season is a different place. These photographs are from Lapland, from the rest of the year.': (
+        'Joulukuussa lähtevä valo palaa, eikä kesäkuussa enää lähde lainkaan. Jokainen vuodenaika on oma paikkansa. Nämä kuvat ovat Lapista, vuoden muilta kuukausilta.',
+        '十二月に去った光はやがて戻り、六月にはもう沈むことがありません。季節ごとに、まるで別の場所になります。ここからは、十二月以外のラップランドの写真です。',
+        '十二月离去的光会回来，到了六月便不再离开。每个季节都是另一个地方。以下照片摄于拉普兰一年中的其他时节。',
+        '12월에 떠난 빛은 돌아오고, 6월이면 아예 떠나지 않습니다. 계절마다 다른 곳이 됩니다. 여기부터는 한 해의 나머지 계절에 담은 라플란드의 사진입니다.',
+        'الضوء الذي يغادر في ديسمبر يعود، وفي يونيو لا يغادر أبدًا. كل فصل مكان مختلف. هذه الصور من لابلاند، من بقية أشهر السنة.'),
+    'Polar night': ('Kaamos', '極夜', '极夜', '극야', 'الليل القطبي'),
+    'December to early January': ('Joulukuusta tammikuun alkuun', '12月から1月上旬', '12月至1月上旬', '12월부터 1월 초', 'ديسمبر حتى أوائل يناير'),
+    'Snow and long light': ('Hanget ja pitkä valo', '雪と長い光', '积雪与漫长日光', '눈과 긴 햇빛', 'الثلج والضوء الطويل'),
+    'March to May': ('Maaliskuusta toukokuuhun', '3月から5月', '3月至5月', '3월부터 5월', 'مارس حتى مايو'),
+    'Midnight sun': ('Yötön yö', '白夜', '午夜太阳', '백야', 'شمس منتصف الليل'),
+    'Late May to late July': ('Toukokuun lopulta heinäkuun loppupuolelle', '5月下旬から7月下旬', '5月下旬至7月下旬', '5월 하순부터 7월 하순', 'أواخر مايو حتى أواخر يوليو'),
+    'Autumn colour': ('Ruska', '紅葉', '秋色', '단풍', 'ألوان الخريف'),
+    'September': ('Syyskuu', '9月', '9月', '9월', 'سبتمبر'),
+    'A white reindeer with tall antlers walking through golden autumn grass beside a foggy lake': (
+        'Valkoinen, suurisarvinen poro kävelee kullankeltaisessa syysheinikossa sumuisen järven rannalla', '霧の湖のほとり、黄金色の秋草の中を歩く、大きな角を持つ白いトナカイ', '一头长着高大鹿角的白色驯鹿走过雾湖边金黄的秋草', '안개 낀 호숫가의 황금빛 가을 풀밭을 걷는 큰 뿔의 흰 순록', 'رنّة بيضاء بقرون طويلة تمشي في عشب خريفي ذهبي بجانب بحيرة يغطيها الضباب'),
+    'Late September': ('Syyskuun loppu', '九月の終わり', '九月下旬', '9월 하순', 'أواخر سبتمبر'),
+    'Gold grass, fog on the lake, and someone passing through.': ('Kultainen heinikko, sumua järvellä, ja joku kulkee ohi.', '黄金色の草、湖の霧、そして通りすがりのひとり。', '金色的草，湖上的雾，还有一位过客。', '황금빛 풀, 호수의 안개, 그리고 지나가는 누군가.', 'عشب ذهبي، وضباب على البحيرة، وعابر سبيل.'),
+    'White reindeer. 28 September 2017.': ('Valkoinen poro. 28.9.2017.', '白いトナカイ。2017年9月28日。', '白色驯鹿。2017年9月28日。', '흰 순록. 2017년 9월 28일.', 'رنّة بيضاء. 28 سبتمبر 2017.'),
+    'A coffee pot beside an open fire, fish cooking on a wooden board, autumn-coloured ground and a fell behind': (
+        'Kahvipannu avotulen vieressä, kala kypsymässä puulaudalla, ruskan värinen maa ja tunturi taustalla', '焚き火のそばのコーヒーポット、木の板で焼かれる魚、秋色の大地と背後の山', '篝火旁的咖啡壶，木板上烤着的鱼，秋色的大地与远处的山', '모닥불 옆의 커피 주전자, 나무판 위에서 익는 생선, 가을빛 땅과 뒤편의 산', 'إبريق قهوة بجانب نار مكشوفة، وسمك يُطهى على لوح خشبي، وأرض بألوان الخريف وجبل في الخلف'),
+    'Autumn': ('Syksy', '秋', '秋', '가을', 'الخريف'),
+    'Coffee by the fire. Fish on a board.': ('Kahvi tulilla. Kala laudalla.', '火のそばにコーヒー。板の上に魚。', '火边煮着咖啡，木板上烤着鱼。', '불 곁에는 커피, 나무판 위에는 생선.', 'قهوة بجانب النار. وسمك على لوح خشب.'),
+    'Open fire on autumn ground.': ('Avotuli ruskan keskellä.', '秋の大地での焚き火。', '秋日大地上的篝火。', '가을 땅 위의 모닥불.', 'نار مكشوفة على أرض خريفية.'),
+    'A nearly white open landscape under snow, one small bare plant in the middle': (
+        'Lähes valkoinen, avoin lumimaisema, keskellä yksi pieni lehdetön kasvi', '雪に覆われたほぼ真っ白な平原。中央に小さな裸の草木がひとつ', '积雪覆盖、几乎全白的旷野，中央有一株光秃的小植物', '눈에 덮여 거의 하얗게 보이는 벌판, 한가운데 잎 없는 작은 식물 하나', 'مشهد مفتوح شبه أبيض تحت الثلج، وفي وسطه نبتة صغيرة عارية'),
+    'Snow': ('Lumi', '雪', '雪', '눈', 'الثلج'),
+    'Then white, until the horizon goes.': ('Sitten valkoista, kunnes horisontti katoaa.', 'やがて白く、地平線が消えるまで。', '然后是白，直到地平线消失。', '그리고 하얗게, 지평선이 사라질 때까지.', 'ثم بياض، حتى يختفي الأفق.'),
+    'Open ground under snow.': ('Aukeaa lumen alla.', '雪の下の平原。', '积雪下的旷野。', '눈 덮인 벌판.', 'أرض مفتوحة تحت الثلج.'),
+    'A still lake in pale rose light, mist along the forest shore and one dark rock in the water': (
+        'Tyyni järvi vaaleanpunertavassa valossa, usvaa metsärannassa ja yksi tumma kivi vedessä', '淡い薔薇色の光の中の静かな湖。森の岸辺に靄、水面に黒い岩がひとつ', '淡玫瑰色光线中的平静湖面，林岸薄雾，水中一块深色岩石', '옅은 장밋빛 속의 잔잔한 호수, 숲 기슭의 물안개와 물 위의 검은 바위 하나', 'بحيرة ساكنة في ضوء وردي شاحب، وضباب على ضفة الغابة وصخرة داكنة وسط الماء'),
+    'Open water': ('Avovesi', '水のある季節', '湖水初开', '물이 열리면', 'الماء المكشوف'),
+    'And then the ice is gone.': ('Ja sitten jäät ovat poissa.', 'そして、氷が消える。', '然后，冰就不见了。', '그리고 얼음이 사라집니다.', 'ثم يختفي الجليد.'),
+    'Mist on a forest lake.': ('Usvaa metsäjärvellä.', '森の湖にかかる靄。', '林中湖上的薄雾。', '숲속 호수의 물안개.', 'ضباب على بحيرة في الغابة.'),
+
+    # ------------------------------------------------------------ Inari: the year outside
+    'A small river in thick fog, pines on the bank and yellow autumn sedge': (
+        'Pieni joki sakeassa sumussa, mäntyjä rannalla ja kellertävää syyssaraa', '濃い霧の中の小さな川。岸辺の松と黄色く色づいた秋のスゲ', '浓雾中的小河，岸边的松树与秋日泛黄的莎草', '짙은 안개 속의 작은 강, 강가의 소나무와 노랗게 물든 가을 사초', 'نهر صغير في ضباب كثيف، وأشجار صنوبر على الضفة وعشب سعادى أصفر خريفي'),
+    'Fog on the water, and no wind.': ('Sumua veden yllä, eikä tuulta.', '水面に霧。風はない。', '水上有雾，没有风。', '물 위에는 안개, 바람은 없습니다.', 'ضباب على الماء، ولا ريح.'),
+    'River and pine forest.': ('Joki ja mäntymetsää.', '川と松の森。', '河流与松林。', '강과 소나무 숲.', 'نهر وغابة صنوبر.'),
+    'Deep snow over a stream with a patch of open water, sunlight on the tops of the forest behind': (
+        'Paksu lumi puron päällä, keskellä sulaa vettä, auringonvaloa takana olevan metsän latvoissa', '深い雪に覆われた小川と、のぞく水面。背後の森の梢に陽の光', '厚雪覆盖的小溪露出一片水面，后方林梢映着阳光', '깊은 눈에 덮인 개울과 드러난 물, 뒤편 숲 꼭대기에 닿은 햇빛', 'ثلج عميق فوق جدول تظهر منه بقعة ماء، وضوء الشمس على قمم الغابة في الخلف'),
+    'Winter': ('Talvi', '冬', '冬', '겨울', 'الشتاء'),
+    'The stream stays open under the snow.': ('Puro pysyy sulana lumen alla.', '雪の下で、小川は凍らずに流れている。', '积雪之下，溪水未冻。', '눈 아래에서도 개울은 얼지 않습니다.', 'يبقى الجدول جاريًا تحت الثلج.'),
+    'Sun on the treetops.': ('Aurinko puiden latvoissa.', '梢にあたる陽の光。', '林梢上的阳光。', '나무 꼭대기의 햇빛.', 'الشمس على قمم الأشجار.'),
+    'A large pine bent under thick snow against a pale sky': (
+        'Suuri mänty paksun lumen painamana vaaleaa taivasta vasten', '淡い空を背に、厚い雪にたわむ大きな松', '淡色天空下，被厚雪压弯的大松树', '옅은 하늘을 배경으로 두꺼운 눈에 휘어진 큰 소나무', 'شجرة صنوبر كبيرة منحنية تحت ثلج كثيف أمام سماء شاحبة'),
+    'Heavy snow': ('Tykkylumi', '重い雪', '厚雪', '무거운 눈', 'ثلج ثقيل'),
+    'One pine, carrying the whole winter.': ('Yksi mänty kantaa koko talvea.', '一本の松が、冬をまるごと背負う。', '一棵松树，扛起整个冬天。', '소나무 한 그루가 겨울을 통째로 지고 있습니다.', 'شجرة صنوبر واحدة تحمل الشتاء كله.'),
+    'Snow-laden pine.': ('Luminen mänty.', '雪をまとった松。', '积雪的松树。', '눈 쌓인 소나무.', 'شجرة صنوبر مثقلة بالثلج.'),
+    'View over the handlebars of a snowmobile on moonlit snow, pines and northern lights ahead': (
+        'Näkymä moottorikelkan ohjaustangon yli kuutamoiselle hangelle, edessä mäntyjä ja revontulia', 'スノーモービルのハンドル越しに見る、月明かりの雪原と松、そしてオーロラ', '从雪地摩托车把望去，月光下的雪地，前方是松树与极光', '스노모빌 핸들 너머로 보이는 달빛 어린 눈밭, 앞쪽의 소나무와 오로라', 'منظر من فوق مقود دراجة ثلجية على ثلج يضيئه القمر، وأمامها أشجار صنوبر وشفق قطبي'),
+    'On the move': ('Matkalla', '移動', '在路上', '이동', 'على الطريق'),
+    'In winter, the road is a snowmobile track.': ('Talvella tie on kelkkaura.', '冬、道はスノーモービルの跡になる。', '冬天，路就是雪地摩托的辙痕。', '겨울이면 길은 스노모빌 자국입니다.', 'في الشتاء، الطريق هو أثر الدراجة الثلجية.'),
+    'Moonlit snow, northern lights.': ('Kuutamoinen hanki, revontulia.', '月明かりの雪とオーロラ。', '月下雪地与极光。', '달빛 어린 눈과 오로라.', 'ثلج تحت ضوء القمر وشفق قطبي.'),
+    'A frosted pine under a starry sky with a green band of northern lights, snow lit by the moon': (
+        'Huurteinen mänty tähtitaivaan ja vihreän revontulivyön alla, kuun valaisema hanki', '星空と緑のオーロラの帯の下に立つ霜の松。月に照らされた雪', '星空与一道绿色极光下挂霜的松树，月光照亮雪地', '별이 뜬 하늘과 초록빛 오로라 띠 아래 서리 내린 소나무, 달빛에 밝은 눈', 'شجرة صنوبر يكسوها الصقيع تحت سماء مرصّعة بالنجوم وشريط أخضر من الشفق، والثلج يضيئه القمر'),
+    'Midwinter': ('Keskitalvi', '真冬', '隆冬', '한겨울', 'عزّ الشتاء'),
+    'Moonlight, frost and a green sky.': ('Kuutamo, huurre ja vihreä taivas.', '月明かり、霜、そして緑の空。', '月光、寒霜与绿色的天空。', '달빛과 서리, 그리고 초록빛 하늘.', 'ضوء القمر والصقيع وسماء خضراء.'),
+    '26 December 2020.': ('26.12.2020.', '2020年12月26日。', '2020年12月26日。', '2020년 12월 26일.', '26 ديسمبر 2020.'),
+    'A lit A-frame house in dark forest under bands of northern lights': (
+        'Valaistu A-talo pimeässä metsässä revontulivöiden alla', '暗い森の中、オーロラの帯の下で灯るAフレームの家', '幽暗森林中亮着灯的A字形木屋，上空是一道道极光', '어두운 숲속, 오로라 띠 아래 불 켜진 A프레임 집', 'منزل على شكل حرف A مضاء في غابة مظلمة تحت أشرطة الشفق القطبي'),
+    'March': ('Maaliskuu', '三月', '三月', '3월', 'مارس'),
+    'The windows are lit. So is the sky.': ('Ikkunoissa on valo. Taivaalla myös.', '窓に灯り。空にも。', '窗亮着，天空也亮着。', '창에 불이 켜졌습니다. 하늘에도.', 'النوافذ مضاءة. وكذلك السماء.'),
+    '4 March 2021.': ('4.3.2021.', '2021年3月4日。', '2021年3月4日。', '2021년 3월 4일.', '4 مارس 2021.'),
 
     # ------------------------------------------------------------ home: the house
     'The house under Saana': ('Talo Saanan juurella', 'サーナ山の麓の家', '萨纳山下的房子', '사나산 아래의 집', 'المنزل عند سفح سانا'),

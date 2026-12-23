@@ -90,7 +90,7 @@ select option{color:#0a0f16}
 <div id="top" class="reel" style="width: 100%; background: var(--ground); color: #f4f5f6">
 
 <!-- FILM -->
-<section class="fr" aria-label="Filmi" style="z-index: 13">
+<section class="fr" aria-label="Filmi" style="z-index: 16">
 <video data-film="1" src="/assets/film-loop.mp4" data-full="/assets/film.mp4" poster="/assets/poster.webp" preload="metadata" muted loop autoplay playsinline aria-label="Lapland Whispers -filmi. Saana ja pohjoisin Lappi yhden vuoden aikana." style="object-fit: cover; background: #000000"></video>
 
 <header style="position: absolute; z-index: 3; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px clamp(12px, 2.4vw, 34px); padding: 14px var(--pad) 72px; background: linear-gradient(to bottom, rgba(6,10,16,0.66) 0%, rgba(6,10,16,0.5) 45%, rgba(6,10,16,0) 100%); color: #ffffff; text-shadow: 0 0 18px rgba(6,10,16,0.6)">
@@ -132,7 +132,7 @@ select option{color:#0a0f16}
 </section>
 
 <!-- THE QUESTION -->
-<section style="z-index: 12; background: var(--pine); padding: clamp(72px, 7vw, 104px) var(--pad) clamp(64px, 6vw, 88px)">
+<section style="z-index: 15; background: var(--pine); padding: clamp(72px, 7vw, 104px) var(--pad) clamp(64px, 6vw, 88px)">
 <h2 style="margin: 0; font-family: var(--voice); font-weight: 250; font-size: min(92px, max(6vw, min(9.7vw, 40px))); line-height: 1; letter-spacing: -0.024em">Haluatko vain käydä Lapissa <br class="brk">vai uppoutua siihen?</h2>
 <div style="margin-top: clamp(36px, 3.8vw, 56px); margin-inline-start: auto; max-width: 800px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 20px 48px">
 <p style="margin: 0; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">Useimmat kohtaavat Lapin Rovaniemellä tai Levillä: Joulupukin Pajakylä, hiihtokeskuksen kadut, revontuliretki bussilla. Sekin Lappi on totta, ja se osaa asiansa.</p>
@@ -141,7 +141,7 @@ select option{color:#0a0f16}
 </section>
 
 <!-- ONE DAY IN DECEMBER -->
-<figure class="fr" style="z-index: 11">
+<figure class="fr" style="z-index: 14">
 <picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_saana.webp"><img src="/assets/d_saana.webp" srcset="/assets/d_saana-1600.webp 1600w, /assets/d_saana.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Saana sinisessä hämärässä, huippu saa juuri vaaleanpunaista valoa" style="object-position: 50% 60%"></picture>
 <figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
 <span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">9.39</span>
@@ -149,23 +149,7 @@ select option{color:#0a0f16}
 <span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Saana, 1 029 m, kylän yläpuolelta. 14.12.2026.</span>
 </figcaption>
 </figure>
-<figure class="fr half" style="z-index: 10">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_moon.webp"><img src="/assets/d_moon.webp" loading="lazy" decoding="async" alt="Ohut kuunsirppi roosan ja violetin sävyisellä taivaalla jäätyneen järven ja tuntureiden yllä" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">14:58</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Ohut kuu jäätyneen järven yllä.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">14.12.2026.</span>
-</figcaption>
-</figure>
-<figure class="fr half" style="z-index: 9">
-<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_glow.webp"><img src="/assets/d_glow.webp" loading="lazy" decoding="async" alt="Saana hehkuu vaaleanpunaisena viimeisessä valossa Kilpisjärven kylän valaistujen ikkunoiden yllä" style="object-position: 50% 50%"></picture>
-<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
-<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">14:59</span>
-<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Viimeinen väri jättää Saanan.</span>
-<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Alhaalla Kilpisjärven kylä. 14.12.2026.</span>
-</figcaption>
-</figure>
-<figure class="fr" style="z-index: 8">
+<figure class="fr" style="z-index: 13">
 <picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_saanaaurora.webp"><img src="/assets/d_saanaaurora.webp" srcset="/assets/d_saanaaurora-1600.webp 1600w, /assets/d_saanaaurora.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Vihreä revontulivyö lumisen Saanan yllä, kylän valot sen juurella" style="object-position: 50% 42%"></picture>
 <figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 14px 64px">
 <p style="margin: 0; flex: 1 1 480px; max-width: 13em; text-wrap: balance; font-family: var(--voice); font-weight: 250; font-size: clamp(36px, 4.8vw, 72px); line-height: 1.02; letter-spacing: -0.022em">Kolmelta iltapäivällä on yö.</p>
@@ -175,7 +159,7 @@ select option{color:#0a0f16}
 </div>
 </figcaption>
 </figure>
-<figure class="fr" style="z-index: 7">
+<figure class="fr" style="z-index: 12">
 <picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_evening.webp"><img src="/assets/d_evening.webp" srcset="/assets/d_evening-1600.webp 1600w, /assets/d_evening.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Keittiösaareke ja nahkatuolit illalla, tuli palaa riipputakassa" style="object-position: 50% 64%"></picture>
 <figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
 <span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Ilta</span>
@@ -183,7 +167,7 @@ select option{color:#0a0f16}
 <span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Keittiö ja olohuone. 17.12.2026.</span>
 </figcaption>
 </figure>
-<figure class="fr half" style="z-index: 6">
+<figure class="fr half" style="z-index: 11">
 <picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_aurorahouse.webp"><img src="/assets/h_aurorahouse.webp" loading="lazy" decoding="async" alt="Talo yöllä sisältä valaistuna, yllä revontulia ja kirkas tähti, vieressä huurteisia koivuja" style="object-position: 50% 50%"></picture>
 <figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
 <span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Yö</span>
@@ -191,12 +175,58 @@ select option{color:#0a0f16}
 <span style="min-height: 3.0em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">17.12.2026. Pimeinä ja pilvettöminä öinä revontulet näkyvät Kilpisjärvellä noin kolmena yönä neljästä. Lähde: Ilmatieteen laitos.</span>
 </figcaption>
 </figure>
-<figure class="fr half" style="z-index: 5">
+<figure class="fr half" style="z-index: 10">
 <picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_pillars.webp"><img src="/assets/h_pillars.webp" loading="lazy" decoding="async" alt="Valopylväitä kohoaa tähtitaivaalle valaistun talon takana, huurteisia koivuja molemmin puolin" style="object-position: 50% 50%"></picture>
 <figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
 <span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Pakkasyöt</span>
 <span style="max-width: 19em; min-height: 2.4em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Valopylväitä. Ilman jääkiteet nostavat kylän valot pystyyn.</span>
 <span style="min-height: 3.0em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Talon takana. 14.12.2026.</span>
+</figcaption>
+</figure>
+
+<!-- THE YEAR -->
+<section style="z-index: 9; background: var(--pine); padding: clamp(72px, 7vw, 104px) var(--pad) clamp(64px, 6vw, 88px)">
+<h2 style="margin: 0; font-family: var(--voice); font-weight: 250; font-size: min(92px, max(6vw, min(9.7vw, 40px))); line-height: 1; letter-spacing: -0.024em">Joulukuu on yksi kuukausi kahdestatoista.</h2>
+<div style="margin-top: clamp(36px, 3.8vw, 56px); display: flex; flex-wrap: wrap; gap: 36px clamp(40px, 6vw, 96px)">
+<p style="flex: 2 1 280px; min-width: 0; margin: 0; max-width: 30em; font-family: var(--voice); font-size: 19px; line-height: 1.6; color: #d5d8dc">Joulukuussa lähtevä valo palaa, eikä kesäkuussa enää lähde lainkaan. Jokainen vuodenaika on oma paikkansa. Nämä kuvat ovat Lapista, vuoden muilta kuukausilta.</p>
+<dl style="flex: 3 1 460px; min-width: 0; margin: 0">
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 11px 0; border-top: 1px solid rgba(244,245,246,0.26)"><dt style="font-size: 13.5px; color: #a9adb3">Kaamos</dt><dd style="margin: 0; text-align: end; text-wrap: balance; font-family: var(--voice); font-size: 19px">Joulukuusta tammikuun alkuun</dd></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 11px 0; border-top: 1px solid rgba(244,245,246,0.26)"><dt style="font-size: 13.5px; color: #a9adb3">Hanget ja pitkä valo</dt><dd style="margin: 0; text-align: end; text-wrap: balance; font-family: var(--voice); font-size: 19px">Maaliskuusta toukokuuhun</dd></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 11px 0; border-top: 1px solid rgba(244,245,246,0.26)"><dt style="font-size: 13.5px; color: #a9adb3">Yötön yö</dt><dd style="margin: 0; text-align: end; text-wrap: balance; font-family: var(--voice); font-size: 19px">Toukokuun lopulta heinäkuun loppupuolelle</dd></div>
+<div style="display: flex; justify-content: space-between; align-items: baseline; gap: 24px; padding: 11px 0; border-top: 1px solid rgba(244,245,246,0.26); border-bottom: 1px solid rgba(244,245,246,0.26)"><dt style="font-size: 13.5px; color: #a9adb3">Ruska</dt><dd style="margin: 0; text-align: end; text-wrap: balance; font-family: var(--voice); font-size: 19px">Syyskuu</dd></div>
+</dl>
+</div>
+</section>
+<figure class="fr" style="z-index: 8">
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_reindeer.webp"><img src="/assets/s_reindeer.webp" srcset="/assets/s_reindeer-1600.webp 1600w, /assets/s_reindeer.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Valkoinen, suurisarvinen poro kävelee kullankeltaisessa syysheinikossa sumuisen järven rannalla" style="object-position: 50% 55%"></picture>
+<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px; text-shadow: 0 1px 12px rgba(6,10,16,0.75)">
+<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Syyskuun loppu</span>
+<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance">Kultainen heinikko, sumua järvellä, ja joku kulkee ohi.</span>
+<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Valkoinen poro. 28.9.2017.</span>
+</figcaption>
+</figure>
+<figure class="fr half" style="z-index: 7">
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_fire.webp"><img src="/assets/s_fire.webp" loading="lazy" decoding="async" alt="Kahvipannu avotulen vieressä, kala kypsymässä puulaudalla, ruskan värinen maa ja tunturi taustalla" style="object-position: 50% 50%"></picture>
+<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%); display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)">Syksy</span>
+<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance">Kahvi tulilla. Kala laudalla.</span>
+<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: rgba(244,245,246,0.9)">Avotuli ruskan keskellä.</span>
+</figcaption>
+</figure>
+<figure class="fr half" style="z-index: 6">
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/m_fell.webp"><img src="/assets/s_fell.webp" loading="lazy" decoding="async" alt="Lähes valkoinen, avoin lumimaisema, keskellä yksi pieni lehdetön kasvi" style="object-position: 50% 50%"></picture>
+<figcaption class="cap" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(226,238,243,0.82) 0%, rgba(226,238,243,0.5) 45%, rgba(226,238,243,0) 100%); display: flex; flex-direction: column; gap: 8px">
+<span style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--pine)">Lumi</span>
+<span style="max-width: 19em; min-height: 1.2em; font-family: var(--voice); font-weight: 300; font-size: clamp(22px, 2vw, 29px); line-height: 1.2; letter-spacing: -0.006em; text-wrap: balance; color: var(--pine)">Sitten valkoista, kunnes horisontti katoaa.</span>
+<span style="min-height: 1.5em; font-size: 13px; line-height: 1.5; text-wrap: balance; color: var(--pine)">Aukeaa lumen alla.</span>
+</figcaption>
+</figure>
+<figure class="fr" style="z-index: 5">
+<picture><source media="(max-width: 720px) and (max-aspect-ratio: 5/6)" srcset="/assets/i_lake_m.webp"><img src="/assets/i_lake.webp" srcset="/assets/i_lake-1600.webp 1600w, /assets/i_lake.webp 3200w" sizes="100vw" loading="lazy" decoding="async" alt="Tyyni järvi vaaleanpunertavassa valossa, usvaa metsärannassa ja yksi tumma kivi vedessä" style="object-position: 50% 50%"></picture>
+<figcaption class="cap cap-top-m" style="padding: clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px); background: linear-gradient(to top, rgba(240,222,210,0.82) 0%, rgba(240,222,210,0.5) 45%, rgba(240,222,210,0) 100%); display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 48px">
+<span class="c-label" style="font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--pine)">Avovesi</span>
+<span class="c-voice" style="font-family: var(--voice); font-weight: 300; font-size: clamp(23px, 2.4vw, 34px); line-height: 1.18; letter-spacing: -0.008em; text-wrap: balance; color: var(--pine)">Ja sitten jäät ovat poissa.</span>
+<span class="c-fact" style="font-size: 13px; line-height: 1.5; text-wrap: balance; color: var(--pine)">Usvaa metsäjärvellä.</span>
 </figcaption>
 </figure>
 
