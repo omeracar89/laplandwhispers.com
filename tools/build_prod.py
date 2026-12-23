@@ -81,7 +81,7 @@ PRIVACY_LINK = '<a href="/privacy/" style="padding: 12px 0">Privacy</a>\n</foote
 def head(title, desc, path, preload=''):
     url = SITE + path
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Lapland Whispers", "url": SITE + "/",
-          "email": "bookings@laplandwhispers.com", "sameAs": ["https://www.instagram.com/laplandwhispers", "https://www.youtube.com/@laplandwhispers"]}
+          "email": "service@laplandwhispers.com", "sameAs": ["https://www.instagram.com/laplandwhispers", "https://www.youtube.com/@laplandwhispers"]}
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -181,7 +181,7 @@ PRIV = '''<main class="doc">
 <h1>Privacy notice</h1>
 <p>This notice explains what happens to the details you send us through this website. Updated 23 December 2026.</p>
 <h2>Who is responsible</h2>
-<p>Acar Concepts Oy (business ID 3610072-4), Kouvola, Finland, operates Lapland Whispers and is the controller of your personal data. Contact: <a href="mailto:bookings@laplandwhispers.com">bookings@laplandwhispers.com</a>.</p>
+<p>Acar Concepts Oy (business ID 3610072-4), Kouvola, Finland, operates Lapland Whispers and is the controller of your personal data. Contact: <a href="mailto:service@laplandwhispers.com">service@laplandwhispers.com</a>.</p>
 <h2>What we collect and why</h2>
 <p>When you send a request or a project proposal we receive what you type into the form: your name, email address, country, dates, group size and message. We also note the country the form was sent from. We use it to answer you and, if you book, to arrange your stay. The legal basis is taking steps at your request before entering into a contract.</p>
 <h2>How long we keep it</h2>
