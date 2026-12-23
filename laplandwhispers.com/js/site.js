@@ -49,7 +49,7 @@
     var mute = document.createElement('button');
     mute.type = 'button'; mute.className = 'btn mute';
     mute.textContent = TEXT[0];
-    if (play) mute.style.cssText = play.style.cssText + ';padding:0 18px;background:rgba(6,10,16,0.6)';
+    if (play) mute.style.cssText = play.style.cssText + ';width:auto;padding:0 18px;background:rgba(6,10,16,0.6)';
     mute.style.display = 'none';
     stage.appendChild(mute);
     if (still) { film.removeAttribute('autoplay'); film.pause(); }
