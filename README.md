@@ -1,6 +1,6 @@
-# nettisivut
+# laplandwhispers.com
 
-Verkkosivustot, yksi kansio per sivusto.
+Lapland Whispersin verkkosivusto. Projekti Cloudflare Pagesissa: `laplandwhispers`.
 
 ## laplandwhispers.com/
 
