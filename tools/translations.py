@@ -105,11 +105,9 @@ T = {
     'Saana in September.': ('Saana syyskuussa.', '九月のサーナ山。', '九月的萨纳山。', '9월의 사나산.', 'سانا في سبتمبر.'),
     'A crescent moon in a violet and rose sky over the frozen lake, lit cabin windows in the snow below': (
         'Kuunsirppi violetin ja roosan sävyisellä taivaalla jäätyneen järven yllä, alhaalla lumessa mökkien valaistuja ikkunoita', '凍った湖の上、菫色と薔薇色の空に浮かぶ三日月。眼下の雪の中に灯る家々の窓', '冰封湖面上空，紫色与玫瑰色天幕中的一弯新月，下方雪地里亮着小屋的窗', '얼어붙은 호수 위 보랏빛과 장밋빛 하늘의 초승달, 아래 눈 속에 불 켜진 오두막 창문들', 'هلال في سماء بنفسجية ووردية فوق البحيرة المتجمدة، وفي الأسفل نوافذ أكواخ مضاءة وسط الثلج'),
-    'Three in the afternoon, December.': ('Joulukuu, kello kolme iltapäivällä.', '十二月、午後三時。', '十二月，下午三点。', '12월, 오후 세 시.', 'ديسمبر، الثالثة بعد الظهر.'),
+    'Polar night can be the most atmospheric time in Lapland.': ('Kaamos voi olla tunnelmallisinta aikaa Lapissa.', '極夜は、ラップランドで最も趣のある季節かもしれません。', '极夜，或许是拉普兰最有氛围的时节。', '극야는 라플란드에서 가장 운치 있는 시기일지도 모릅니다.', 'قد يكون الليل القطبي أكثر الأوقات سحرًا في لابلاند.'),
     'The living room: a fire in the hanging stove against a grey stone wall, sheepskins on low chairs, a long stone table': (
         'Olohuone: tuli riipputakassa harmaan kiviseinän edessä, lampaantaljoja matalilla tuoleilla, pitkä kivipöytä', 'リビング。灰色の石壁の前の吊り下げ式暖炉に火が燃え、低い椅子には羊の毛皮、長い石のテーブル', '客厅：灰色石墙前的悬挂式壁炉燃着火，矮椅上铺着羊皮，一张长石桌', '거실: 회색 돌벽 앞 매달린 난로의 불, 낮은 의자 위의 양털, 긴 돌 테이블', 'غرفة المعيشة: نار في الموقد المعلّق أمام جدار حجري رمادي، وجلود خراف على كراسٍ منخفضة، وطاولة حجرية طويلة'),
-    'Northern lights and stars above snow-covered Saana, seen through the living room window': (
-        'Revontulia ja tähtiä lumisen Saanan yllä olohuoneen ikkunasta nähtynä', 'リビングの窓から見る、雪のサーナ山の上のオーロラと星', '从客厅窗户望见的极光与繁星，下方是积雪的萨纳山', '거실 창문으로 보이는, 눈 덮인 사나산 위의 오로라와 별', 'الشفق القطبي والنجوم فوق سانا المكسو بالثلج، من نافذة غرفة المعيشة'),
     'Steam rising in turquoise light from the outdoor hot tub under a starry sky': (
         'Höyry nousee turkoosissa valossa ulkopaljusta tähtitaivaan alla', '星空の下、ターコイズ色の光に照らされて屋外のホットタブから立ちのぼる湯気', '星空下，户外热水浴桶在青绿色灯光中升起蒸汽', '별이 뜬 하늘 아래, 야외 온수 욕조에서 청록빛 속에 피어오르는 김', 'بخار يتصاعد في ضوء فيروزي من حوض الاستحمام الساخن الخارجي تحت سماء مرصّعة بالنجوم'),
     'A new log villa, minutes from the village.': ('Uusi hirsihuvila, kylälle on muutama minuutti.', '新築のログヴィラ。村まではほんの数分です。', '全新的原木别墅，距村庄只有几分钟。', '새로 지은 통나무 빌라. 마을까지 몇 분 거리입니다.', 'فيلا خشبية جديدة، على بُعد دقائق من القرية.'),
@@ -144,7 +142,7 @@ T = {
     'Hot tub, glazed terraces': ('Palju, lasitetut terassit', '屋外ホットタブ、ガラス張りのテラス', '户外热水浴池、玻璃露台', '온수 욕조, 유리 테라스', 'حوض ماء ساخن وشرفات زجاجية'),
     'dt|Inside': ('Sisällä', '屋内', '室内', '실내', 'في الداخل'),
     'Fireplace, kitchen': ('Takka, keittiö', '暖炉、キッチン', '壁炉、厨房', '벽난로, 주방', 'مدفأة ومطبخ'),
-    'Bedroom with a floor-to-ceiling window onto the snow': ('Makuuhuone, jossa lattiasta kattoon ulottuva ikkuna lumiseen maisemaan', '雪景色に面した床から天井までの窓がある寝室', '卧室，落地窗外是雪景', '눈 풍경이 보이는 통창이 있는 침실', 'غرفة نوم بنافذة من الأرض إلى السقف تطل على الثلج'),
+    'Bed under the timber gable of the sleeping loft': ('Sänky makuuparven puisen päädyn alla', 'ロフトの木の切妻屋根の下に置かれたベッド', '睡眠阁楼木质山墙下的床', '침실 다락의 목재 박공 아래 놓인 침대', 'سرير تحت السقف الخشبي المائل لعلّية النوم'),
 
     # ------------------------------------------------------------ home: second house, credits
     'From the air at dusk: a lit A-frame cabin and its sauna cabin alone in snow-covered forest, smoke rising from the chimney': (
