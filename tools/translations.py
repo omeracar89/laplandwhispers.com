@@ -74,8 +74,7 @@ T = {
 
     # ------------------------------------------------------------ home: one day in December
     "See tonight's sky, live from the house": ('Katso tämän illan taivas suorana talolta', '今夜の空を、家からのライブ映像で', '从房子直播，看今晚的天空', '집에서 생중계하는 오늘 밤 하늘 보기', 'شاهد سماء الليلة مباشرة من المنزل'),
-    'The house lit from within at night, bands of northern lights and a bright star above it, frosted birches beside it': (
-        'Talo yöllä sisältä valaistuna, yllä revontulia ja kirkas tähti, vieressä huurteisia koivuja', '夜、内側から灯る家。頭上にオーロラの帯と明るい星、傍らに霜をまとった白樺', '夜里灯火通明的房子，上空是极光与一颗亮星，旁边是挂霜的桦树', '안에서 불을 밝힌 밤의 집, 그 위의 오로라와 밝은 별, 옆에는 서리 내린 자작나무', 'المنزل مضاء من الداخل ليلًا، وفوقه أشرطة الشفق ونجم ساطع، وبجانبه أشجار بتولا يكسوها الصقيع'),
+    'Snow-covered Saana in blue winter light, its summit pink, village lights below and the house in front with its window lit': ('Luminen Saana sinisessä talvivalossa, huippu vaaleanpunaisena, alhaalla kylän valot ja edessä talo, jonka ikkunassa on valo', '青い冬の光に包まれた雪のサーナ山。山頂は淡い桃色に染まり、ふもとに村の灯り、手前に窓の灯った家', '蓝色冬日微光中的雪山萨纳，山顶泛着粉色，山下是村庄灯火，近处是亮着窗的房子', '푸른 겨울빛 속 눈 덮인 사나산, 분홍빛 정상 아래 마을 불빛과 창에 불이 켜진 집', 'جبل سانا المغطى بالثلج في ضوء شتوي أزرق وقمته وردية، وأضواء القرية أسفله والمنزل في المقدمة بنافذة مضاءة'),
 
     # ------------------------------------------------------------ home: the year
     'Polar night': ('Kaamos', '極夜', '极夜', '극야', 'الليل القطبي'),
