@@ -148,7 +148,7 @@ T = {
     'Border': ('Raja', '国境', '边境', '국경', 'الحدود'),
     'Inside Schengen. Carry ID.': ('Schengen-alueen sisällä. Ota henkilötodistus mukaan.', 'シェンゲン圏内。パスポートをご携帯ください。', '申根区内。请随身携带护照。', '솅겐 지역 내. 여권을 지참하세요.', 'داخل منطقة شنغن. احملوا جواز السفر.'),
     'Transfer': ('Kuljetus', '移動手段', '交通', '이동', 'التنقّل'),
-    'We arrange it, both ways': ('Järjestämme molempiin suuntiin', '往復とも手配いたします', '我们安排往返接送', '왕복 모두 저희가 준비합니다', 'نرتّبه لكم ذهابًا وإيابًا'),
+    'Rental car or pre-booked taxi': ('Vuokra-auto tai ennakkoon varattu taksi', 'レンタカーまたは事前予約のタクシー', '租车或提前预订的出租车', '렌터카 또는 예약 택시', 'سيارة مستأجرة أو تاكسي محجوز مسبقًا'),
 
     # ------------------------------------------------------------ forms
     'Request your dates': ('Kysy ajankohtaa', 'ご希望の日程をお知らせください', '咨询您的日期', '원하시는 일정을 알려주세요', 'اطلب تواريخك'),
@@ -255,19 +255,19 @@ T = {
 
     # ------------------------------------------------------------ home: tailored holiday
     'Everything is ready when you arrive': ('Kaikki on valmiina, kun saavut', 'ご到着時には、すべて準備が整っています', '抵达时，一切已准备就绪', '도착하시면 모든 준비가 끝나 있습니다', 'كل شيء جاهز عند وصولكم'),
-    'We meet you at the airport, the villa is warm and the caretaker can be reached 24/7.': ('Haemme sinut lentokentältä, huvila on lämmin ja talonmies on tavoitettavissa 24/7.', '空港までお迎えにあがり、ヴィラは暖めてお待ちしています。管理人には24時間いつでもご連絡いただけます。', '我们到机场接您，别墅已经暖好，管家全天候 24 小时均可联系。', '공항으로 마중 나가고, 빌라는 따뜻하게 데워 두며, 관리인과는 24시간 연락이 닿습니다.', 'نستقبلكم في المطار، والفيلا دافئة، ويمكن التواصل مع المشرف على مدار الساعة.'),
+    'You can drive all the way to the villa. It is warm, and the caretaker can be reached 24/7.': ('Pääset autolla huvilalle asti. Huvila on lämmin ja talonmies on tavoitettavissa 24/7.', 'ヴィラまで車でお越しいただけます。室内は暖めてお待ちしており、管理人には24時間いつでも連絡がつきます。', '您可以开车直达别墅。屋内已经暖好，管家全天候 24 小时可联系。', '빌라 앞까지 차로 오실 수 있습니다. 실내는 따뜻하게 준비되어 있고 관리인과 24시간 연락하실 수 있습니다.', 'يمكنكم الوصول بالسيارة حتى الفيلا. ستجدونها دافئة، والمشرف متاح على مدار الساعة.'),
     'Your holiday, tailored': ('Räätälöity loma', 'あなただけに合わせた休日', '量身定制的假期', '맞춤형 휴가', 'عطلة مصمّمة لكم'),
-    'Your holiday includes': ('Lomaasi kuuluu', 'ご滞在に含まれるもの', '您的假期包括', '휴가에 포함된 것', 'تشمل عطلتكم'),
-    'Transfers from the airport and back': ('Kuljetukset lentokentältä ja takaisin', '空港からの往復送迎', '机场往返接送', '공항 왕복 교통편', 'النقل من المطار وإليه'),
-    'A warm villa, looked after throughout your stay': ('Mökin lämmitys ja ylläpito koko loman ajan', '滞在中の暖房と建物の管理', '入住期间的供暖与维护', '머무시는 동안 난방과 관리', 'تدفئة الفيلا والعناية بها طوال إقامتكم'),
+    'Services': ('Palvelut', 'サービス', '服务', '서비스', 'الخدمات'),
+    'Airport transfers to the Inari A-frame': ('Lentokenttäkuljetukset Inarin A-framelle', 'イナリのAフレームへの空港送迎', '前往伊纳里 A 字屋的机场接送', '이나리 A-프레임 공항 교통편', 'النقل من المطار وإليه لكوخ إيناري'),
+    'Heating and upkeep throughout your stay': ('Mökin lämmitys ja ylläpito koko loman ajan', '滞在中の暖房と建物の管理', '入住期间的供暖与维护', '머무시는 동안 난방과 관리', 'التدفئة والعناية بالمكان طوال إقامتكم'),
     'A line to the caretaker, 24/7': ('Yhteys talonmieheen 24/7', '管理人への24時間連絡', '全天候 24 小时联系管家', '24시간 관리인 연락', 'تواصل مع المشرف على مدار الساعة'),
-    'We can also arrange': ('Järjestämme lisäksi toiveidesi mukaan', 'ご希望に応じて手配できるもの', '我们还可为您安排', '원하시면 준비해 드립니다', 'ويمكننا أيضًا ترتيب'),
+    'Activities': ('Aktiviteetit', 'アクティビティ', '活动', '액티비티', 'الأنشطة'),
     'Ice fishing': ('Pilkkiminen', '氷上釣り', '冰钓', '얼음낚시', 'صيد السمك على الجليد'),
     'Forest skiing': ('Metsähiihto', '森の中のスキー', '林间滑雪', '숲속 스키', 'التزلج في الغابة'),
     'A private chef': ('Privaattikokki', 'プライベートシェフ', '私人厨师', '개인 셰프', 'طاهٍ خاص'),
     'A visit to a reindeer farm': ('Vierailu porotilalla', 'トナカイ牧場の訪問', '参观驯鹿农场', '순록 농장 방문', 'زيارة مزرعة رنّة'),
     'A husky ride': ('Huskyajelu', 'ハスキーそり', '哈士奇雪橇', '허스키 썰매', 'رحلة بزلاجة كلاب الهاسكي'),
-    'Something else in mind? Tell us and we will find out.': ('Onko sinulla muu toive? Kerro, niin selvitämme sen.', 'ほかにもご希望があれば、お知らせください。お調べします。', '还有其他想法？告诉我们，我们来打听。', '다른 바람이 있으신가요? 말씀해 주시면 알아보겠습니다.', 'هل لديكم رغبة أخرى؟ أخبرونا وسنبحث الأمر.'),
+    'Something else in mind? Tell us and we will find out. Tailored services are priced separately.': ('Onko sinulla muu toive? Kerro, niin selvitämme sen. Räätälöidyt palvelut hinnoitellaan erikseen.', 'ほかにもご希望があれば、お知らせください。お調べします。個別の手配には別途料金がかかります。', '还有其他想法？告诉我们，我们来打听。定制服务另行收费。', '다른 바람이 있으신가요? 알려 주시면 알아보겠습니다. 맞춤 서비스는 별도 요금입니다.', 'هل لديكم رغبة أخرى؟ أخبرونا وسنبحث الأمر. تُحتسب الخدمات المصمّمة لكم بسعر منفصل.'),
     'Tell us your wishes': ('Kerro toiveesi', 'ご希望を伝える', '告诉我们您的愿望', '원하시는 점 알려주기', 'أخبرونا برغباتكم'),
     'Your wishes for the holiday': ('Toiveesi lomalle', 'ご滞在へのご希望', '您对假期的愿望', '휴가에 바라는 점', 'رغباتكم للعطلة'),
 }
