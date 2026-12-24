@@ -99,7 +99,12 @@
         f.title = live.getAttribute('aria-label');
         f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
         f.referrerPolicy = 'strict-origin-when-cross-origin';
-        f.src = 'https://www.youtube-nocookie.com/embed/' + s.id + '?autoplay=1&mute=1&playsinline=1&rel=0';
+        f.src = 'https://www.youtube-nocookie.com/embed/' + s.id + '?autoplay=1&mute=1&playsinline=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+        // YouTube sometimes starts a long broadcast hours back: ask for its newest moment.
+        f.addEventListener('load', function () {
+          var now = function () { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'seekTo', args: [1e9, true] }), 'https://www.youtube-nocookie.com'); };
+          setTimeout(now, 1500); setTimeout(now, 5000);
+        });
         live.classList.add('on'); live.textContent = ''; live.appendChild(f); f.focus();
       });
     }).catch(function () {});
