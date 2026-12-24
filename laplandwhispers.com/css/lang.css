@@ -60,3 +60,12 @@ dt{flex:none;white-space:nowrap}
 .live.on{height:auto;aspect-ratio:16/9;max-height:100vh}
 .live.on::before{content:none}
 @media (max-width:720px){.live-go{width:100%}.live-foot p,.live-foot small{flex:1 1 100%;margin:0}}
+
+/* Why us: the claim first, what it means beside it. */
+.why{background:var(--night);padding:0 var(--pad) clamp(96px,11vw,180px)}
+.why h2{margin:0 0 clamp(28px,3vw,44px);font-family:var(--voice);font-weight:300;font-size:clamp(32px,3.4vw,50px);line-height:1.05;letter-spacing:-.014em}
+.why ul{margin:0;padding:0;list-style:none;border-bottom:1px solid rgba(244,245,246,.26)}
+.why li{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px clamp(40px,6vw,96px);padding:clamp(22px,2.2vw,32px) 0;border-top:1px solid rgba(244,245,246,.26)}
+.why h3{flex:1 1 320px;margin:0;font-family:var(--voice);font-weight:400;font-size:clamp(24px,2.3vw,34px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
+.why p{flex:1 1 320px;margin:0;font-family:var(--voice);font-size:19px;line-height:1.55;color:#d5d8dc}
+:root:is(:lang(ja),:lang(zh),:lang(ko),:lang(ar)) .why h3{letter-spacing:0;line-height:1.4}
