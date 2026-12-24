@@ -39,10 +39,10 @@
     place();
   }
 
-  // The floating live button steps aside while the live section itself is on screen.
-  var dockLive = document.querySelector('[data-dock-live]'), liveBox = document.querySelector('.live');
-  if (dockLive && liveBox && window.IntersectionObserver) {
-    new IntersectionObserver(function (e) { dockLive.style.display = e[e.length - 1].isIntersecting ? 'none' : ''; }, { threshold: 0.3 }).observe(liveBox);
+  // The floating buttons step aside while the live section is on screen, so they never cover the player.
+  var liveBox = document.querySelector('.live');
+  if (dock && liveBox && window.IntersectionObserver) {
+    new IntersectionObserver(function (e) { dock.style.display = e[e.length - 1].isIntersecting ? 'none' : ''; }, { threshold: 0.3 }).observe(liveBox);
   }
 
   // Film: a silent loop behind the page; the whole film with sound on request.
