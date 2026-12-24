@@ -201,12 +201,12 @@ T = {
     'Send proposal': ('Lähetä ehdotus', '提案を送る', '发送提案', '제안 보내기', 'أرسل الاقتراح'),
 
     # ------------------------------------------------------------ privacy
-    'This notice explains what happens to the details you send us through this website. Updated 23 December 2026.': (
-        'Tässä kerrotaan, mitä tapahtuu tiedoille, jotka lähetät meille tämän sivuston kautta. Päivitetty 23.12.2026.',
-        'このページでは、本ウェブサイトからお送りいただいた情報の取り扱いについてご説明します。2026年12月23日更新。',
-        '本声明说明您通过本网站发送给我们的信息将如何处理。更新于2026年12月23日。',
-        '이 안내는 이 웹사이트를 통해 보내주신 정보가 어떻게 처리되는지 설명합니다. 2026년 12월 23일 업데이트.',
-        'يوضح هذا الإشعار ما يحدث للبيانات التي ترسلونها إلينا عبر هذا الموقع. آخر تحديث: 23 ديسمبر 2026.'),
+    'This notice explains what happens to the details you send us through this website. Updated 24 December 2026.': (
+        'Tässä kerrotaan, mitä tapahtuu tiedoille, jotka lähetät meille tämän sivuston kautta. Päivitetty 24.12.2026.',
+        'このページでは、本ウェブサイトからお送りいただいた情報の取り扱いについてご説明します。2026年12月24日更新。',
+        '本声明说明您通过本网站发送给我们的信息将如何处理。更新于2026年12月24日。',
+        '이 안내는 이 웹사이트를 통해 보내주신 정보가 어떻게 처리되는지 설명합니다. 2026년 12월 24일 업데이트.',
+        'يوضح هذا الإشعار ما يحدث للبيانات التي ترسلونها إلينا عبر هذا الموقع. آخر تحديث: 24 ديسمبر 2026.'),
     'Who is responsible': ('Rekisterinpitäjä', '管理者', '责任方', '책임자', 'الجهة المسؤولة'),
     'Acar Concepts Oy (business ID 3610072-4), Kouvola, Finland, operates Lapland Whispers and is the controller of your personal data. Contact:': (
         'Lapland Whispersin toiminnasta vastaa Acar Concepts Oy (Y-tunnus 3610072-4), Kouvola, joka on henkilötietojesi rekisterinpitäjä. Yhteydenotot:',
@@ -242,6 +242,7 @@ T = {
     'Watch on YouTube': ('Katso YouTubessa', 'YouTubeで見る', '在 YouTube 上观看', 'YouTube에서 보기', 'شاهد على YouTube'),
     'The house lit from within at night, northern lights and stars above it': ('Talo yöllä sisältä valaistuna, yllä revontulia ja tähtiä', '夜、内側から灯りのともる家と、その上に広がるオーロラと星空', '夜晚屋内亮着灯的房子，上方是极光与星空', '밤에 안에서 불을 밝힌 집과 그 위의 오로라와 별', 'المنزل ليلًا مضاء من الداخل، وفوقه الشفق القطبي والنجوم'),
     'Cookies and analytics': ('Evästeet ja analytiikka', 'Cookieとアクセス解析', 'Cookie 与分析', '쿠키와 분석', 'ملفات تعريف الارتباط والتحليلات'),
+    'We count visits with Cloudflare Web Analytics: which pages are opened, from which country, on what kind of device and from which link. It sets no cookies, stores nothing on your device and does not identify you.': ('Laskemme käynnit Cloudflare Web Analyticsilla: mitä sivuja avataan, mistä maasta, millaisella laitteella ja minkä linkin kautta. Se ei aseta evästeitä, ei tallenna laitteellesi mitään eikä tunnista sinua.', '訪問数の計測にはCloudflare Web Analyticsを使用し、開かれたページ、アクセス元の国、端末の種類、参照元リンクを集計しています。Cookieは設定せず、端末には何も保存せず、個人を特定することもありません。', '我们使用 Cloudflare Web Analytics 统计访问情况：打开了哪些页面、来自哪个国家、使用何种设备以及通过哪个链接进入。它不设置 Cookie，不在您的设备上存储任何内容，也不会识别您的身份。', '방문 집계에는 Cloudflare Web Analytics를 사용하며, 열린 페이지, 접속 국가, 기기 종류, 유입 링크를 집계합니다. 쿠키를 설정하지 않고, 기기에 아무것도 저장하지 않으며, 개인을 식별하지 않습니다.', 'نحصي الزيارات باستخدام Cloudflare Web Analytics: الصفحات التي تُفتح، والبلد، ونوع الجهاز، والرابط الذي جاءت منه الزيارة. ولا يستخدم ملفات تعريف الارتباط، ولا يخزّن شيئًا على جهازكم، ولا يحدد هويتكم.'),
     'This website sets no cookies and uses no advertising trackers.': (
         'Tämä sivusto ei aseta evästeitä eikä käytä mainosseurantaa.', '本ウェブサイトはCookieを設定せず、広告用の追跡も行いません。', '本网站不设置 Cookie，也不使用广告跟踪。', '이 웹사이트는 쿠키를 설정하지 않으며 광고 추적기도 사용하지 않습니다.', 'لا يضع هذا الموقع أي ملفات تعريف ارتباط ولا يستخدم أدوات تتبّع إعلانية.'),
     'Your rights': ('Oikeutesi', 'お客様の権利', '您的权利', '귀하의 권리', 'حقوقكم'),
