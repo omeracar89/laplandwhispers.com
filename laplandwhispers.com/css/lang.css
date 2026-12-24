@@ -79,8 +79,8 @@ dt{flex:none;white-space:nowrap}
 .tailor li{padding:14px 0;border-top:1px solid rgba(244,245,246,.26);font-family:var(--voice);font-size:clamp(20px,1.7vw,24px);line-height:1.35}
 .tailor p{margin:20px 0 12px;font-family:var(--voice);font-size:19px;line-height:1.55;color:#d5d8dc}
 
-/* The two places, side by side: Kilpisjärvi is the larger. */
-.two{display:grid;grid-template-columns:3fr 2fr;gap:0 4px;background:var(--night)}
+/* The two places, side by side, half each. */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 4px;background:var(--night)}
 .two article{position:relative;min-width:0;display:flex;flex-direction:column}
 .two img{display:block;width:100%;height:clamp(420px,64vh,820px);object-fit:cover;object-position:72% 50%}
 .two article+article img{object-position:54% 50%}
@@ -108,18 +108,32 @@ dt{flex:none;white-space:nowrap}
 .pick ul{margin:0;padding:0;list-style:none;border-bottom:1px solid rgba(244,245,246,.26)}
 .pick li{padding:13px 0;border-top:1px solid rgba(244,245,246,.26);font-family:var(--voice);font-size:19px;line-height:1.45;color:#d5d8dc}
 
-/* The way here: dashed is a flight, solid is by road. */
-.ways h3{margin:clamp(40px,4vw,60px) 0 44px}
-.ways ol{margin:0;padding:0;list-style:none;display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
-.ways li{position:relative;padding-top:36px;padding-inline-end:24px}
-.ways li::before{content:"";position:absolute;z-index:1;inset-inline-start:0;top:6px;width:18px;height:18px;box-sizing:border-box;border:3px solid #f4f5f6;border-radius:50%;background:var(--night)}
-.ways li::after{content:"";position:absolute;inset-inline:18px 0;top:14px;border-top:3px solid #f4f5f6}
-.ways .fly::after{border-top-style:dashed}
-.ways li:last-child::before{background:#f4f5f6}
+/* The way here: a map of the winter flights, then each route stop by stop. Dashed is a flight, solid is by road. */
+.map{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,88px);align-items:center}
+.map svg{display:block;width:100%;height:auto;direction:ltr;background:#0a0f16}
+.map .land{fill:#243140}.map .bor{fill:none;stroke:#0c121a;stroke-width:1.2}
+.map :is(.rk,.ri){fill:none;stroke-width:2.4;stroke-dasharray:7 6}
+.map .rk{stroke:#f4f5f6}.map .ri{stroke:var(--glow)}
+.map .lead{fill:none;stroke:#d5d8dc;stroke-width:1.5}
+.map circle{fill:#f4f5f6}.map .i circle,.map circle.i{fill:var(--glow)}
+.map text{font-family:var(--facts);font-size:21px;fill:#d5d8dc;paint-order:stroke;stroke:#0a0f16;stroke-width:5px;stroke-linejoin:round}
+.map text.big{font-family:var(--voice);font-size:33px;fill:#fff}
+.ways h3{margin:0 0 22px}
+.ways ol+h3{margin-top:clamp(44px,4vw,64px)}
+.ways ol{margin:0;padding:0;list-style:none}
+.ways li{position:relative;padding-bottom:24px;padding-inline-start:38px}
+.ways li:last-child{padding-bottom:0}
+.ways li::before{content:"";position:absolute;z-index:1;inset-inline-start:0;top:4px;width:18px;height:18px;box-sizing:border-box;border:3px solid var(--c,#f4f5f6);border-radius:50%;background:var(--night)}
+.ways li::after{content:"";position:absolute;top:22px;bottom:-4px;inset-inline-start:8px;border-inline-start:3px solid var(--c,#f4f5f6)}
+.ways ol.i{--c:var(--glow)}
+.ways .fly::after{border-inline-start-style:dashed}
+.ways li:last-child::before{background:var(--c,#f4f5f6)}
 .ways li:last-child::after{display:none}
-.ways .leg{position:absolute;top:-18px;inset-inline:26px 8px;font-size:15px;color:#d5d8dc}
-.ways strong{display:block;margin-bottom:6px;font-family:var(--voice);font-weight:400;font-size:clamp(20px,1.8vw,26px);line-height:1.2}
+.ways .leg{display:block;margin-top:12px;font-size:15px;color:#d5d8dc}
+.ways strong{display:block;margin-bottom:4px;font-family:var(--voice);font-weight:400;font-size:clamp(20px,1.8vw,26px);line-height:1.2}
 .ways p{margin:0;font-size:15px;line-height:1.5;color:#a9adb3}
+.why h3{overflow-wrap:anywhere}
+.why small{display:block;margin-top:8px;font-family:var(--facts);font-size:14px;line-height:1.5;color:#a9adb3}
 :root:is(:lang(ja),:lang(zh),:lang(ko),:lang(ar)) :is(.which,.ways,.pick) :is(h3,th,td,li,strong){letter-spacing:0;line-height:1.45}
 @media (max-width:720px){
 .two{grid-template-columns:minmax(0,1fr)}
@@ -132,12 +146,7 @@ dt{flex:none;white-space:nowrap}
 .which :is(th,td),.which tbody tr:last-child>*,:root:lang(ar) .which :is(th,td){border:0;padding:0;padding-inline-end:12px}
 .which tbody :is(th,td){width:auto!important}
 .which tbody th{grid-column:1/-1;margin-bottom:4px}
-.ways h3{margin-bottom:24px}
-.ways ol{grid-auto-flow:row}
-.ways li{padding:0 0 26px;padding-inline-start:38px}
-.ways li:last-child{padding-bottom:0}
-.ways li::before{top:4px}
-.ways li::after{top:22px;bottom:-4px;inset-inline:8px auto;border-top:0;border-inline-start:3px solid #f4f5f6}
-.ways .fly::after{border-inline-start-style:dashed}
-.ways .leg{position:static;display:block;margin-top:16px}
+.map{grid-template-columns:minmax(0,1fr)}
 }
+.why :is(h3,p){min-width:0;flex-basis:min(320px,100%)}
+:root:lang(ja) .why h3{word-break:normal;line-break:anywhere}
