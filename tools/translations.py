@@ -267,7 +267,7 @@ T = {
     'A private chef': ('Privaattikokki', 'プライベートシェフ', '私人厨师', '개인 셰프', 'طاهٍ خاص'),
     'A visit to a reindeer farm': ('Vierailu porotilalla', 'トナカイ牧場の訪問', '参观驯鹿农场', '순록 농장 방문', 'زيارة مزرعة رنّة'),
     'A husky ride': ('Huskyajelu', 'ハスキーそり', '哈士奇雪橇', '허스키 썰매', 'رحلة بزلاجة كلاب الهاسكي'),
-    'Something else in mind? Tell us and we will find out. Tailored services are priced separately.': ('Onko sinulla muu toive? Kerro, niin selvitämme sen. Räätälöidyt palvelut hinnoitellaan erikseen.', 'ほかにもご希望があれば、お知らせください。お調べします。個別の手配には別途料金がかかります。', '还有其他想法？告诉我们，我们来打听。定制服务另行收费。', '다른 바람이 있으신가요? 알려 주시면 알아보겠습니다. 맞춤 서비스는 별도 요금입니다.', 'هل لديكم رغبة أخرى؟ أخبرونا وسنبحث الأمر. تُحتسب الخدمات المصمّمة لكم بسعر منفصل.'),
+    'Something else in mind? Tell us and we will find out.': ('Onko sinulla muu toive? Kerro, niin selvitämme sen.', 'ほかにもご希望があれば、お知らせください。お調べします。', '还有其他想法？告诉我们，我们来打听。', '다른 바람이 있으신가요? 말씀해 주시면 알아보겠습니다.', 'هل لديكم رغبة أخرى؟ أخبرونا وسنبحث الأمر.'),
     'Tell us your wishes': ('Kerro toiveesi', 'ご希望を伝える', '告诉我们您的愿望', '원하시는 점 알려주기', 'أخبرونا برغباتكم'),
     'Your wishes for the holiday': ('Toiveesi lomalle', 'ご滞在へのご希望', '您对假期的愿望', '휴가에 바라는 점', 'رغباتكم للعطلة'),
 }
