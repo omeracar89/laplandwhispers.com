@@ -39,10 +39,17 @@
     place();
   }
 
-  // The floating buttons step aside while the live section is on screen, so they never cover the player.
-  var liveBox = document.querySelector('.live');
-  if (dock && liveBox && window.IntersectionObserver) {
-    new IntersectionObserver(function (e) { dock.style.display = e[e.length - 1].isIntersecting ? 'none' : ''; }, { threshold: 0.3 }).observe(liveBox);
+  // The floating buttons step aside for the live player and for the request form.
+  if (dock && window.IntersectionObserver) {
+    var inView = [];
+    var watch = new IntersectionObserver(function (list) {
+      list.forEach(function (e) {
+        inView = inView.filter(function (t) { return t !== e.target; });
+        if (e.isIntersecting) inView.push(e.target);
+      });
+      dock.style.display = inView.length ? 'none' : '';
+    }, { threshold: 0.3 });
+    Array.prototype.forEach.call(document.querySelectorAll('.live, form[data-enquiry]'), function (el) { watch.observe(el); });
   }
 
   // Film: a silent loop behind the page; the whole film with sound on request.
