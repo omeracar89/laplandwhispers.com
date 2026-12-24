@@ -108,24 +108,29 @@ dt{flex:none;white-space:nowrap}
 .pick ul{margin:0;padding:0;list-style:none;border-bottom:1px solid rgba(244,245,246,.26)}
 .pick li{padding:13px 0;border-top:1px solid rgba(244,245,246,.26);font-family:var(--voice);font-size:19px;line-height:1.45;color:#d5d8dc}
 
-/* The way here: a map of the winter flights, then each route stop by stop. Dashed is a flight, solid is by road. */
-.map{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(32px,5vw,88px);align-items:center}
+/* The way here: Europe, then Lapland close up with its real roads, then each route stop by stop.
+   Dashed is a flight, solid is by road. Each airport keeps its colour throughout. */
+.ways .t{--c:#f4f5f6}.ways .k{--c:#8fc1ea}.ways .i{--c:var(--glow)}
+.map{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.551fr);gap:4px;margin-inline:calc(var(--pad)*-1)}
 .map svg{display:block;width:100%;height:auto;direction:ltr;background:#0a0f16}
-.map .land{fill:#243140}.map .bor{fill:none;stroke:#0c121a;stroke-width:1.2}
-.map :is(.rk,.ri){fill:none;stroke-width:2.4;stroke-dasharray:7 6}
-.map .rk{stroke:#f4f5f6}.map .ri{stroke:var(--glow)}
-.map .lead{fill:none;stroke:#d5d8dc;stroke-width:1.5}
-.map circle{fill:#f4f5f6}.map .i circle,.map circle.i{fill:var(--glow)}
+.map .land{fill:#243140}.map .lake{fill:#0a0f16}.map .bor{fill:none;stroke:#0c121a;stroke-width:1.4}
+.map .fl{fill:none;stroke:var(--c,#d5d8dc);stroke-width:2.6;stroke-dasharray:7 6}
+.map .rd{fill:none;stroke:var(--c);stroke-width:5;stroke-linejoin:round;stroke-linecap:round}
+.map :is(circle,.pl){fill:var(--c,#f4f5f6)}
+.map .box{fill:rgba(244,245,246,.12);stroke:#f4f5f6;stroke-width:2}
 .map text{font-family:var(--facts);font-size:21px;fill:#d5d8dc;paint-order:stroke;stroke:#0a0f16;stroke-width:5px;stroke-linejoin:round}
-.map text.big{font-family:var(--voice);font-size:33px;fill:#fff}
+.map .la text{font-size:20px}
+.map .la .tm{font-weight:600;fill:#fff}
+.map .la .ctry{font-size:18px;fill:#93a0ae;stroke:none}
+.map text.big,.map .la text.big{font-family:var(--voice);font-size:36px;fill:#fff}
+.legs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(32px,4vw,72px);margin-top:clamp(40px,4.4vw,68px)}
 .ways h3{margin:0 0 22px}
-.ways ol+h3{margin-top:clamp(44px,4vw,64px)}
+.legs h3{font-size:clamp(23px,1.9vw,30px)}
 .ways ol{margin:0;padding:0;list-style:none}
 .ways li{position:relative;padding-bottom:24px;padding-inline-start:38px}
 .ways li:last-child{padding-bottom:0}
 .ways li::before{content:"";position:absolute;z-index:1;inset-inline-start:0;top:4px;width:18px;height:18px;box-sizing:border-box;border:3px solid var(--c,#f4f5f6);border-radius:50%;background:var(--night)}
 .ways li::after{content:"";position:absolute;top:22px;bottom:-4px;inset-inline-start:8px;border-inline-start:3px solid var(--c,#f4f5f6)}
-.ways ol.i{--c:var(--glow)}
 .ways .fly::after{border-inline-start-style:dashed}
 .ways li:last-child::before{background:var(--c,#f4f5f6)}
 .ways li:last-child::after{display:none}
@@ -135,6 +140,7 @@ dt{flex:none;white-space:nowrap}
 .why h3{overflow-wrap:anywhere}
 .why small{display:block;margin-top:8px;font-family:var(--facts);font-size:14px;line-height:1.5;color:#a9adb3}
 :root:is(:lang(ja),:lang(zh),:lang(ko),:lang(ar)) :is(.which,.ways,.pick) :is(h3,th,td,li,strong){letter-spacing:0;line-height:1.45}
+@media (max-width:1000px){.legs{grid-template-columns:minmax(0,1fr);gap:48px}}
 @media (max-width:720px){
 .two{grid-template-columns:minmax(0,1fr)}
 .two img{height:min(108vw,56vh);object-position:88% 50%}
@@ -146,7 +152,14 @@ dt{flex:none;white-space:nowrap}
 .which :is(th,td),.which tbody tr:last-child>*,:root:lang(ar) .which :is(th,td){border:0;padding:0;padding-inline-end:12px}
 .which tbody :is(th,td){width:auto!important}
 .which tbody th{grid-column:1/-1;margin-bottom:4px}
-.map{grid-template-columns:minmax(0,1fr)}
+.map,.legs{grid-template-columns:minmax(0,1fr)}
+.map .la text,.map .la .ctry{font-size:29px}
+.map text.big,.map .la text.big{font-size:44px}
+.map .eu text.big{font-size:36px}
+:root:is(:lang(ja),:lang(ko),:lang(ar)) .map .la text.big{font-size:34px}
+:root:lang(ja) .map .la text{font-size:26px}
+:root:lang(ja) .map .la text.big{font-size:30px}
+.legs{gap:48px}
 }
 .why :is(h3,p){min-width:0;flex-basis:min(320px,100%)}
 :root:lang(ja) .why h3{word-break:normal;line-break:anywhere}
