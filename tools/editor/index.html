@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lapland Whispers – sivujen muokkaus</title>
+<meta name="claude:search" content="Muokkausnäkymä Lapland Whispers -verkkosivuille. Sivut näkyvät oikean näköisinä, tekstiä muokataan klikkaamalla ja kirjoittamalla suoraan päälle, ja jokaiseen kuvaan tai osioon voi jättää kommentin. Muutokset tallentuvat luetteloon, josta ne voi perua.">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="editor.css">
+</head>
+<body>
+<div class="bar" role="toolbar" aria-label="Muokkaus">
+  <div class="seg" id="pages" role="group" aria-label="Sivu">
+    <button type="button" data-page="etusivu">Etusivu</button>
+    <button type="button" data-page="inari">Inari</button>
+    <button type="button" data-page="tietosuoja">Tietosuoja</button>
+  </div>
+  <div class="seg" id="langs" role="group" aria-label="Kieli">
+    <button type="button" data-lang="fi">Suomi</button>
+    <button type="button" data-lang="en">English</button>
+  </div>
+  <p id="state" role="status">Avataan…</p>
+  <button type="button" id="open" aria-expanded="false" aria-controls="panel">Muutokset <b id="count">0</b></button>
+</div>
+<main id="stage"><p class="wait">Sivua avataan…</p></main>
+<aside id="panel" aria-label="Muutokset" hidden>
+  <header><h2>Muutokset</h2><button type="button" id="close">Sulje</button></header>
+  <p class="how">Klikkaa tekstiä sivulla ja kirjoita uusi tilalle. Kuviin ja osioihin voit jättää kommentin. Kaikki tallentuu itsestään, ja voit perua minkä tahansa muutoksen tästä.</p>
+  <ul id="list"></ul>
+  <footer><p>Kun olet valmis, kirjoita ketjuun Claudelle ”muokkaukset valmiit”. Muut kielet päivitetään samalla.</p>
+  <button type="button" id="copy">Kopioi muutokset tekstinä</button></footer>
+</aside>
+<dialog id="note">
+  <form method="dialog">
+    <h2 id="note-what"></h2>
+    <label for="note-text">Mitä tässä muutetaan?</label>
+    <textarea id="note-text" rows="5" placeholder="Esimerkiksi: vaihda tähän kesäkuva, tai siirrä tämä alemmas"></textarea>
+    <div class="row"><button type="button" id="note-cancel">Peruuta</button><button type="submit" id="note-save" class="main">Tallenna kommentti</button></div>
+  </form>
+</dialog>
+<script src="editor.js"></script>
+</body>
+</html>
