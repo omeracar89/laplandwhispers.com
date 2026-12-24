@@ -148,7 +148,7 @@ T = {
     'Border': ('Raja', '国境', '边境', '국경', 'الحدود'),
     'Inside Schengen. Carry ID.': ('Schengen-alueen sisällä. Ota henkilötodistus mukaan.', 'シェンゲン圏内。パスポートをご携帯ください。', '申根区内。请随身携带护照。', '솅겐 지역 내. 여권을 지참하세요.', 'داخل منطقة شنغن. احملوا جواز السفر.'),
     'Transfer': ('Kuljetus', '移動手段', '交通', '이동', 'التنقّل'),
-    'Rental car or pre-booked taxi': ('Vuokra-auto tai ennakkoon varattu taksi', 'レンタカーまたは事前予約のタクシー', '租车或提前预订的出租车', '렌터카 또는 예약 택시', 'سيارة مستأجرة أو تاكسي محجوز مسبقًا'),
+    'We arrange it, both ways': ('Järjestämme molempiin suuntiin', '往復とも手配いたします', '我们安排往返接送', '왕복 모두 저희가 준비합니다', 'نرتّبه لكم ذهابًا وإيابًا'),
 
     # ------------------------------------------------------------ forms
     'Request your dates': ('Kysy ajankohtaa', 'ご希望の日程をお知らせください', '咨询您的日期', '원하시는 일정을 알려주세요', 'اطلب تواريخك'),
@@ -252,4 +252,22 @@ T = {
     '91 m² for 6 + 2 guests, your own hot tub, a fireplace, glazed terraces and a fully equipped kitchen. No other guests.': ('91 m², tilaa 6 + 2 vieraalle, oma palju, takka, lasitetut terassit ja täysin varusteltu keittiö. Ei muita vieraita.', '91 m²、定員6名＋2名。専用ホットタブ、暖炉、ガラス張りのテラス、設備の整ったキッチン。ほかのお客様はいません。', '91 平方米，可住 6 + 2 人，配有专属热水浴桶、壁炉、玻璃露台和设备齐全的厨房。没有其他客人。', '91 m², 6명 + 2명. 전용 온수 욕조, 벽난로, 유리 테라스, 모든 설비를 갖춘 주방. 다른 손님은 없습니다.', '91 م² تتسع لستة ضيوف + 2، مع حوض ساخن خاص ومدفأة وشرفات زجاجية ومطبخ مجهّز بالكامل. لا ضيوف آخرون.'),
     'You deal with the owners': ('Asioit suoraan omistajien kanssa', 'オーナーが直接対応', '直接与房主沟通', '주인과 직접 이야기합니다', 'تتعاملون مع المالكين مباشرة'),
     'We plan the dates and your wishes with you ourselves. No booking robot, no middleman.': ('Sovimme ajankohdan ja toiveesi kanssasi itse. Ei varausrobottia eikä välikäsiä.', '日程もご要望も、私たちが直接ご相談に応じます。自動予約も仲介業者もありません。', '日期和您的要求，由我们亲自与您商定。没有预订机器人，也没有中间商。', '일정과 원하시는 점을 저희가 직접 상의합니다. 예약 로봇도, 중개인도 없습니다.', 'نتفق معكم بأنفسنا على الموعد ورغباتكم. بلا نظام حجز آلي ولا وسطاء.'),
+
+    # ------------------------------------------------------------ home: tailored holiday
+    'Everything is ready when you arrive': ('Kaikki on valmiina, kun saavut', 'ご到着時には、すべて準備が整っています', '抵达时，一切已准备就绪', '도착하시면 모든 준비가 끝나 있습니다', 'كل شيء جاهز عند وصولكم'),
+    'We meet you at the airport, the villa is warm and the caretaker can be reached 24/7.': ('Haemme sinut lentokentältä, huvila on lämmin ja talonmies on tavoitettavissa 24/7.', '空港までお迎えにあがり、ヴィラは暖めてお待ちしています。管理人には24時間いつでもご連絡いただけます。', '我们到机场接您，别墅已经暖好，管家全天候 24 小时均可联系。', '공항으로 마중 나가고, 빌라는 따뜻하게 데워 두며, 관리인과는 24시간 연락이 닿습니다.', 'نستقبلكم في المطار، والفيلا دافئة، ويمكن التواصل مع المشرف على مدار الساعة.'),
+    'Your holiday, tailored': ('Räätälöity loma', 'あなただけに合わせた休日', '量身定制的假期', '맞춤형 휴가', 'عطلة مصمّمة لكم'),
+    'Your holiday includes': ('Lomaasi kuuluu', 'ご滞在に含まれるもの', '您的假期包括', '휴가에 포함된 것', 'تشمل عطلتكم'),
+    'Transfers from the airport and back': ('Kuljetukset lentokentältä ja takaisin', '空港からの往復送迎', '机场往返接送', '공항 왕복 교통편', 'النقل من المطار وإليه'),
+    'A warm villa, looked after throughout your stay': ('Mökin lämmitys ja ylläpito koko loman ajan', '滞在中の暖房と建物の管理', '入住期间的供暖与维护', '머무시는 동안 난방과 관리', 'تدفئة الفيلا والعناية بها طوال إقامتكم'),
+    'A line to the caretaker, 24/7': ('Yhteys talonmieheen 24/7', '管理人への24時間連絡', '全天候 24 小时联系管家', '24시간 관리인 연락', 'تواصل مع المشرف على مدار الساعة'),
+    'We can also arrange': ('Järjestämme lisäksi toiveidesi mukaan', 'ご希望に応じて手配できるもの', '我们还可为您安排', '원하시면 준비해 드립니다', 'ويمكننا أيضًا ترتيب'),
+    'Ice fishing': ('Pilkkiminen', '氷上釣り', '冰钓', '얼음낚시', 'صيد السمك على الجليد'),
+    'Forest skiing': ('Metsähiihto', '森の中のスキー', '林间滑雪', '숲속 스키', 'التزلج في الغابة'),
+    'A private chef': ('Privaattikokki', 'プライベートシェフ', '私人厨师', '개인 셰프', 'طاهٍ خاص'),
+    'A visit to a reindeer farm': ('Vierailu porotilalla', 'トナカイ牧場の訪問', '参观驯鹿农场', '순록 농장 방문', 'زيارة مزرعة رنّة'),
+    'A husky ride': ('Huskyajelu', 'ハスキーそり', '哈士奇雪橇', '허스키 썰매', 'رحلة بزلاجة كلاب الهاسكي'),
+    'Something else in mind? Tell us and we will find out.': ('Onko sinulla muu toive? Kerro, niin selvitämme sen.', 'ほかにもご希望があれば、お知らせください。お調べします。', '还有其他想法？告诉我们，我们来打听。', '다른 바람이 있으신가요? 말씀해 주시면 알아보겠습니다.', 'هل لديكم رغبة أخرى؟ أخبرونا وسنبحث الأمر.'),
+    'Tell us your wishes': ('Kerro toiveesi', 'ご希望を伝える', '告诉我们您的愿望', '원하시는 점 알려주기', 'أخبرونا برغباتكم'),
+    'Your wishes for the holiday': ('Toiveesi lomalle', 'ご滞在へのご希望', '您对假期的愿望', '휴가에 바라는 점', 'رغباتكم للعطلة'),
 }

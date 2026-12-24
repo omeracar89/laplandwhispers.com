@@ -69,3 +69,12 @@ dt{flex:none;white-space:nowrap}
 .why h3{flex:1 1 320px;margin:0;font-family:var(--voice);font-weight:400;font-size:clamp(24px,2.3vw,34px);line-height:1.15;letter-spacing:-.01em;text-wrap:balance}
 .why p{flex:1 1 320px;margin:0;font-family:var(--voice);font-size:19px;line-height:1.55;color:#d5d8dc}
 :root:is(:lang(ja),:lang(zh),:lang(ko),:lang(ar)) .why h3{letter-spacing:0;line-height:1.4}
+
+/* Tailored holiday: what is included, what can be arranged. */
+.tailor{background:var(--night);padding:0 var(--pad) clamp(96px,11vw,180px);display:flex;flex-wrap:wrap;gap:clamp(32px,4vw,56px) clamp(40px,6vw,96px)}
+.tailor h2{flex:1 0 100%;margin:0;font-family:var(--voice);font-weight:300;font-size:clamp(32px,3.4vw,50px);line-height:1.05;letter-spacing:-.014em}
+.tailor div{flex:1 1 320px;min-width:0}
+.tailor h3{margin:0 0 16px;font-size:14px;font-weight:500;letter-spacing:.03em;color:var(--glow)}
+.tailor ul{margin:0;padding:0;list-style:none;border-bottom:1px solid rgba(244,245,246,.26)}
+.tailor li{padding:14px 0;border-top:1px solid rgba(244,245,246,.26);font-family:var(--voice);font-size:clamp(20px,1.7vw,24px);line-height:1.35}
+.tailor p{margin:20px 0 12px;font-family:var(--voice);font-size:19px;line-height:1.55;color:#d5d8dc}
