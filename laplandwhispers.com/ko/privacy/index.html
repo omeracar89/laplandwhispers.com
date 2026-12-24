@@ -32,7 +32,7 @@
 @font-face{font-family:'Albert Sans';src:url('/fonts/albert-sans-latin-wght-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:'Albert Sans';src:url('/fonts/albert-sans-latin-ext-wght-normal.woff2') format('woff2');font-weight:100 900;font-style:normal;font-display:swap;unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
 
-:root{color-scheme:dark;--voice:'Newsreader','Hiragino Mincho ProN','Songti SC','AppleMyungjo','Geeza Pro',Georgia,serif;--facts:'Albert Sans','Hiragino Sans','PingFang SC','Apple SD Gothic Neo','Geeza Pro',system-ui,sans-serif;--pad:clamp(20px,4.5vw,64px);--ground:#0a0f16;--pine:#123026;--glow:#e7b98b;--frame:max(min(55vw,100vh),34vw)}
+:root{color-scheme:dark;--voice:'Newsreader','Hiragino Mincho ProN','Songti SC','AppleMyungjo','Geeza Pro',Georgia,serif;--facts:'Albert Sans','Hiragino Sans','PingFang SC','Apple SD Gothic Neo','Geeza Pro',system-ui,sans-serif;--pad:clamp(20px,4.5vw,64px);--ground:#0a0f16;--night:#0c121a;--aurora:#a5dba0;--glow:#e7b98b;--frame:max(min(55vw,100vh),34vw)}
 @media (max-width:1100px){:root{--frame:max(min(75vw,100vh),34vw)}}
 @media (max-width:720px) and (max-aspect-ratio:5/6){:root{--frame:min(160vw,92vh)}}
 @supports (height:1svh){@media (max-width:720px) and (max-aspect-ratio:5/6){:root{--frame:min(160vw,92svh)}}}
@@ -86,13 +86,13 @@ select option{color:#0a0f16}
 <link rel="stylesheet" href="/css/lang.css">
 </head>
 <body>
-<div id="top" class="reel" style="width: 100%; background: var(--pine); color: #f4f5f6; display: block; position: relative">
+<div id="top" class="reel" style="width: 100%; background: var(--night); color: #f4f5f6; display: block; position: relative">
 <header style="position: absolute; z-index: 3; top: 0; left: 0; right: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px clamp(12px, 2.4vw, 34px); padding: 14px var(--pad) 72px; background: none; color: #ffffff; text-shadow: 0 0 18px rgba(6,10,16,0.6)">
 <a href="/ko/" aria-label="Lapland Whispers" style="margin-inline-end: auto; padding: 8px 0; text-decoration: none"><span style="display: flex; flex-direction: column; align-items: center; font-family: var(--facts); font-size: 12px; font-weight: 500; line-height: 1.6; letter-spacing: 0.46em; text-transform: uppercase; color: #ffffff"><span style="margin-inline-end: -0.46em">Lapland</span><span style="margin-inline-end: -0.46em">Whispers</span></span></a>
 <nav class="wide" aria-label="섹션" style="flex-wrap: wrap; gap: 0 30px; font-size: 13.5px; letter-spacing: 0.02em">
 <a href="/ko/" style="padding: 13px 0; text-decoration: none">Kilpisjärvi</a>
 <a href="/ko/inari/" style="padding: 13px 0; text-decoration: none">Inari</a>
-<a href="/ko/#live" style="padding: 13px 0; text-decoration: none">Live</a>
+<a href="/ko/#live" style="padding: 13px 0; text-decoration: none; display: inline-flex; align-items: center; gap: 8px"><span class="dot" data-live hidden aria-hidden="true"></span>Live</a>
 </nav>
 <details class="hd-lang">
 <summary aria-label="언어: 한국어">
@@ -128,7 +128,7 @@ select option{color:#0a0f16}
 <h2>귀하의 권리</h2>
 <p>위 주소로 연락하시면 데이터 사본을 요청하거나, 정정 또는 삭제를 요청하거나, 이용에 반대하실 수 있습니다. 핀란드 개인정보보호 옴부즈만 사무소(tietosuoja.fi)에 민원을 제기하실 수도 있습니다.</p>
 </main>
-<footer style="z-index: 1; background: var(--pine); padding: 30px var(--pad) 46px; border-top: 1px solid rgba(244,245,246,0.26); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 36px; font-size: 13px; color: #a9adb3">
+<footer style="z-index: 1; background: var(--night); padding: 30px var(--pad) 46px; border-top: 1px solid rgba(244,245,246,0.26); display: flex; flex-wrap: wrap; align-items: center; gap: 6px 36px; font-size: 13px; color: #a9adb3">
 <span style="margin-inline-end: auto; padding: 8px 0"><span style="display: flex; flex-direction: column; align-items: center; font-family: var(--facts); font-size: 12px; font-weight: 500; line-height: 1.6; letter-spacing: 0.46em; text-transform: uppercase; color: #f4f5f6"><span style="margin-inline-end: -0.46em">Lapland</span><span style="margin-inline-end: -0.46em">Whispers</span></span></span>
 <span>핀란드 라플란드, 킬피스얘르비와 이나리</span>
 <a href="mailto:service@laplandwhispers.com" style="padding: 12px 0">service@laplandwhispers.com</a>

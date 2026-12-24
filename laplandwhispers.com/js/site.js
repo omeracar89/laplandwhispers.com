@@ -39,6 +39,12 @@
     place();
   }
 
+  // The floating live button steps aside while the live section itself is on screen.
+  var dockLive = document.querySelector('[data-dock-live]'), liveBox = document.querySelector('.live');
+  if (dockLive && liveBox && window.IntersectionObserver) {
+    new IntersectionObserver(function (e) { dockLive.style.display = e[e.length - 1].isIntersecting ? 'none' : ''; }, { threshold: 0.3 }).observe(liveBox);
+  }
+
   // Film: a silent loop behind the page; the whole film with sound on request.
   var film = document.querySelector('video[data-film]');
   if (film) {
@@ -72,10 +78,11 @@
 
   // Live camera: ask our own server whether it is on air. YouTube loads only when the visitor presses play.
   var live = document.querySelector('.live');
-  if (live && window.fetch) {
+  if (document.querySelector('[data-live]') && window.fetch) {
     fetch('/api/live').then(function (r) { return r.ok ? r.json() : {}; }).then(function (s) {
       if (!s.live) return;
       Array.prototype.forEach.call(document.querySelectorAll('[data-live]'), function (el) { el.hidden = false; });
+      if (!live) return;
       var clock = live.querySelector('.live-clock'), place = clock.textContent;
       var tick = function () {
         try { clock.textContent = place + ' ' + new Intl.DateTimeFormat(lang === 'ar' ? 'ar-u-nu-latn' : lang, { hour: '2-digit', minute: '2-digit', hour12: false, timeZone: 'Europe/Helsinki' }).format(new Date()); } catch (e) {}
@@ -93,7 +100,7 @@
         f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
         f.referrerPolicy = 'strict-origin-when-cross-origin';
         f.src = 'https://www.youtube-nocookie.com/embed/' + s.id + '?autoplay=1&mute=1&playsinline=1&rel=0';
-        live.textContent = ''; live.appendChild(f); f.focus();
+        live.classList.add('on'); live.textContent = ''; live.appendChild(f); f.focus();
       });
     }).catch(function () {});
   }

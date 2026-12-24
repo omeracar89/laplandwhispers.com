@@ -2,7 +2,7 @@
 .hd-lang{position:relative}
 .hd-lang summary{list-style:none;min-height:44px;padding:0 4px;display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:13px;letter-spacing:.02em;color:#fff}
 .hd-lang summary::-webkit-details-marker{display:none}
-.langs{position:absolute;z-index:5;top:100%;inset-inline-end:0;display:flex;flex-direction:column;min-width:148px;padding:6px 0;background:var(--pine);border:1px solid rgba(244,245,246,.22);text-shadow:none}
+.langs{position:absolute;z-index:5;top:100%;inset-inline-end:0;display:flex;flex-direction:column;min-width:148px;padding:6px 0;background:var(--night);border:1px solid rgba(244,245,246,.22);text-shadow:none}
 .langs a{min-height:44px;padding:0 18px;display:flex;align-items:center;font-size:14px;text-decoration:none;color:rgba(255,255,255,.78)}
 .langs a:hover,.langs a[aria-current]{color:#fff}
 .langs a[aria-current]{text-decoration:underline}
@@ -35,12 +35,28 @@ dt{flex:none;white-space:nowrap}
 .cap-top{top:0;bottom:auto}
 @media (max-width:720px) and (max-aspect-ratio:5/6){.cap-top-m{top:0;bottom:auto;padding-top:26px!important;background:none!important}}
 
-/* Live camera on the front page. */
-.dot{flex:none;width:9px;height:9px;border-radius:50%;background:#e8782a}
-.dot[hidden],.live [hidden]{display:none!important}
-.live{position:relative;max-width:min(1360px,150vh);margin:0 auto;aspect-ratio:16/9;overflow:hidden;background:#05080c;color:#fff}
+/* Live camera. The green is kept for it alone. */
+.dot{position:relative;flex:none;width:9px;height:9px;border-radius:50%;background:var(--aurora)}
+.dot::after{content:"";position:absolute;inset:0;border-radius:50%;border:1px solid currentColor;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{from{transform:scale(1);opacity:.8}70%,to{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.dot::after{animation:none;opacity:0}}
+[data-live][hidden],.live [hidden]{display:none!important}
+.btn-live{display:inline-flex;align-items:center;justify-content:center;gap:12px;box-sizing:border-box;min-height:44px;padding:0 20px;border:1px solid var(--aurora);background:var(--aurora);color:#0a0f16;font-family:var(--facts);font-size:13px;font-weight:600;letter-spacing:.04em;text-decoration:none;text-shadow:none}
+.btn-live .dot{background:#0a0f16}
+.btn-big{min-height:68px;padding:12px 32px;font-size:18px;letter-spacing:.01em;text-align:center}
+.dock{display:flex;gap:10px}
+.live{height:max(var(--frame),560px);overflow:hidden;background:#05080c;color:#fff}
 .live img,.live iframe{position:absolute;inset:0;display:block;width:100%;height:100%;border:0;object-fit:cover}
-.live-now{position:absolute;top:clamp(12px,1.8vw,26px);inset-inline-start:clamp(14px,2vw,30px);margin:0;display:flex;align-items:center;gap:10px;font-size:14px;font-weight:500;text-shadow:0 0 12px rgba(6,10,16,.8)}
+.live img{object-position:50% 40%}
+.live::before{content:"";position:absolute;z-index:1;inset:0;background:linear-gradient(to bottom,rgba(6,10,16,.5),rgba(6,10,16,0) 38%,rgba(6,10,16,0) 60%,rgba(6,10,16,.82))}
+.live-head,.live-foot{position:absolute;z-index:2;left:0;right:0;padding:0 var(--pad)}
+.live-head{top:clamp(80px,7vw,104px);text-shadow:0 0 28px rgba(6,10,16,.5)}
+.live-head h2{margin:0;font-family:var(--voice);font-weight:250;font-size:clamp(46px,7.4vw,124px);line-height:1;letter-spacing:-.026em}
+.live-now{margin:0 0 18px;display:flex;align-items:center;gap:12px;font-size:16px;font-weight:500}
 .live-clock{margin-inline-start:8px;font-weight:400;font-variant-numeric:tabular-nums}
-.live-go{position:absolute!important;bottom:clamp(14px,2vw,30px);inset-inline-start:clamp(14px,2vw,30px)}
-.live-go::after{content:"";position:absolute;inset:-100vmax}
+.live-foot{bottom:clamp(24px,3.4vw,52px);display:flex;flex-wrap:wrap;align-items:center;gap:18px 32px}
+.live-foot p{margin:0;flex:0 1 23em;font-family:var(--voice);font-size:clamp(18px,1.45vw,21px);line-height:1.45}
+.live-foot small{margin-inline-start:auto;font-size:13px;color:rgba(255,255,255,.8)}
+.live.on{height:auto;aspect-ratio:16/9;max-height:100vh}
+.live.on::before{content:none}
+@media (max-width:720px){.live-go{width:100%}.live-foot p,.live-foot small{flex:1 1 100%;margin:0}}
