@@ -7,7 +7,7 @@ None = jätetään ennalleen kaikilla kielillä.
 ORDER = ('fi', 'ja', 'zh', 'ko', 'ar')
 
 KEEP = {'Lapland Whispers', 'Lapland', 'Whispers', 'Kilpisjärvi', 'Inari', 'Live', 'Instagram', 'EN',
-        'service@laplandwhispers.com', '2', '3', '4', '5', '6'}
+        'service@laplandwhispers.com', '2', '3', '4', '5', '6', '7', '8'}
 
 T = {
     # ------------------------------------------------------------ titles and descriptions
@@ -18,19 +18,19 @@ T = {
         'Lapland Whispers – 핀란드 라플란드 킬피스얘르비의 프라이빗 통나무 빌라',
         'Lapland Whispers – فيلا خشبية خاصة في كيلبيسيارفي، لابلاند الفنلندية'),
     'A private log villa for six under Saana fell in Kilpisjärvi, two to two and a half hours from Tromsø, and an off-grid A-frame by a lake in Inari.': (
-        'Yksityinen hirsihuvila kuudelle Saanan juurella Kilpisjärvellä, kahden tai kahden ja puolen tunnin ajomatkan päässä Tromssasta, ja sähköverkon ulkopuolinen A-talo järven rannalla Inarissa.',
+        'Yksityinen hirsihuvila kuudelle Saanan juurella Kilpisjärvellä, kahden tai kahden ja puolen tunnin ajomatkan päässä Tromssasta, ja sähköverkon ulkopuolinen A-frame järven rannalla Inarissa.',
         'キルピスヤルヴィ、サーナ山の麓に建つ6名様までの一棟貸しログヴィラ。トロムソから車で2時間から2時間半。イナリの湖畔には、オフグリッドのAフレームも。',
         '基尔皮斯耶尔维萨纳山脚下的私人原木别墅，可住六人，距特罗姆瑟两到两个半小时车程；另有一座位于伊纳里湖畔的离网A字形木屋。',
         '킬피스얘르비 사나산 아래 자리한 6인용 프라이빗 통나무 빌라. 트롬쇠에서 차로 2시간에서 2시간 반. 이나리 호숫가에는 오프그리드 A프레임이 있습니다.',
         'فيلا خشبية خاصة لستة أشخاص عند سفح جبل سانا في كيلبيسيارفي، على بُعد ساعتين إلى ساعتين ونصف من ترومسو، وكوخ على شكل حرف A خارج شبكة الكهرباء على ضفة بحيرة في إيناري.'),
     'Inari – an off-grid A-frame for projects | Lapland Whispers': (
-        'Inari – A-talo erämaassa projekteille | Lapland Whispers',
+        'Inari – A-frame erämaassa projekteille | Lapland Whispers',
         'イナリ – プロジェクトのためのオフグリッドAフレーム | Lapland Whispers',
         '伊纳里 – 为创作项目开放的离网A字形木屋 | Lapland Whispers',
         '이나리 – 프로젝트를 위한 오프그리드 A프레임 | Lapland Whispers',
         'إيناري – كوخ خارج الشبكة للمشاريع | Lapland Whispers'),
     'An off-grid A-frame cabin alone in old forest by a lake in Inari, Finnish Lapland. Wood stove, solar power, sauna cabin on the shore. Hosted for two or three projects a year.': (
-        'Sähköverkon ulkopuolinen A-talo yksin vanhassa metsässä järven rannalla Inarissa. Puuhella, aurinkosähkö ja saunamökki rannassa. Avaamme sen kahdelle tai kolmelle projektille vuodessa.',
+        'Sähköverkon ulkopuolinen A-frame yksin vanhassa metsässä järven rannalla Inarissa. Puuhella, aurinkosähkö ja saunamökki rannassa. Avaamme sen kahdelle tai kolmelle projektille vuodessa.',
         'フィンランド・ラップランド、イナリの古い森の湖畔に一棟だけ建つオフグリッドのAフレーム。薪ストーブ、太陽光発電、岸辺のサウナ小屋。年に2、3件のプロジェクトだけを迎えます。',
         '芬兰拉普兰伊纳里，古老森林中湖畔独立的离网A字形木屋。柴火炉、太阳能、岸边的桑拿小屋。每年只接待两三个项目。',
         '핀란드 라플란드 이나리, 오래된 숲속 호숫가에 홀로 선 오프그리드 A프레임. 장작 스토브, 태양광 전기, 물가의 사우나 오두막. 한 해에 두세 개의 프로젝트만 맞이합니다.',
@@ -66,14 +66,12 @@ T = {
         'فيلم Lapland Whispers: جبل سانا وأقصى شمال لابلاند على مدار عام.'),
     'The quiet side of Lapland.': ('Lapin hiljainen puoli.', 'ラップランドの、静かな側へ。', '拉普兰安静的一面。', '라플란드의 고요한 쪽.', 'الجانب الهادئ من لابلاند.'),
     'Watch the film with sound': ('Katso filmi äänen kanssa', '音声つきでフィルムを見る', '有声观看影片', '소리와 함께 필름 보기', 'شاهد الفيلم بالصوت'),
-    'Lapland through one year. 2 min 2 s.': ('Lapin vuosi. 2 min 2 s.', 'ラップランドの一年。2分2秒。', '拉普兰的一年。2分2秒。', '라플란드의 한 해. 2분 2초.', 'لابلاند على مدار عام. دقيقتان وثانيتان.'),
 
     # ------------------------------------------------------------ home: the question
     'Do you want to just visit Lapland,': ('Haluatko vain käydä Lapissa', 'ラップランドを、ただ訪れますか。', '您只想到此一游，', '라플란드를 그저 다녀가시겠습니까,', 'هل تريد أن تزور لابلاند فحسب،'),
     'or immerse yourself in it?': ('vai uppoutua siihen?', 'それとも、深く浸りますか。', '还是想真正沉浸在拉普兰？', '아니면 그 안에 깊이 머무시겠습니까?', 'أم أن تنغمس فيها؟'),
 
     # ------------------------------------------------------------ home: one day in December
-    "See tonight's sky, live from the house": ('Katso tämän illan taivas suorana talolta', '今夜の空を、家からのライブ映像で', '从房子直播，看今晚的天空', '집에서 생중계하는 오늘 밤 하늘 보기', 'شاهد سماء الليلة مباشرة من المنزل'),
     'Snow-covered Saana in blue winter light, its summit pink, village lights below and the house in front with its window lit': ('Luminen Saana sinisessä talvivalossa, huippu vaaleanpunaisena, alhaalla kylän valot ja edessä talo, jonka ikkunassa on valo', '青い冬の光に包まれた雪のサーナ山。山頂は淡い桃色に染まり、ふもとに村の灯り、手前に窓の灯った家', '蓝色冬日微光中的雪山萨纳，山顶泛着粉色，山下是村庄灯火，近处是亮着窗的房子', '푸른 겨울빛 속 눈 덮인 사나산, 분홍빛 정상 아래 마을 불빛과 창에 불이 켜진 집', 'جبل سانا المغطى بالثلج في ضوء شتوي أزرق وقمته وردية، وأضواء القرية أسفله والمنزل في المقدمة بنافذة مضاءة'),
 
     # ------------------------------------------------------------ home: the year
@@ -98,10 +96,9 @@ T = {
         'Keltainen täysikuu violetinsinisellä taivaalla lumisen metsän yllä', '雪に覆われた森の上、紫と青の空に浮かぶ黄色い満月', '积雪森林之上，紫蓝色天空中的一轮黄色满月', '눈 덮인 숲 위, 보랏빛과 푸른빛 하늘에 뜬 노란 보름달', 'بدر أصفر في سماء بنفسجية وزرقاء فوق غابة مكسوة بالثلج'),
 
     # ------------------------------------------------------------ lighter pages, December 2026
-    'Two private houses in the far north of Finland.': ('Kaksi yksityistä taloa pohjoisimmassa Suomessa.', 'フィンランド最北部にある、二軒の私邸。', '芬兰最北端的两座私宅。', '핀란드 최북단의 프라이빗 하우스 두 채.', 'منزلان خاصان في أقصى شمال فنلندا.'),
-    'Kilpisjärvi is further north than most people go. The forest ends here and the open fell begins.': (
-        'Kilpisjärvi on pohjoisempana kuin minne useimmat matkaavat. Metsä loppuu ja avotunturi alkaa.', 'キルピスヤルヴィは、多くの旅行者が訪れる場所よりもさらに北。森がここで終わり、開けた山々が始まります。', '基尔皮斯耶尔维比大多数人到过的地方更北。森林到此为止，开阔的山野由此开始。', '킬피스얘르비는 대부분의 여행자가 가는 곳보다 더 북쪽입니다. 숲은 여기서 끝나고, 탁 트인 산이 시작됩니다.', 'كيلبيسيارفي أبعد شمالًا مما يصل إليه معظم الناس. هنا تنتهي الغابة وتبدأ الجبال المفتوحة.'),
-    'Saana in September.': ('Saana syyskuussa.', '九月のサーナ山。', '九月的萨纳山。', '9월의 사나산.', 'سانا في سبتمبر.'),
+    'Two unique places in the far north of Lapland.': ('Kaksi uniikkia kohdetta pohjoisimmassa Lapissa.', 'ラップランド最北部にある、二つの特別な滞在先。', '拉普兰最北端的两处独特居所。', '라플란드 최북단의 특별한 두 곳.', 'مكانان فريدان في أقصى شمال لابلاند.'),
+    'Kilpisjärvi and Inari are further north than most people go. Your journey to the most authentic Lapland starts here.': ('Kilpisjärvi ja Inari ovat pohjoisempana kuin minne useimmat matkaavat. Matkasi aitoimpaan Lappiin alkaa tästä.', 'キルピスヤルヴィとイナリは、多くの旅行者が訪れる場所よりもさらに北にあります。本物のラップランドへの旅は、ここから始まります。', '基尔皮斯耶尔维和伊纳里比大多数人到过的地方更靠北。通往最本真拉普兰的旅程，从这里开始。', '킬피스얘르비와 이나리는 대부분의 여행자가 가는 곳보다 더 북쪽에 있습니다. 가장 진정한 라플란드로 가는 여정이 여기서 시작됩니다.', 'تقع كيلبيسيارفي وإيناري أبعد شمالًا مما يصل إليه معظم الناس. من هنا تبدأ رحلتكم إلى لابلاند الأكثر أصالة.'),
+    'Saana fell in autumn colours.': ('Saanatunturi syksyn ruskassa.', '紅葉に染まるサーナ山。', '秋色中的萨纳山。', '가을빛으로 물든 사나산.', 'جبل سانا بألوان الخريف.'),
     'A crescent moon in a violet and rose sky over the frozen lake, lit cabin windows in the snow below': (
         'Kuunsirppi violetin ja roosan sävyisellä taivaalla jäätyneen järven yllä, alhaalla lumessa mökkien valaistuja ikkunoita', '凍った湖の上、菫色と薔薇色の空に浮かぶ三日月。眼下の雪の中に灯る家々の窓', '冰封湖面上空，紫色与玫瑰色天幕中的一弯新月，下方雪地里亮着小屋的窗', '얼어붙은 호수 위 보랏빛과 장밋빛 하늘의 초승달, 아래 눈 속에 불 켜진 오두막 창문들', 'هلال في سماء بنفسجية ووردية فوق البحيرة المتجمدة، وفي الأسفل نوافذ أكواخ مضاءة وسط الثلج'),
     'Polar night can be the most atmospheric time in Lapland.': ('Kaamos voi olla tunnelmallisinta aikaa Lapissa.', '極夜は、ラップランドで最も趣のある季節かもしれません。', '极夜，或许是拉普兰最有氛围的时节。', '극야는 라플란드에서 가장 운치 있는 시기일지도 모릅니다.', 'قد يكون الليل القطبي أكثر الأوقات سحرًا في لابلاند.'),
@@ -110,15 +107,13 @@ T = {
     'Steam rising in turquoise light from the outdoor hot tub under a starry sky': (
         'Höyry nousee turkoosissa valossa ulkopaljusta tähtitaivaan alla', '星空の下、ターコイズ色の光に照らされて屋外のホットタブから立ちのぼる湯気', '星空下，户外热水浴桶在青绿色灯光中升起蒸汽', '별이 뜬 하늘 아래, 야외 온수 욕조에서 청록빛 속에 피어오르는 김', 'بخار يتصاعد في ضوء فيروزي من حوض الاستحمام الساخن الخارجي تحت سماء مرصّعة بالنجوم'),
     'A new log villa, minutes from the village.': ('Uusi hirsihuvila, kylälle on muutama minuutti.', '新築のログヴィラ。村まではほんの数分です。', '全新的原木别墅，距村庄只有几分钟。', '새로 지은 통나무 빌라. 마을까지 몇 분 거리입니다.', 'فيلا خشبية جديدة، على بُعد دقائق من القرية.'),
-    'The year in Lapland': ('Lapin vuosi', 'ラップランドの一年', '拉普兰的一年', '라플란드의 한 해', 'السنة في لابلاند'),
-    'June. The sun stays up all night.': ('Kesäkuu. Aurinko on ylhäällä koko yön.', '六月。太陽は一晩中沈みません。', '六月。太阳整夜不落。', '6월. 해가 밤새 떠 있습니다.', 'يونيو. الشمس لا تغيب طوال الليل.'),
-    'An off-grid A-frame by a lake. We open it two or three times a year.': (
-        'A-talo järven rannalla, sähköverkon ulkopuolella. Avaamme sen kaksi tai kolme kertaa vuodessa.', '湖畔に建つオフグリッドのAフレーム。扉を開くのは年に2、3回です。', '湖畔的离网A字形木屋。我们每年只开放两三次。', '호숫가의 오프그리드 A프레임. 한 해에 두세 번 문을 엽니다.', 'كوخ على شكل حرف A على ضفة بحيرة، خارج شبكة الكهرباء. نفتحه مرتين أو ثلاثًا في السنة.'),
-    'The house is ours, and it is yours alone while you stay. We answer your messages ourselves.': (
-        'Talo on meidän, ja vierailusi ajan se on vain teidän. Vastaamme viesteihin itse.', '私たち自身の家を、ご滞在中は貸し切りでお使いいただけます。メッセージには私たちが直接お返事します。', '这是我们自己的房子，入住期间完全归您使用。您的信息由我们亲自回复。', '저희가 소유한 집이며, 머무시는 동안에는 온전히 여러분만의 집입니다. 메시지에는 저희가 직접 답합니다.', 'المنزل ملكنا، وهو لكم وحدكم طوال إقامتكم. نردّ على رسائلكم بأنفسنا.'),
+    'Highlights of the Lapland year': ('Lapin vuoden kohokohdat', 'ラップランドの一年の見どころ', '拉普兰一年中的精彩时刻', '라플란드 한 해의 하이라이트', 'أبرز محطات السنة في لابلاند'),
+    'June is the season of the midnight sun – it stays in the sky all night for weeks.': ('Kesäkuu on yöttömän yön aikaa – aurinko viipyy taivaalla läpi yön useita viikkoja.', '六月は白夜の季節。何週間も、太陽は一晩中空にとどまります。', '六月是极昼的季节，一连数周，太阳整夜停留在天空。', '6월은 백야의 계절입니다. 몇 주 동안 해가 밤새 하늘에 머뭅니다.', 'يونيو موسم شمس منتصف الليل، إذ تبقى الشمس في السماء طوال الليل لأسابيع.'),
+    'An off-grid A-frame by a lake, available only a few times a year. The place for a once-in-a-lifetime experience in true wilderness.': ('A-frame järven rannalla, sähköverkon ulkopuolella. Käytettävissä yksittäisiä kertoja vuodessa. Järjestät täällä kerran elämässä ‑kokemuksen aidossa erämaaympäristössä.', '湖畔に建つ、オフグリッドのAフレーム。ご利用いただけるのは年に数回だけ。本物の原野で、一生に一度の体験を。', '湖畔的离网 A 字形木屋，每年仅开放寥寥几次。在真正的荒野中，成就一生一次的体验。', '호숫가의 오프그리드 A프레임. 1년에 단 몇 번만 이용할 수 있습니다. 진정한 야생에서 평생 한 번뿐인 경험을 만들어 보세요.', 'منزل على شكل حرف A على ضفة بحيرة وخارج شبكة الكهرباء، متاح مرات قليلة في السنة فقط. هنا تعيشون تجربة العمر في برية حقيقية.'),
+    'The house is ours, and it is yours alone while you stay. Ideal for individually tailored holidays.': ('Talo on meidän, ja vierailusi ajan se on vain teidän. Soveltuu yksilöllisesti räätälöidyille lomamatkoille.', 'この家は私たちのもの。ご滞在中は、お客様だけの家です。お一人おひとりに合わせた旅に最適です。', '这座房子属于我们，而您入住期间，它只属于您。非常适合为您量身定制的假期。', '이 집은 저희의 집이며, 머무시는 동안은 오롯이 여러분만의 집입니다. 맞춤형 휴가에 잘 어울립니다.', 'المنزل لنا، وهو لكم وحدكم طوال إقامتكم. مناسب للعطلات المصمّمة خصيصًا لكم.'),
     'Tell us when you would like to come and how many you are. We will reply with a price.': (
         'Kerro, milloin haluaisit tulla ja montako teitä on. Vastaamme ja kerromme hinnan.', 'ご希望の時期と人数をお知らせください。料金をお返事します。', '请告诉我们您想何时来、一行几人。我们会回复价格。', '언제, 몇 분이 오고 싶으신지 알려주세요. 요금을 답해 드립니다.', 'أخبرونا متى تودّون القدوم وكم عددكم. وسنردّ عليكم بالسعر.'),
-    'An off-grid A-frame by a lake, in old forest.': ('A-talo vanhassa metsässä järven rannalla, sähköverkon ulkopuolella.', '古い森の湖畔に建つ、オフグリッドのAフレーム。', '古老森林中、湖畔的离网A字形木屋。', '오래된 숲속, 호숫가의 오프그리드 A프레임.', 'كوخ على شكل حرف A في غابة عتيقة على ضفة بحيرة، خارج شبكة الكهرباء.'),
+    'An off-grid A-frame by a lake, in old forest.': ('A-frame vanhassa metsässä järven rannalla, sähköverkon ulkopuolella.', '古い森の湖畔に建つ、オフグリッドのAフレーム。', '古老森林中、湖畔的离网A字形木屋。', '오래된 숲속, 호숫가의 오프그리드 A프레임.', 'كوخ على شكل حرف A في غابة عتيقة على ضفة بحيرة، خارج شبكة الكهرباء.'),
     'Wood for the stove, water from the well.': ('Puut uuniin, vesi kaivosta.', '薪をくべ、井戸から水を汲む。', '炉中添柴，井里打水。', '난로에는 장작을, 물은 우물에서.', 'حطب للموقد، وماء من البئر.'),
     'We host two or three projects here each year: shoots, workshops, small retreats.': (
         'Otamme tänne vuosittain kaksi tai kolme projektia: kuvauksia, työpajoja ja pieniä retriittejä.', '毎年2、3件のプロジェクトをお迎えしています。撮影、ワークショップ、少人数のリトリートなど。', '我们每年在此接待两三个项目：拍摄、工作坊、小型静修。', '해마다 두세 건의 프로젝트를 맞이합니다. 촬영, 워크숍, 소규모 리트릿입니다.', 'نستضيف هنا كل سنة مشروعين أو ثلاثة: جلسات تصوير وورش عمل وخلوات صغيرة.'),
@@ -130,9 +125,9 @@ T = {
         'Kerro, mitä tekisit täällä, milloin ja kuinka monen kanssa.', 'ここで何を、いつ、何名でなさりたいかをお聞かせください。', '请告诉我们您想在这里做什么、何时来、多少人。', '이곳에서 무엇을, 언제, 몇 명이 함께하고 싶으신지 알려주세요.', 'أخبرونا بما تودّون القيام به هنا، ومتى، ومع كم شخص.'),
 
     # ------------------------------------------------------------ home: the house
-    'The house under Saana': ('Talo Saanan juurella', 'サーナ山の麓の家', '萨纳山下的房子', '사나산 아래의 집', 'المنزل عند سفح سانا'),
+    'A Scandinavian log villa in Kilpisjärvi': ('Skandinaavinen hirsihuvila Kilpisjärvellä', 'キルピスヤルヴィの北欧風ログヴィラ', '基尔皮斯耶尔维的北欧原木别墅', '킬피스얘르비의 스칸디나비아식 통나무 빌라', 'فيلا خشبية إسكندنافية في كيلبيسيارفي'),
     'Guests': ('Vieraita', '定員', '入住人数', '인원', 'الضيوف'),
-    'Six': ('Kuusi', '6名', '六人', '6명', 'ستة'),
+    'Six + 2': ('Kuusi + 2', '6名＋2名', '6 + 2 位', '6명 + 2명', 'ستة + 2'),
     'Bedrooms': ('Makuuhuoneita', '寝室', '卧室', '침실', 'غرف النوم'),
     'Two, and a sleeping loft': ('Kaksi ja makuuparvi', '2室とロフト', '两间，另有睡眠阁楼', '2개와 침실 다락', 'غرفتان وعلّية للنوم'),
     'Size': ('Koko', '広さ', '面积', '면적', 'المساحة'),
@@ -140,16 +135,16 @@ T = {
     'Outside': ('Ulkona', '屋外', '室外', '실외', 'في الخارج'),
     'Hot tub, glazed terraces': ('Palju, lasitetut terassit', '屋外ホットタブ、ガラス張りのテラス', '户外热水浴池、玻璃露台', '온수 욕조, 유리 테라스', 'حوض ماء ساخن وشرفات زجاجية'),
     'dt|Inside': ('Sisällä', '屋内', '室内', '실내', 'في الداخل'),
-    'Fireplace, kitchen': ('Takka, keittiö', '暖炉、キッチン', '壁炉、厨房', '벽난로, 주방', 'مدفأة ومطبخ'),
+    'Fireplace, fully equipped kitchen': ('Takka, täysin varusteltu keittiö', '暖炉、設備の整ったキッチン', '壁炉、设备齐全的厨房', '벽난로, 모든 설비를 갖춘 주방', 'مدفأة ومطبخ مجهّز بالكامل'),
     'Bed under the timber gable of the sleeping loft': ('Sänky makuuparven puisen päädyn alla', 'ロフトの木の切妻屋根の下に置かれたベッド', '睡眠阁楼木质山墙下的床', '침실 다락의 목재 박공 아래 놓인 침대', 'سرير تحت السقف الخشبي المائل لعلّية النوم'),
 
     # ------------------------------------------------------------ home: second house, credits
     'From the air at dusk: a lit A-frame cabin and its sauna cabin alone in snow-covered forest, smoke rising from the chimney': (
-        'Ilmakuva hämärässä: valaistu A-talo ja saunamökki yksin lumisessa metsässä, savu nousee piipusta', '夕暮れの空撮。雪の森に、灯りのともるAフレームとサウナ小屋だけが建ち、煙突から煙が昇る', '黄昏航拍：积雪森林中独立的A字形木屋与桑拿小屋亮着灯，烟囱升起炊烟', '해질녘 항공 사진: 눈 덮인 숲에 홀로 불을 밝힌 A프레임과 사우나 오두막, 굴뚝에서 피어오르는 연기', 'من الجو عند الغسق: كوخ مضاء على شكل حرف A وكوخ الساونا وحيدان في غابة مكسوة بالثلج، والدخان يتصاعد من المدخنة'),
-    'The second house': ('Toinen talo', '二つ目の家', '第二座房子', '두 번째 집', 'المنزل الثاني'),
+        'Ilmakuva hämärässä: valaistu A-frame ja saunamökki yksin lumisessa metsässä, savu nousee piipusta', '夕暮れの空撮。雪の森に、灯りのともるAフレームとサウナ小屋だけが建ち、煙突から煙が昇る', '黄昏航拍：积雪森林中独立的A字形木屋与桑拿小屋亮着灯，烟囱升起炊烟', '해질녘 항공 사진: 눈 덮인 숲에 홀로 불을 밝힌 A프레임과 사우나 오두막, 굴뚝에서 피어오르는 연기', 'من الجو عند الغسق: كوخ مضاء على شكل حرف A وكوخ الساونا وحيدان في غابة مكسوة بالثلج، والدخان يتصاعد من المدخنة'),
+    'A-frame': ('A-frame', 'Aフレーム', 'A 字形木屋', 'A프레임', 'منزل على شكل حرف A'),
     'h1|Inari': ('Inari', 'イナリ', '伊纳里', '이나리', 'إيناري'),
     'h2|Inari': ('Inari', 'イナリ', '伊纳里', '이나리', 'إيناري'),
-    'See the second house': ('Katso toinen talo', '二つ目の家を見る', '看看第二座房子', '두 번째 집 보기', 'تعرّف على المنزل الثاني'),
+    'Discover the Inari A-frame': ('Tutustu Inarin A-frameen', 'イナリのAフレームを見る', '了解伊纳里的 A 字形木屋', '이나리 A프레임 둘러보기', 'اكتشف منزل إيناري على شكل حرف A'),
     'A private house': ('Yksityinen talo', '一軒の私邸', '一座私宅', '개인의 집', 'منزل خاص'),
     'Getting here': ('Saapuminen', 'アクセス', '如何抵达', '오시는 길', 'كيفية الوصول'),
     'Fly to': ('Lennä', '空港', '飞往', '도착 공항', 'المطار'),
@@ -235,13 +230,12 @@ T = {
     'Live camera': ('Livekamera', 'ライブカメラ', '实时摄像头', '라이브 카메라', 'الكاميرا المباشرة'),
     'Live camera in Kilpisjärvi': ('Livekamera Kilpisjärvellä', 'キルピスヤルヴィのライブカメラ', '基尔皮斯耶尔维实时摄像头', '킬피스얘르비 라이브 카메라', 'الكاميرا المباشرة في كيلبيسيارفي'),
     'Live from the house': ('Suorana talolta', '家からライブで', '房子的实时画面', '집에서 전하는 라이브', 'مباشرة من المنزل'),
-    'A camera in our front yard in Kilpisjärvi, facing the lake and the open sky.': ('Kamera talomme etupihalla Kilpisjärvellä, suunnattuna järvelle ja avotaivaalle.', 'キルピスヤルヴィの家の前庭から、湖と広い空を映すカメラです。', '摄像头设在我们基尔皮斯耶尔维房子的前院，正对湖面与开阔的天空。', '킬피스얘르비 집 앞마당에서 호수와 탁 트인 하늘을 비추는 카메라입니다.', 'كاميرا في الفناء الأمامي لمنزلنا في كيلبيسيارفي، موجّهة نحو البحيرة والسماء المفتوحة.'),
+    'Live stream straight from the front yard of our holiday home in Kilpisjärvi – see Kilpisjärvi and its scenery right now!': ('Live stream suoraan Kilpisjärven lomamökin etupihalta – näe Kilpisjärvi ja maisemat juuri nyt!', 'キルピスヤルヴィの宿の前庭からライブ配信。今この瞬間のキルピスヤルヴィの風景をご覧ください。', '从基尔皮斯耶尔维度假屋前院直播，此刻就能看到基尔皮斯耶尔维的风景！', '킬피스얘르비 숙소 앞마당에서 바로 전하는 라이브 영상. 지금 이 순간의 킬피스얘르비 풍경을 만나보세요!', 'بث مباشر من الفناء الأمامي لبيت العطلات في كيلبيسيارفي. شاهد كيلبيسيارفي ومناظرها الآن!'),
     'Live now': ('Suorana nyt', 'ただいまライブ中', '正在直播', '지금 라이브', 'مباشر الآن'),
-    'Play the live view': ('Katso livekuvaa', 'ライブ映像を再生', '播放实时画面', '라이브 영상 재생', 'شغّل البث المباشر'),
-    'Watch live from the house': ('Katso livekuvaa talolta', 'ライブ映像を見る', '观看房子的实时画面', '집에서 전하는 라이브 보기', 'شاهد البث المباشر من المنزل'),
+    'Watch live from Kilpisjärvi': ('Katso livekuvaa Kilpisjärveltä', 'キルピスヤルヴィのライブ映像を見る', '观看基尔皮斯耶尔维实时画面', '킬피스얘르비 라이브 보기', 'شاهد البث المباشر من كيلبيسيارفي'),
+    'Live stream from Kilpisjärvi': ('Live stream Kilpisjärveltä', 'キルピスヤルヴィからライブ配信', '基尔皮斯耶尔维实时直播', '킬피스얘르비 라이브 스트림', 'بث مباشر من كيلبيسيارفي'),
     'Watch on YouTube': ('Katso YouTubessa', 'YouTubeで見る', '在 YouTube 上观看', 'YouTube에서 보기', 'شاهد على YouTube'),
     'Saana fell under northern lights and stars, the lights of Kilpisjärvi village at its foot': ('Saana revontulien ja tähtien alla, juurella Kilpisjärven kylän valot', 'オーロラと星空の下のサーナ山、ふもとにキルピスヤルヴィ村の灯り', '极光与星空下的萨纳山，山脚是基尔皮斯耶尔维村的灯火', '오로라와 별 아래의 사나산, 기슭에는 킬피스얘르비 마을의 불빛', 'جبل سانا تحت الشفق القطبي والنجوم، وعند سفحه أضواء قرية كيلبيسيارفي'),
-    'Photo: Saana fell': ('Kuvassa Saana', '写真：サーナ山', '图片：萨纳山', '사진: 사나산', 'في الصورة: جبل سانا'),
     'Cookies and analytics': ('Evästeet ja analytiikka', 'Cookieとアクセス解析', 'Cookie 与分析', '쿠키와 분석', 'ملفات تعريف الارتباط والتحليلات'),
     'We count visits with Cloudflare Web Analytics: which pages are opened, from which country, on what kind of device and from which link. It sets no cookies, stores nothing on your device and does not identify you.': ('Laskemme käynnit Cloudflare Web Analyticsilla: mitä sivuja avataan, mistä maasta, millaisella laitteella ja minkä linkin kautta. Se ei aseta evästeitä, ei tallenna laitteellesi mitään eikä tunnista sinua.', '訪問数の計測にはCloudflare Web Analyticsを使用し、開かれたページ、アクセス元の国、端末の種類、参照元リンクを集計しています。Cookieは設定せず、端末には何も保存せず、個人を特定することもありません。', '我们使用 Cloudflare Web Analytics 统计访问情况：打开了哪些页面、来自哪个国家、使用何种设备以及通过哪个链接进入。它不设置 Cookie，不在您的设备上存储任何内容，也不会识别您的身份。', '방문 집계에는 Cloudflare Web Analytics를 사용하며, 열린 페이지, 접속 국가, 기기 종류, 유입 링크를 집계합니다. 쿠키를 설정하지 않고, 기기에 아무것도 저장하지 않으며, 개인을 식별하지 않습니다.', 'نحصي الزيارات باستخدام Cloudflare Web Analytics: الصفحات التي تُفتح، والبلد، ونوع الجهاز، والرابط الذي جاءت منه الزيارة. ولا يستخدم ملفات تعريف الارتباط، ولا يخزّن شيئًا على جهازكم، ولا يحدد هويتكم.'),
     'This website sets no cookies and uses no advertising trackers.': (
