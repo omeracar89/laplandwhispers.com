@@ -110,8 +110,8 @@ T = {
         'Kerro, milloin haluaisit tulla ja montako teitä on. Vastaamme ja kerromme hinnan.', 'ご希望の時期と人数をお知らせください。料金をお返事します。', '请告诉我们您想何时来、一行几人。我们会回复价格。', '언제, 몇 분이 오고 싶으신지 알려주세요. 요금을 답해 드립니다.', 'أخبرونا متى تودّون القدوم وكم عددكم. وسنردّ عليكم بالسعر.'),
     'An off-grid A-frame and lakeside sauna, for your group alone. No neighbours.': ('Sähköverkon ulkopuolinen A-frame ja rantasauna vain teidän ryhmällenne. Ei naapureita.', 'オフグリッドのAフレームと湖畔のサウナを、皆さまのグループだけで。隣家はありません。', '离网 A 字形木屋与湖畔桑拿，只属于您的团队。没有邻居。', '오프그리드 A프레임과 호숫가 사우나를 여러분의 그룹만 이용합니다. 이웃이 없습니다.', 'منزل على شكل حرف A خارج شبكة الكهرباء وساونا على ضفة البحيرة، لمجموعتكم وحدها. بلا جيران.'),
     'A wilderness base for shoots, workshops and retreats.': ('Erämaatukikohta kuvauksiin, työpajoihin ja retriitteihin.', '撮影、ワークショップ、リトリートのための、原野の拠点。', '荒野中的基地，适合拍摄、工作坊与静修。', '촬영과 워크숍, 리트릿을 위한 야생 속 베이스캠프.', 'قاعدة في قلب البرية للتصوير وورش العمل والخلوات.'),
-    'We take only two or three groups a year. You get the whole place: the A-frame, the lakeside sauna and room for six in winter, eight in summer.': ('Otamme vuodessa vain kaksi tai kolme ryhmää. Saatte käyttöönne koko paikan: A-framen, rantasaunan ja tilat talvella kuudelle, kesällä kahdeksalle.', 'お迎えするのは年に2、3組だけ。Aフレーム、湖畔のサウナ、冬は6名、夏は8名分のスペースを、まるごとお使いいただけます。', '我们每年只接待两三组客人。整处居所归你们使用：A 字屋、湖畔桑拿，冬季可住 6 人，夏季 8 人。', '1년에 두세 팀만 모십니다. A-프레임, 호숫가 사우나, 겨울 6명·여름 8명이 머물 공간까지 전체를 쓰실 수 있습니다.', 'نستقبل مجموعتين أو ثلاثًا فقط في السنة. المكان كله لكم: الكوخ والساونا على ضفة البحيرة، ومتّسع لستة ضيوف شتاءً وثمانية صيفًا.'),
-    'Your own lakeside sauna. Two can sleep upstairs.': ('Oma rantasauna, jonka yläkerrassa nukkuu kaksi.', '湖畔の専用サウナ。2階には2名が泊まれます。', '专属湖畔桑拿，楼上可睡两人。', '전용 호숫가 사우나. 위층에서 두 명이 잘 수 있습니다.', 'ساونا خاصة على ضفة البحيرة، وينام شخصان في طابقها العلوي.'),
+    'We take only two or three groups a year. You get the whole place: the A-frame, the lakeside sauna and room for four in winter, six in summer.': ('Otamme vuodessa vain kaksi tai kolme ryhmää. Saatte käyttöönne koko paikan: A-framen, rantasaunan ja tilat talvella neljälle, kesällä kuudelle.', 'お迎えするのは年に2、3組だけ。Aフレーム、湖畔のサウナ、冬は4名、夏は6名分のスペースを、まるごとお使いいただけます。', '我们每年只接待两三组客人。整处居所归你们使用：A 字屋、湖畔桑拿，冬季可住 4 人，夏季 6 人。', '1년에 두세 팀만 모십니다. A-프레임, 호숫가 사우나, 겨울 4명·여름 6명이 머물 공간까지 전체를 쓰실 수 있습니다.', 'نستقبل مجموعتين أو ثلاثًا فقط في السنة. المكان كله لكم: الكوخ والساونا على ضفة البحيرة، ومتّسع لأربعة ضيوف شتاءً وستة صيفًا.'),
+    'Your own lakeside sauna.': ('Oma rantasauna.', '湖畔の専用サウナ。', '专属湖畔桑拿。', '전용 호숫가 사우나.', 'ساونا خاصة على ضفة البحيرة.'),
     'Autumn brings fog and autumn colour to your pictures.': ('Syksyllä saat kuviin sumun ja ruskan.', '秋は、霧と紅葉を写真に収められます。', '秋天，您能拍到雾气与秋色。', '가을에는 안개와 단풍을 사진에 담을 수 있습니다.', 'في الخريف تلتقط صوركم الضباب وألوان الخريف.'),
     'In early January the sun does not rise. The moon lights the forest.': ('Tammikuun alussa aurinko ei nouse, mutta kuu valaisee metsän.', '一月のはじめ、太陽は昇りません。月が森を照らします。', '一月初太阳不升起，月光照亮森林。', '1월 초에는 해가 뜨지 않습니다. 달이 숲을 비춥니다.', 'في أوائل يناير لا تشرق الشمس، والقمر يضيء الغابة.'),
     'Good to know': ('Hyvä tietää', '知っておいていただきたいこと', '入住须知', '알아두실 점', 'معلومات مفيدة'),
@@ -280,7 +280,7 @@ T = {
     'Three nights': ('3 yötä', '3泊', '3 晚', '3박', '3 ليالٍ'),
     'Five nights': ('5 yötä', '5泊', '5 晚', '5박', '5 ليالٍ'),
     '6 + 2 guests': ('6 + 2 vierasta', '6名＋2名', '6 + 2 位客人', '6 + 2명', '6 + 2 ضيوف'),
-    'Six guests in winter, eight in summer': ('Talvella 6, kesällä 8 vierasta', '冬は6名、夏は8名', '冬季 6 位，夏季 8 位客人', '겨울 6명, 여름 8명', '6 ضيوف شتاءً و8 صيفًا'),
+    'Four guests in winter, six in summer': ('Talvella 4, kesällä 6 vierasta', '冬は4名、夏は6名', '冬季 4 位，夏季 6 位客人', '겨울 4명, 여름 6명', '4 ضيوف شتاءً و6 صيفًا'),
     'Kilpisjärvi or Inari?': ('Kilpisjärvi vai Inari?', 'キルピスヤルヴィか、イナリか', '基尔皮斯耶尔维还是伊纳里？', '킬피스얘르비일까, 이나리일까?', 'كيلبيسيارفي أم إيناري؟'),
     'Scenery': ('Maisema', '景色', '风景', '풍경', 'المناظر'),
     'Fells, the mountains of Norway, a great lake and open sky': ('Tunturit, Norjan vuoret, iso järvi ja avoin taivas', '北極圏の山々、ノルウェーの山並み、大きな湖、開けた空', '高山、挪威群山、大湖与开阔的天空', '산과 노르웨이의 산맥, 큰 호수, 탁 트인 하늘', 'جبال لابلاند وجبال النرويج وبحيرة كبيرة وسماء مفتوحة'),
@@ -357,6 +357,12 @@ T = {
     'Map of Lapland: by road from Tromsø or Kittilä to Kilpisjärvi, and from Ivalo to Inari': ('Lapin kartta: maanteitse Tromssasta tai Kittilästä Kilpisjärvelle ja Ivalosta Inariin', 'ラップランドの地図：トロムソまたはキッティラからキルピスヤルヴィ、イヴァロからイナリへの陸路', '拉普兰地图：从特罗姆瑟或基蒂莱经公路到基尔皮斯耶尔维，从伊瓦洛到伊纳里', '라플란드 지도: 트롬쇠 또는 키틸래에서 킬피스얘르비까지, 이발로에서 이나리까지의 도로', 'خريطة لابلاند: برًا من ترومسو أو كيتيلا إلى كيلبيسيارفي، ومن إيفالو إلى إيناري'),
 }
 
+T.update({
+    'Two double beds, room for two more in summer': ('Kaksi parivuodetta, kesällä tilaa kahdelle lisää', 'ダブルベッド2台、夏はさらに2名分', '两张双人床，夏季可再住两人', '더블 침대 2개, 여름에는 2명 추가 가능', 'سريران مزدوجان، ومتّسع لشخصين إضافيين صيفًا'),
+    'Included in the price': ('Kuuluu hintaan', '料金に含まれるもの', '价格包含', '요금에 포함', 'مشمول في السعر'),
+    'We can also arrange': ('Järjestämme pyynnöstä', 'ご希望に応じて手配します', '我们还可以安排', '요청 시 준비해 드립니다', 'يمكننا أيضًا ترتيب'),
+})
+
 # Kilpisjärven huvilan sivu on toistaiseksi vain englanniksi ja suomeksi: monikossa on vain suomi.
 T.update({k: (v,) for k, v in {
     'Log villa in Kilpisjärvi with whirlpool bath and sauna | Lapland Whispers': 'Hirsihuvila Kilpisjärvellä: poreamme ja sauna | Lapland Whispers',
@@ -401,6 +407,10 @@ T.update({k: (v,) for k, v in {
     'A road to the door': 'Autotie pihaan asti',
     'You drive all the way to the villa. Kilpisjärvi village and all the travel services you need are close by.':
         'Ajat autolla huvilalle asti. Kilpisjärven kylä ja kaikki tarpeelliset matkailupalvelut ovat lähellä.',
+    'Pets': 'Lemmikit',
+    'Not allowed': 'Eivät ole sallittuja',
+    'Included': 'Kuuluu hintaan',
+    'Heating, upkeep and a caretaker on call 24/7': 'Lämmitys, ylläpito ja talonmies 24/7',
     'Rovaniemi, Levi or Kilpisjärvi?': 'Rovaniemi, Levi vai Kilpisjärvi?',
     'Rovaniemi, if you come for Santa Claus': 'Rovaniemi, jos tulet joulupukin takia',
     'Rovaniemi is Lapland’s busiest destination, with 1.6 million overnight stays in 2025. It suits you if Santa Claus Village is the reason for your trip.':
@@ -409,8 +419,8 @@ T.update({k: (v,) for k, v in {
     'Levi has ski lifts, restaurants and a village full of people. It suits you if you want everything within walking distance.':
         'Levillä on hiihtohissit, ravintolat ja vilkas kylä. Se sopii sinulle, jos haluat kaiken kävelymatkan päähän.',
     'Kilpisjärvi, if you come for Lapland itself': 'Kilpisjärvi, jos tulet itse Lapin takia',
-    'Finland’s highest fells are here, and Saana rises to 1,029 metres beside the lake. You get mountain scenery, silence and a carefully built villa for your group alone.':
-        'Suomen korkeimmat tunturit ovat täällä, ja Saana kohoaa järven rannalla 1 029 metriin. Saat tunturimaisemat, hiljaisuuden ja huolella rakennetun huvilan vain omalle seurueellesi.',
+    'Finland’s highest fells are here, and Saana rises to 1,029 metres beside the lake. We chose Kilpisjärvi because the northern lights, the wilderness and the quiet come first here. You get a carefully built villa for your group alone.':
+        'Suomen korkeimmat tunturit ovat täällä, ja Saana kohoaa järven rannalla 1 029 metriin. Valitsimme Kilpisjärven, koska täällä revontulet, erämaa ja luonnonrauha ovat etusijalla. Saat huolella rakennetun huvilan vain omalle seurueellesi.',
     'You can fly to the same airport as for Levi': 'Voit lentää samalle kentälle kuin Leville',
     'Kittilä airport serves both. Instead of the ski village you drive on to the fells of the north-western corner of Finland.':
         'Kittilän lentokenttä palvelee molempia. Hiihtokylän sijaan ajat Suomen luoteiskulman tuntureille.',
