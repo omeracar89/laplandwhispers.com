@@ -359,6 +359,13 @@ T = {
 
 T.update({
     'Two double beds, room for two more in summer': ('Kaksi parivuodetta, kesällä tilaa kahdelle lisää', 'ダブルベッド2台、夏はさらに2名分', '两张双人床，夏季可再住两人', '더블 침대 2개, 여름에는 2명 추가 가능', 'سريران مزدوجان، ومتّسع لشخصين إضافيين صيفًا'),
+    'Included': ('Kuuluu hintaan', '料金に含まれるもの', '价格包含', '요금에 포함', 'مشمول في السعر'),
+    'Bed linen, final cleaning and a caretaker on call 24/7': ('Liinavaatteet, loppusiivous ja talonmies 24/7', 'リネン、退去時の清掃、24時間対応の管理人', '床品、退房清洁和全天候管家', '침구, 퇴실 청소, 24시간 관리인', 'بياضات الأسرّة والتنظيف النهائي ومشرف على مدار الساعة'),
+    'The cabin is warm when you arrive. After that you keep the wood stove going.': ('Mökki on lämmin, kun saavut. Sen jälkeen pidät itse tulen yllä puuhellassa.', 'ご到着時には室内が暖まっています。その後の薪ストーブの火の番はご自身で。', '您抵达时屋内已经暖好，之后由您照看柴火炉。', '도착하실 때 실내는 따뜻합니다. 그 후에는 장작 스토브의 불을 직접 지키셔야 합니다.', 'ستجدون الكوخ دافئًا عند وصولكم، وبعد ذلك تتولّون أنتم إبقاء موقد الحطب مشتعلًا.'),
+    'Kilpisjärvi: heating throughout your stay': ('Kilpisjärvi: lämmitys koko loman ajan', 'キルピスヤルヴィ：滞在中の暖房', '基尔皮斯耶尔维：入住期间的供暖', '킬피스얘르비: 머무시는 동안의 난방', 'كيلبيسيارفي: التدفئة طوال إقامتكم'),
+    'Inari: a warm cabin when you arrive': ('Inari: mökki on lämmin saapuessasi', 'イナリ：ご到着時に暖まった室内', '伊纳里：抵达时屋内已暖好', '이나리: 도착 시 따뜻하게 데워진 실내', 'إيناري: كوخ دافئ عند وصولكم'),
+    'Bed linen and final cleaning': ('Liinavaatteet ja loppusiivous', 'リネンと退去時の清掃', '床品和退房清洁', '침구와 퇴실 청소', 'بياضات الأسرّة والتنظيف النهائي'),
+    'Upkeep and a line to the caretaker, 24/7': ('Ylläpito ja yhteys talonmieheen 24/7', '建物の管理と、管理人への24時間連絡', '房屋维护和全天候管家联系', '건물 관리와 24시간 관리인 연락', 'العناية بالمكان والتواصل مع المشرف على مدار الساعة'),
     'Included in the price': ('Kuuluu hintaan', '料金に含まれるもの', '价格包含', '요금에 포함', 'مشمول في السعر'),
     'We can also arrange': ('Järjestämme pyynnöstä', 'ご希望に応じて手配します', '我们还可以安排', '요청 시 준비해 드립니다', 'يمكننا أيضًا ترتيب'),
 })
@@ -409,8 +416,7 @@ T.update({k: (v,) for k, v in {
         'Ajat autolla huvilalle asti. Kilpisjärven kylä ja kaikki tarpeelliset matkailupalvelut ovat lähellä.',
     'Pets': 'Lemmikit',
     'Not allowed': 'Eivät ole sallittuja',
-    'Included': 'Kuuluu hintaan',
-    'Heating, upkeep and a caretaker on call 24/7': 'Lämmitys, ylläpito ja talonmies 24/7',
+    'Heating, bed linen, final cleaning and a caretaker on call 24/7': 'Lämmitys, liinavaatteet, loppusiivous ja talonmies 24/7',
     'Rovaniemi, Levi or Kilpisjärvi?': 'Rovaniemi, Levi vai Kilpisjärvi?',
     'Rovaniemi, if you come for Santa Claus': 'Rovaniemi, jos tulet joulupukin takia',
     'Rovaniemi is Lapland’s busiest destination, with 1.6 million overnight stays in 2025. It suits you if Santa Claus Village is the reason for your trip.':
