@@ -6,7 +6,7 @@ Lapland Whispersin verkkosivusto. Projekti Cloudflare Pagesissa: `laplandwhisper
 
 Staattinen sivusto (HTML, CSS, vähän JavaScriptiä). Julkaisu: Cloudflare Pages, juurikansio `laplandwhispers.com`, ei käännösvaihetta.
 
-- `index.html`, `inari/`, `privacy/`, `404.html`: sivut
+- `index.html`, `kilpisjarvi/` (vain en ja fi), `inari/`, `privacy/`, `404.html`: sivut
 - `fi/`, `ja/`, `zh/`, `ko/`, `ar/`: kieliversiot, jotka `tools/build_i18n.py` luo. Älä muokkaa niitä käsin: muuta englanninkielistä sivua tai `tools/translations.py`-tiedostoa ja aja `python3 tools/build_i18n.py`
 - `css/lang.css`: kielivalikko ja kielikohtainen typografia
 - `assets/`: kuvat (WebP) ja filmi; `fonts/`: Newsreader ja Albert Sans (OFL)

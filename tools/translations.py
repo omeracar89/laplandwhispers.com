@@ -356,3 +356,62 @@ T = {
     'Map: direct winter flights from Europe to Lapland': ('Kartta: talven suorat lennot Euroopasta Lappiin', '地図：冬のヨーロッパからラップランドへの直行便', '地图：冬季欧洲直飞拉普兰的航线', '지도: 유럽에서 라플란드로 가는 겨울 직항편', 'خريطة: رحلات الشتاء المباشرة من أوروبا إلى لابلاند'),
     'Map of Lapland: by road from Tromsø or Kittilä to Kilpisjärvi, and from Ivalo to Inari': ('Lapin kartta: maanteitse Tromssasta tai Kittilästä Kilpisjärvelle ja Ivalosta Inariin', 'ラップランドの地図：トロムソまたはキッティラからキルピスヤルヴィ、イヴァロからイナリへの陸路', '拉普兰地图：从特罗姆瑟或基蒂莱经公路到基尔皮斯耶尔维，从伊瓦洛到伊纳里', '라플란드 지도: 트롬쇠 또는 키틸래에서 킬피스얘르비까지, 이발로에서 이나리까지의 도로', 'خريطة لابلاند: برًا من ترومسو أو كيتيلا إلى كيلبيسيارفي، ومن إيفالو إلى إيناري'),
 }
+
+# Kilpisjärven huvilan sivu on toistaiseksi vain englanniksi ja suomeksi: monikossa on vain suomi.
+T.update({k: (v,) for k, v in {
+    'Log villa in Kilpisjärvi with whirlpool bath and sauna | Lapland Whispers': 'Hirsihuvila Kilpisjärvellä: poreamme ja sauna | Lapland Whispers',
+    'A new log villa by lake Kilpisjärvi with a whirlpool bath, a sauna and a straight view of Saana fell. A quiet alternative to Rovaniemi and Levi, from €450 a night.':
+        'Uusi hirsihuvila Kilpisjärven rannalla: poreamme, sauna ja suora näkymä Saanalle. Rauhallinen vaihtoehto Rovaniemelle ja Leville, alkaen 450 €/yö.',
+    'Log villa in Kilpisjärvi': 'Hirsihuvila Kilpisjärvellä',
+    'The whole villa for your group, with a whirlpool bath, a sauna and a straight view of Saana fell. From €450 a night.':
+        'Koko huvila omalle seurueellesi: poreamme, sauna ja suora näkymä Saanatunturille. Alkaen 450 €/yö.',
+    'Right by the lake, two floors, all yours': 'Aivan rannalla, kahdessa kerroksessa, vain teille',
+    'What you get': 'Mitä saat',
+    'A whirlpool bath under the open sky': 'Poreamme taivasalla',
+    'The bath is outside, by the glazed terraces. On a clear winter night you can watch the northern lights from warm water.':
+        'Poreamme on ulkona lasitettujen terassien luona. Kirkkaana talviyönä voit katsella revontulia lämpimästä vedestä.',
+    'A sauna and a fireplace': 'Sauna ja takka',
+    'After a day on the fells you warm up in your own sauna and sit down by the fire. You share neither with anyone.':
+        'Tunturipäivän jälkeen lämmittelet omassa saunassa ja istahdat takkatulen ääreen. Et jaa kumpaakaan muiden kanssa.',
+    'A kitchen for the whole group': 'Keittiö koko seurueelle',
+    'The kitchen is fully equipped and opens to a long stone table. You can cook together, or we can arrange a private chef.':
+        'Keittiö on täysin varusteltu, ja sen vieressä on pitkä kivipöytä. Voitte kokata yhdessä, tai järjestämme teille privaattikokin.',
+    'Everything ready when you arrive': 'Kaikki on valmiina, kun saavut',
+    'You and your needs are looked after. The caretaker can be reached 24/7.': 'Sinusta ja tarpeistasi pidetään huolta. Talonmies on tavoitettavissa 24/7.',
+    'When to come to Kilpisjärvi': 'Milloin Kilpisjärvelle kannattaa tulla',
+    'Northern lights: September to early April': 'Revontulet: syyskuusta huhtikuun alkuun',
+    'On dark, cloudless nights the northern lights show at Kilpisjärvi on three nights in four. At Levi and Ylläs it is about every second night, according to the Finnish Meteorological Institute. March and early April are the best time.':
+        'Ilmatieteen laitoksen mukaan revontulet näkyvät Kilpisjärvellä kolmena yönä neljästä, kun yö on pimeä ja pilvetön. Levillä ja Ylläksellä ne näkyvät noin joka toinen yö. Parasta aikaa ovat maaliskuu ja huhtikuun alku.',
+    'Snow and long days: March to May': 'Hanget ja pitkät päivät: maaliskuusta toukokuuhun',
+    'The days are long and there is still snow on the fells. This is the time for skiing and ice fishing.':
+        'Päivät ovat pitkiä ja tuntureilla on vielä lunta. Silloin on hiihdon ja pilkkimisen aika.',
+    'Midnight sun: late May to late July': 'Yötön yö: toukokuun lopulta heinäkuun loppupuolelle',
+    'The sun stays up all night. You can start a walk at ten in the evening and come back in full daylight.':
+        'Aurinko ei laske lainkaan. Voit lähteä retkelle iltakymmeneltä ja palata täydessä päivänvalossa.',
+    'Autumn colours: September': 'Ruska: syyskuu',
+    'The fells turn red and yellow, and the nights are dark enough for northern lights again.':
+        'Tunturit värjäytyvät punaisiksi ja keltaisiksi, ja yöt ovat taas tarpeeksi pimeitä revontulille.',
+    'How to get to the villa': 'Näin pääset huvilalle',
+    'From Tromsø, 2 to 2.5 hours': 'Tromssasta 2–2,5 tuntia',
+    'Tromsø airport in Norway is the closest. You drive a rental car or take a pre-booked taxi. The border is inside Schengen, but carry ID.':
+        'Lähin lentokenttä on Norjan Tromssassa. Tulet vuokra-autolla tai ennakkoon varatulla taksilla. Raja on Schengen-alueen sisällä, mutta ota henkilötodistus mukaan.',
+    'From Kittilä, 3.5 to 4 hours': 'Kittilästä 3,5–4 tuntia',
+    'Kittilä airport is about 280 km away, and there is no border to cross. There are daily flights from Helsinki all year.':
+        'Kittilän lentokentälle on noin 280 km, eikä matkalla ylitetä rajaa. Helsingistä lennetään päivittäin ympäri vuoden.',
+    'A road to the door': 'Autotie pihaan asti',
+    'You drive all the way to the villa. Kilpisjärvi village and all the travel services you need are close by.':
+        'Ajat autolla huvilalle asti. Kilpisjärven kylä ja kaikki tarpeelliset matkailupalvelut ovat lähellä.',
+    'Rovaniemi, Levi or Kilpisjärvi?': 'Rovaniemi, Levi vai Kilpisjärvi?',
+    'Rovaniemi, if you come for Santa Claus': 'Rovaniemi, jos tulet joulupukin takia',
+    'Rovaniemi is Lapland’s busiest destination, with 1.6 million overnight stays in 2025. It suits you if Santa Claus Village is the reason for your trip.':
+        'Rovaniemi on Lapin vilkkain matkakohde, jossa yövyttiin vuonna 2025 yhteensä 1,6 miljoonaa kertaa. Se sopii sinulle, jos Joulupukin Pajakylä on matkasi syy.',
+    'Levi, if you come for the slopes': 'Levi, jos tulet rinteiden takia',
+    'Levi has ski lifts, restaurants and a village full of people. It suits you if you want everything within walking distance.':
+        'Levillä on hiihtohissit, ravintolat ja vilkas kylä. Se sopii sinulle, jos haluat kaiken kävelymatkan päähän.',
+    'Kilpisjärvi, if you come for Lapland itself': 'Kilpisjärvi, jos tulet itse Lapin takia',
+    'Finland’s highest fells are here, and Saana rises to 1,029 metres beside the lake. You get mountain scenery, silence and a carefully built villa for your group alone.':
+        'Suomen korkeimmat tunturit ovat täällä, ja Saana kohoaa järven rannalla 1 029 metriin. Saat tunturimaisemat, hiljaisuuden ja huolella rakennetun huvilan vain omalle seurueellesi.',
+    'You can fly to the same airport as for Levi': 'Voit lentää samalle kentälle kuin Leville',
+    'Kittilä airport serves both. Instead of the ski village you drive on to the fells of the north-western corner of Finland.':
+        'Kittilän lentokenttä palvelee molempia. Hiihtokylän sijaan ajat Suomen luoteiskulman tuntureille.',
+}.items()})

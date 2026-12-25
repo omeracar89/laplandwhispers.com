@@ -3,7 +3,7 @@
 
     python3 tools/build_i18n.py
 
-Lähteenä ovat laplandwhispers.com/{index,inari/index,privacy/index}.html. Skripti lisää niihin
+Lähteenä ovat laplandwhispers.com/{index,kilpisjarvi/index,inari/index,privacy/index}.html. Skripti lisää niihin
 kielivalikon ja hreflang-linkit ja kirjoittaa käännetyt sivut kansioihin fi, ja, zh, ko ja ar.
 Käännökset: tools/translations.py. Ajo pysähtyy, jos jokin teksti on kääntämättä. Skriptin voi ajaa uudelleen.
 """
@@ -13,7 +13,10 @@ from translations import KEEP, ORDER, T
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'laplandwhispers.com')
 SITE = 'https://www.laplandwhispers.com'
-PAGES = ('/', '/inari/', '/privacy/')
+PAGES = ('/', '/kilpisjarvi/', '/inari/', '/privacy/')
+# Sivut, joita ei ole kaikilla kielillä. Muilla kielillä linkit vievät etusivun vastaavaan osioon.
+ONLY = {'/kilpisjarvi/': ('en', 'fi')}
+INSTEAD = {'/kilpisjarvi/': '/#house'}
 LANGS = {  # folder -> (html lang, own name, short label, og locale)
     'en': ('en', 'English', 'EN', 'en_GB'), 'fi': ('fi', 'Suomi', 'FI', 'fi_FI'),
     'ja': ('ja', '日本語', '日本語', 'ja_JP'), 'zh': ('zh-Hans', '中文', '中文', 'zh_CN'),
@@ -23,7 +26,13 @@ ATTRS = ('alt', 'aria-label')
 missing, used = set(), set()
 
 
+def langs(path):
+    return ONLY.get(path, tuple(LANGS))
+
+
 def url(lang, path):
+    if lang not in langs(path):
+        path = INSTEAD[path]
     return path if lang == 'en' else f'/{lang}{path}'
 
 
@@ -73,7 +82,7 @@ def base(path):
 
 def build(s, lang, path):
     code, _, _, locale = LANGS[lang]
-    alts = ''.join(f'<link rel="alternate" hreflang="{v[0]}" href="{SITE}{url(l, path)}">\n' for l, v in LANGS.items())
+    alts = ''.join(f'<link rel="alternate" hreflang="{v[0]}" href="{SITE}{url(l, path)}">\n' for l, v in LANGS.items() if l in langs(path))
     alts += f'<link rel="alternate" hreflang="x-default" href="{SITE}{path}">\n<meta property="og:locale" content="{locale}">\n'
     s = re.sub(r'(<link rel="canonical"[^>]*>\n)', lambda m: m.group(1) + alts, s, count=1)
     s = s.replace('</head>', '<link rel="stylesheet" href="/css/lang.css">\n</head>', 1)
@@ -111,7 +120,7 @@ def translate(s, lang):
 
 for path in PAGES:
     src = base(path)
-    for lang in LANGS:
+    for lang in langs(path):
         out = f'{ROOT}{url(lang, path)}index.html'
         os.makedirs(os.path.dirname(out), exist_ok=True)
         open(out, 'w', encoding='utf-8').write(build(src, lang, path))
@@ -128,12 +137,12 @@ open(p, 'w', encoding='utf-8').write(s)
 with open(f'{ROOT}/sitemap.xml', 'w', encoding='utf-8') as f:
     f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n')
     for path in PAGES:
-        links = ''.join(f'<xhtml:link rel="alternate" hreflang="{v[0]}" href="{SITE}{url(l, path)}"/>' for l, v in LANGS.items())
-        for lang in LANGS:
+        links = ''.join(f'<xhtml:link rel="alternate" hreflang="{v[0]}" href="{SITE}{url(l, path)}"/>' for l, v in LANGS.items() if l in langs(path))
+        for lang in langs(path):
             f.write(f'<url><loc>{SITE}{url(lang, path)}</loc>{links}</url>\n')
     f.write('</urlset>\n')
 
 if missing:
     sys.exit('KÄÄNTÄMÄTTÄ:\n' + '\n'.join(sorted(missing)))
 unused = set(T) - used
-print('valmis:', len(PAGES) * len(LANGS), 'sivua', '| käyttämättä:', sorted(unused) or '-')
+print('valmis:', sum(len(langs(p)) for p in PAGES), 'sivua', '| käyttämättä:', sorted(unused) or '-')
