@@ -430,4 +430,105 @@ T.update({k: (v,) for k, v in {
     'You can fly to the same airport as for Levi': 'Voit lentää samalle kentälle kuin Leville',
     'Kittilä airport serves both. Instead of the ski village you drive on to the fells of the north-western corner of Finland.':
         'Kittilän lentokenttä palvelee molempia. Hiihtokylän sijaan ajat Suomen luoteiskulman tuntureille.',
+    # /rovaniemi-levi-kilpisjarvi/
+    '1.6 million overnight stays':
+        '1,6 miljoonaa yöpymistä',
+    'Compare the three places':
+        'Vertaa kolmea paikkaa',
+    'Finnish Meteorological Institute':
+        'Ilmatieteen laitos',
+    'in 2025, 16 per cent more than the year before. In Kilpisjärvi you can walk out of the door and on to the fells.':
+        'vuonna 2025, 16 prosenttia enemmän kuin edellisvuonna. Kilpisjärvellä astut ovesta ulos ja lähdet suoraan tuntureille.',
+    'The three places side by side':
+        'Kolme paikkaa rinnakkain',
+    'What makes the difference':
+        'Mikä ratkaisee',
+    'Why we chose Kilpisjärvi':
+        'Miksi valitsimme Kilpisjärven',
+    'Choose Levi if':
+        'Valitse Levi, jos',
+    'Choose Rovaniemi if':
+        'Valitse Rovaniemi, jos',
+    'Rovaniemi is busy':
+        'Rovaniemi on vilkas',
+    'The fells are higher':
+        'Tunturit ovat korkeampia',
+    'The northern lights show more often in Kilpisjärvi':
+        'Revontulet näkyvät Kilpisjärvellä useammin',
+    'You can combine two places':
+        'Voit yhdistää kaksi paikkaa',
+    'the northern lights are the main reason for your trip':
+        'revontulet ovat matkasi tärkein syy',
+    'you do not want to drive':
+        'et halua ajaa autoa',
+    'you have at least three nights and like to drive':
+        'sinulla on vähintään kolme yötä aikaa ja ajat mielelläsi',
+    'you have only a day or two':
+        'sinulla on vain päivä tai kaksi',
+    'you want a villa for your own group, away from the crowds':
+        'haluat huvilan omalle seurueellesi, kaukana ruuhkista',
+    'you want fell scenery instead of ski slopes':
+        'haluat tunturimaiseman laskettelurinteiden sijaan',
+    'you want plenty of ready-made day trips':
+        'haluat paljon valmiita päiväretkiä',
+    'you want restaurants and evening life close by':
+        'haluat ravintolat ja iltaelämän lähelle',
+    'you want to ski downhill':
+        'haluat lasketella',
+    'your children want to meet Santa Claus':
+        'lapset haluavat tavata joulupukin',
+    'Fly to Kittilä, ski at Levi for a couple of days and then drive to Kilpisjärvi. If you want to fly home from Tromsø, ask the rental company first about returning the car in Norway.':
+        'Lennä Kittilään, laske Levillä pari päivää ja aja sitten Kilpisjärvelle. Jos haluat lentää kotiin Tromssasta, kysy autovuokraamosta etukäteen, voiko auton palauttaa Norjaan.',
+    'It has a whirlpool bath, a sauna and room for 6 + 2 guests, and your group has it to yourselves. From €450 a night.':
+        'Huvilassa on poreamme, sauna ja tilaa 6 + 2 vieraalle, ja se on vain oman seurueesi käytössä. Alkaen 450 € yöltä.',
+    'Most people compare only the first two. The third is for you if you want fells and northern lights without the crowds.':
+        'Useimmat vertaavat vain kahta ensimmäistä. Kolmas sopii sinulle, jos haluat tunturit ja revontulet ilman ruuhkaa.',
+    'On dark, cloudless nights they show on three nights in four. At Levi it is about every second night, according to the':
+        'Pimeinä ja pilvettöminä öinä ne näkyvät kolmena yönä neljästä. Levillä ne näkyvät noin joka toisena yönä. Lähde:',
+    'Rovaniemi had':
+        'Rovaniemellä kertyi',
+    'The highest fells in Finland are in this corner of the country. Saana rises to 1,029 metres beside the village.':
+        'Suomen korkeimmat tunturit ovat tässä maan kolkassa. Saana kohoaa kylän vieressä 1 029 metriin.',
+    'We looked for the most iconic places in Lapland, where the northern lights, the wilderness and the pure quiet of nature come first. That is why our log villa stands on the shore of lake Kilpisjärvi.':
+        'Etsimme Lapin ikonisimpia paikkoja, joissa etusijalla ovat revontulet, erämaamaisema ja puhdas luonnonrauha. Siksi hirsihuvilamme on Kilpisjärven rannalla.',
+    'A ski resort village':
+        'Hiihtokeskus ja sen kylä',
+    'A small village at the foot of Saana fell':
+        'Pieni kylä Saanan juurella',
+    'Buses run to Santa Claus Village':
+        'Joulupukin Pajakylään pääsee bussilla',
+    'Everything is in one village':
+        'Kaikki on samassa kylässä',
+    'Fells, northern lights and silence':
+        'Tunturit, revontulet ja hiljaisuus',
+    'Kittilä airport, 15 km':
+        'Kittilän lentokenttä, 15 km',
+    'Rovaniemi airport':
+        'Rovaniemen lentokenttä',
+    'Santa Claus Village, open every day of the year':
+        'Joulupukin Pajakylä, avoinna vuoden jokaisena päivänä',
+    'Slopes, lifts and restaurants':
+        'Rinteet, hissit ja ravintolat',
+    'The capital of Lapland and the home of Santa Claus':
+        'Lapin pääkaupunki ja joulupukin kotikaupunki',
+    'Tromsø, 2 to 2.5 hours by car, or Kittilä, 3.5 to 4 hours':
+        'Tromssa, autolla 2–2,5 tuntia, tai Kittilä, 3,5–4 tuntia',
+    'You need a rental car':
+        'Tarvitset vuokra-auton',
+    'Airport':
+        'Lentokenttä',
+    'Getting around':
+        'Liikkuminen',
+    'Levi':
+        'Levi',
+    'Rovaniemi':
+        'Rovaniemi',
+    'What it is':
+        'Mikä paikka on',
+    'Why people go':
+        'Miksi sinne mennään',
+    'Rovaniemi, Levi or Kilpisjärvi? Where to stay in Lapland':
+        'Rovaniemi, Levi vai Kilpisjärvi? Minne Lapissa kannattaa mennä',
+    'Santa Claus, ski slopes or quiet fells? How Rovaniemi, Levi and Kilpisjärvi differ, who each one suits, how to get there and where the northern lights show most often.':
+        'Joulupukki, laskettelurinteet vai hiljaiset tunturit? Miten Rovaniemi, Levi ja Kilpisjärvi eroavat, kenelle kukin sopii, miten perille pääsee ja missä revontulet näkyvät useimmin.',
 }.items()})

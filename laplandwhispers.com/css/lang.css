@@ -163,3 +163,8 @@ dt{flex:none;white-space:nowrap}
 }
 .why :is(h3,p){min-width:0;flex-basis:min(320px,100%)}
 :root:lang(ja) .why h3{word-break:normal;line-break:anywhere}
+
+/* three places side by side: on a phone each place gets its own line */
+.three tbody th{width:16%}.three tbody td{width:28%}
+@media (max-width:720px){.which.three tr{grid-template-columns:1fr;gap:10px}.which.three thead{display:none}
+.three tbody td::before{content:attr(data-p);display:block;font-family:var(--facts);font-size:13px;color:var(--glow)}}
