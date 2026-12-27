@@ -479,8 +479,8 @@ T.update({k: (v,) for k, v in {
         'lapset haluavat tavata joulupukin',
     'Fly to Kittilä, ski at Levi for a couple of days and then drive to Kilpisjärvi. If you want to fly home from Tromsø, ask the rental company first about returning the car in Norway.':
         'Lennä Kittilään, laske Levillä pari päivää ja aja sitten Kilpisjärvelle. Jos haluat lentää kotiin Tromssasta, kysy autovuokraamosta etukäteen, voiko auton palauttaa Norjaan.',
-    'It has a whirlpool bath, a sauna and room for 6 + 2 guests, and your group has it to yourselves. From €450 a night.':
-        'Huvilassa on poreamme, sauna ja tilaa 6 + 2 vieraalle, ja se on vain oman seurueesi käytössä. Alkaen 450 € yöltä.',
+    'It has a whirlpool bath, a sauna and room for 6 + 2 guests. From €450 a night.':
+        'Huvilassa on poreamme, sauna ja tilaa 6 + 2 vieraalle. Alkaen 450 € yöltä.',
     'Most people compare only the first two. The third is for you if you want fells and northern lights without the crowds.':
         'Useimmat vertaavat vain kahta ensimmäistä. Kolmas sopii sinulle, jos haluat tunturit ja revontulet ilman ruuhkaa.',
     'On dark, cloudless nights they show on three nights in four. At Levi it is about every second night, according to the':
@@ -531,4 +531,10 @@ T.update({k: (v,) for k, v in {
         'Rovaniemi, Levi vai Kilpisjärvi? Minne Lapissa kannattaa mennä',
     'Santa Claus, ski slopes or quiet fells? How Rovaniemi, Levi and Kilpisjärvi differ, who each one suits, how to get there and where the northern lights show most often.':
         'Joulupukki, laskettelurinteet vai hiljaiset tunturit? Miten Rovaniemi, Levi ja Kilpisjärvi eroavat, kenelle kukin sopii, miten perille pääsee ja missä revontulet näkyvät useimmin.',
+    'Do you want a resort,':
+        'Haluatko lomakeskukseen',
+    'or a place of your own?':
+        'vai omaan rauhaan?',
+    'Privacy makes all the difference. With us you stay in one of the most iconic places in Finnish Lapland, in a whole villa for your group alone. We tailor the activities to you on request. You will not find this experience in any resort.':
+        'Yksityisyys ratkaisee. Meillä yövyt yhdessä Suomen Lapin ikonisimmista paikoista, ja koko huvila on vain oman seurueesi käytössä. Räätälöimme aktiviteetit toiveidesi mukaan. Tätä kokemusta et löydä lomakeskuksista.',
 }.items()})
