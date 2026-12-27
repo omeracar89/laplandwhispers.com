@@ -3,7 +3,7 @@
 
     python3 tools/build_i18n.py
 
-Lähteenä ovat laplandwhispers.com/{index,kilpisjarvi/index,inari/index,privacy/index}.html. Skripti lisää niihin
+Lähteenä ovat laplandwhispers.com/{index,kilpisjarvi/index,lapland-month-by-month/index,inari/index,privacy/index}.html. Skripti lisää niihin
 kielivalikon ja hreflang-linkit ja kirjoittaa käännetyt sivut kansioihin fi, ja, zh, ko ja ar.
 Käännökset: tools/translations.py. Ajo pysähtyy, jos jokin teksti on kääntämättä. Skriptin voi ajaa uudelleen.
 """
@@ -13,10 +13,10 @@ from translations import KEEP, ORDER, T
 
 ROOT = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'laplandwhispers.com')
 SITE = 'https://www.laplandwhispers.com'
-PAGES = ('/', '/kilpisjarvi/', '/inari/', '/privacy/')
+PAGES = ('/', '/kilpisjarvi/', '/lapland-month-by-month/', '/inari/', '/privacy/')
 # Sivut, joita ei ole kaikilla kielillä. Muilla kielillä linkit vievät etusivun vastaavaan osioon.
-ONLY = {'/kilpisjarvi/': ('en', 'fi')}
-INSTEAD = {'/kilpisjarvi/': '/#house'}
+ONLY = {'/kilpisjarvi/': ('en', 'fi'), '/lapland-month-by-month/': ('en', 'fi')}
+INSTEAD = {'/kilpisjarvi/': '/#house', '/lapland-month-by-month/': '/'}
 LANGS = {  # folder -> (html lang, own name, short label, og locale)
     'en': ('en', 'English', 'EN', 'en_GB'), 'fi': ('fi', 'Suomi', 'FI', 'fi_FI'),
     'ja': ('ja', '日本語', '日本語', 'ja_JP'), 'zh': ('zh-Hans', '中文', '中文', 'zh_CN'),

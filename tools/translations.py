@@ -430,4 +430,205 @@ T.update({k: (v,) for k, v in {
     'You can fly to the same airport as for Levi': 'Voit lentää samalle kentälle kuin Leville',
     'Kittilä airport serves both. Instead of the ski village you drive on to the fells of the north-western corner of Finland.':
         'Kittilän lentokenttä palvelee molempia. Hiihtokylän sijaan ajat Suomen luoteiskulman tuntureille.',
+    # /lapland-month-by-month/
+    'A frost-covered pine under a green band of northern lights and stars':
+        'Huurteinen mänty vihreiden revontulten ja tähtien alla',
+    'A still lake at dusk, a pink cloud reflected between two pines':
+        'Tyyni järvi iltahämärässä, vaaleanpunainen pilvi heijastuu kahden männyn välissä',
+    'A white reindeer with tall antlers walking through golden grass beside a foggy lake':
+        'Suurisarvinen valkoinen poro kulkee kullankeltaisessa heinikossa sumuisen järven rannalla',
+    'A white, open fell with one small figure in the distance under a pale sky':
+        'Valkoinen avotunturi, kaukana yksi pieni hahmo vaalean taivaan alla',
+    'An open stream between rounded banks of snow, low sun on the tops of the pines':
+        'Sula puro pyöreiden lumipenkkojen välissä, matala aurinko mäntyjen latvoissa',
+    'Saana fell in full summer green, mirrored in a still blue lake, snow on the mountains of Norway behind':
+        'Kesänvihreä Saana peilautuu tyyneen siniseen järveen, taustalla lunta Norjan vuorilla',
+    'Saana fell in red and orange autumn colours above a calm lake':
+        'Saana punaisessa ja oranssissa ruskassa tyynen järven yllä',
+    'Saana glowing pink in the last light above the lit windows of Kilpisjärvi village':
+        'Saana hehkuu vaaleanpunaisena päivän viimeisessä valossa Kilpisjärven kylän valaistujen ikkunoiden yllä',
+    'Saana in four months':
+        'Saana neljänä kuukautena',
+    '. Every year is different, so check the conditions before you go.':
+        '. Vuodet ovat erilaisia, joten tarkista olosuhteet ennen lähtöä.',
+    'Metsähallitus':
+        'Metsähallitus',
+    'See every month of the year':
+        'Katso vuoden jokainen kuukausi',
+    'Bare ground turning to snow':
+        'Paljas maa, johon sataa lunta',
+    'Deep, soft snow':
+        'Paksu, pehmeä lumi',
+    'Dry ground, first snow on the tops':
+        'Kuiva maa, huipuilla ensilumi',
+    'Dry trails':
+        'Kuivat polut',
+    'Eighteen hours, and dark nights again by the end of the month':
+        '18 tuntia, ja kuun lopussa yöt ovat taas pimeitä',
+    'Eleven and a half hours':
+        '11,5 tuntia',
+    'Firm snow':
+        'Kantava hanki',
+    'Four and a half hours. On the 28th less than two.':
+        '4,5 tuntia. 28. päivä alle kaksi.',
+    'More than 21 hours. From about 21 May the sun does not set.':
+        'Yli 21 tuntia. Noin 21.5. alkaen aurinko ei laske.',
+    'Nine hours':
+        'Yhdeksän tuntia',
+    'Polar night until 11 January. Two hours of sun by the 15th.':
+        'Kaamos 11.1. asti. 15. päivä aurinko on ylhäällä kaksi tuntia.',
+    'Seven and a half hours, and an hour more every week':
+        '7,5 tuntia, ja joka viikko tunti lisää',
+    'Sixteen hours':
+        '16 tuntia',
+    'Snow':
+        'Lumi',
+    'Snow high up, green by the lake':
+        'Ylhäällä lunta, rannalla vihreää',
+    'Snow, then meltwater':
+        'Lunta, sitten sulamisvettä',
+    'Snow-free trails':
+        'Lumettomat polut',
+    'The deepest snow of the year':
+        'Vuoden paksuin lumi',
+    'The first lasting snow':
+        'Ensimmäinen pysyvä lumi',
+    'The sun does not rise. About five hours of blue twilight.':
+        'Aurinko ei nouse. Sinistä hämärää noin viisi tuntia.',
+    'The sun does not set before about 22 July':
+        'Aurinko ei laske ennen noin 22.7.',
+    'The sun is up all day and all night':
+        'Aurinko on ylhäällä yötä päivää',
+    'Thirteen and a half hours':
+        '13,5 tuntia',
+    'Average low and high':
+        'Keskimäärin alin ja ylin',
+    'Daylight':
+        'Päivän pituus',
+    'On the ground':
+        'Maasto',
+    'Inari, 3 January':
+        'Inari, 3. tammikuuta',
+    'Inari. Month to be confirmed':
+        'Inari. Kuukausi varmistettava',
+    'Kilpisjärvi, 14 December':
+        'Kilpisjärvi, 14. joulukuuta',
+    'Kilpisjärvi, 15 June':
+        'Kilpisjärvi, 15. kesäkuuta',
+    'Kilpisjärvi. Month to be confirmed':
+        'Kilpisjärvi. Kuukausi varmistettava',
+    'Month to be confirmed':
+        'Paikka ja kuukausi varmistettava',
+    'Lapland, month by month':
+        'Lappi kuukausi kerrallaan',
+    'How long is the day?':
+        'Kuinka pitkä päivä on?',
+    'Not sure which month is yours?':
+        'Mikä kuukausi sopisi sinulle?',
+    'A lit ski track of 1.2 km is maintained from the beginning of December. Plan one thing for the light hours and nothing for the evening.':
+        'Valaistua 1,2 kilometrin latua hoidetaan joulukuun alusta. Suunnittele valoisalle ajalle yksi asia ja jätä ilta vapaaksi.',
+    'As cold as January, but now you have a full day of light and a long, dark evening in the same day.':
+        'Yhtä kylmää kuin tammikuussa, mutta nyt samaan päivään mahtuvat valoisa päivä ja pitkä, pimeä ilta.',
+    'Between two seasons. The colours are gone and the snow may stay or melt again. The trails can be icy, and it is too early to ski.':
+        'Kahden vuodenajan väli. Ruska on ohi, ja lumi voi jäädä tai sulaa vielä pois. Polut voivat olla jäisiä, ja hiihtämään on liian aikaista.',
+    'Come if you want the light and have no fixed plans.':
+        'Tule, jos haluat valoa etkä tarvitse tarkkoja suunnitelmia.',
+    'Go out in the middle of the day, on snowshoes or by snowmobile, and keep the evening for the northern lights and the sauna. Dress for −25 °C, because the coldest nights go well below the average.':
+        'Lähde ulos keskellä päivää lumikengillä tai moottorikelkalla ja säästä ilta revontulille ja saunalle. Varaudu 25 asteen pakkaseen, sillä kylmimpinä öinä lämpötila laskee selvästi alle keskiarvon.',
+    'Hours between sunrise and sunset in the middle of each month. In December the sun does not rise at all, and in June it does not set.':
+        'Tunnit auringonnoususta auringonlaskuun kunkin kuukauden puolivälissä. Joulukuussa aurinko ei nouse lainkaan, ja kesäkuussa se ei laske.',
+    'If you come once and want everything, come in March. There is sun and firm snow in the day and a dark sky at night. The Finnish Meteorological Institute names March and early April as the best time for the northern lights.':
+        'Jos tulet kerran ja haluat kaiken, tule maaliskuussa. Päivällä on aurinkoa ja lunta, yöllä pimeä taivas. Ilmatieteen laitoksen mukaan maaliskuu ja huhtikuun alku ovat parasta revontuliaikaa.',
+    'In the last days of August you can see the first northern lights of the season.':
+        'Elokuun viimeisinä päivinä voit nähdä syksyn ensimmäiset revontulet.',
+    'It suits you if you want to rest: a fire, a sauna, a book, and northern lights when the sky clears. If you want winter activities, wait until December or later.':
+        'Marraskuu sopii sinulle, jos haluat levätä: takkatuli, sauna, kirja ja revontulet, kun taivas selkenee. Jos haluat talviaktiviteetteja, tule vasta joulukuussa tai myöhemmin.',
+    'The other month that has a bit of everything. The fells turn red and orange, usually in the first half of the month, and the nights are dark enough for northern lights. You can hike in the day and watch the sky in the evening.':
+        'Toinen kuukausi, jossa on vähän kaikkea. Tunturit värjäytyvät punaisiksi ja oransseiksi, yleensä kuun alkupuolella, ja yöt ovat jo tarpeeksi pimeitä revontulille. Päivällä voit vaeltaa ja illalla katsella taivasta.',
+    'Photo to come':
+        'Kuva puuttuu',
+    'Spring by the calendar, winter on the fells. The sun is warm, the snow carries you and you can ski without a track.':
+        'Kalenterissa kevät, tuntureilla talvi. Aurinko lämmittää, hanki kantaa ja voit hiihtää ilman latua.',
+    'Still summer in the day, but the mosquitoes disappear and the evenings turn dark. This is the easiest month for long walks and for fishing.':
+        'Päivällä on vielä kesä, mutta hyttyset katoavat ja illat pimenevät. Tämä on helpoin kuukausi pitkille vaelluksille ja kalastukseen.',
+    'Take a husky ride or a snowmobile trip in the daylight. The snow is still soft, so you need skis or snowshoes to leave the tracks.':
+        'Lähde valoisaan aikaan huskyajelulle tai moottorikelkkaretkelle. Lumi on vielä pehmeää, joten urien ulkopuolella tarvitset sukset tai lumikengät.',
+    'Tell us what you want to see and do. We will tell you honestly when to come, and we can arrange ice fishing, ski trips, husky rides, a visit to a reindeer farm or a private chef.':
+        'Kerro, mitä haluat nähdä ja tehdä. Sanomme suoraan, milloin kannattaa tulla. Voimme järjestää pilkkimistä, hiihtoretkiä, huskyajeluja, porotilavierailun tai yksityisen kokin.',
+    'Temperatures are averages for 1991–2020 from the Finnish Meteorological Institute. Trail and ice conditions follow':
+        'Lämpötilat ovat Ilmatieteen laitoksen keskiarvoja vuosilta 1991–2020. Polkujen ja jään tiedot perustuvat lähteeseen',
+    'The colours last only a week or two and nobody can promise the exact dates. The boat to Malla stops towards the end of the month.':
+        'Ruska kestää vain viikon tai kaksi, eikä kukaan voi luvata tarkkoja päiviä. Mallan vene lopettaa kuun loppupuolella.',
+    'The dark, long evenings are good for northern lights before the lake freezes over. Come for the sky and the quiet.':
+        'Pitkät, pimeät illat sopivat revontulille, ennen kuin järvi jäätyy. Tule taivaan ja hiljaisuuden takia.',
+    'Short days, and perhaps not yet enough snow to light up the landscape or to ski on.':
+        'Päivät ovat lyhyitä, eikä lunta ole välttämättä vielä niin paljon, että se valaisisi maiseman tai riittäisi hiihtoon.',
+    'The first week or two still has dark nights for northern lights. After that the nights are too light.':
+        'Ensimmäisen viikon tai kahden aikana yöt ovat vielä tarpeeksi pimeitä revontulille. Sen jälkeen ne ovat liian valoisia.',
+    'The month for hiking. The trail to the top of Saana is 4.3 km each way and takes four to six hours there and back.':
+        'Vaelluksen kuukausi. Polku Saanan huipulle on 4,3 kilometriä suuntaansa, ja edestakaiseen matkaan menee neljästä kuuteen tuntia.',
+    'The most difficult month to recommend. Early May can still give you good skiing. From the middle of the month the snow is too soft to ski on and the ground too wet to walk on.':
+        'Vaikein kuukausi suositella. Toukokuun alussa voi vielä hiihtää hyvin. Kuun puolivälistä lumi on liian pehmeää hiihtoon ja maa liian märkää kävelyyn.',
+    'The polar night begins on 1 December. It is not black. For a few hours around noon the snow turns blue and the top of Saana pink, and by three in the afternoon it is night.':
+        'Kaamos alkaa 1. joulukuuta. Se ei ole mustaa. Keskipäivän tienoilla lumi on muutaman tunnin sinistä ja Saanan laki vaaleanpunainen, ja kolmelta iltapäivällä on yö.',
+    'The ski tracks are maintained from the beginning of March. Ski, fish through the ice or cross the frozen lake to the point where Finland, Sweden and Norway meet.':
+        'Latuja hoidetaan maaliskuun alusta. Hiihdä, pilki tai ylitä jäätynyt järvi Kolmen valtakunnan rajapyykille, jossa Suomi, Ruotsi ja Norja kohtaavat.',
+    'The sun comes back around 12 January. Until then you get a few hours of blue and pink light around noon.':
+        'Aurinko palaa noin 12. tammikuuta. Siihen asti keskipäivän tienoilla on muutama tunti sinistä ja vaaleanpunaista valoa.',
+    'This is the same fell, Saana, in four different months. Below you will find every month of the year: how light and how cold it is, what is on the ground and what you can do. The photos are our own, and the figures are from Kilpisjärvi.':
+        'Sama tunturi, Saana, neljänä eri kuukautena. Alla on vuoden jokainen kuukausi: miten valoisaa ja kylmää on, millainen maasto on ja mitä voit tehdä. Kuvat ovat omiamme, ja luvut ovat Kilpisjärveltä.',
+    'Winter and summer meet here. The ice on Lake Kilpisjärvi usually breaks up around the middle of June, and there can still be snow on the slopes of Saana at Midsummer.':
+        'Talvi ja kesä kohtaavat. Kilpisjärven jäät lähtevät yleensä kesäkuun puolivälin tienoilla, ja Saanan rinteillä voi olla lunta vielä juhannuksena.',
+    'You can take the boat to Malla and walk to the point where three countries meet. Bring something against mosquitoes. They are here from Midsummer until about the middle of August.':
+        'Voit mennä veneellä Mallaan ja kävellä Kolmen valtakunnan rajapyykille. Ota mukaan hyttyskarkotetta. Hyttysiä on juhannuksesta noin elokuun puoliväliin.',
+    'You can walk at midnight in full sun. Keep to the trails near the village, because higher up the snow and the streams can stop you. There are no northern lights until autumn.':
+        'Voit kävellä keskiyöllä täydessä auringossa. Pysy kylän lähipoluilla, koska ylempänä lumi ja purot voivat pysäyttää sinut. Revontulia ei näy ennen syksyä.',
+    'Lapland month by month: light, weather and what to do':
+        'Lappi kuukausi kerrallaan: valo, sää ja tekeminen',
+    'What Lapland looks like in every month of the year: hours of daylight, average temperatures, snow, northern lights and what you can do in Kilpisjärvi.':
+        'Millaista Lapissa on vuoden jokaisena kuukautena: päivän pituus, keskilämpötilat, lumi, revontulet ja se, mitä Kilpisjärvellä voi tehdä.',
+    '+3 to +9 °C':
+        '+3…+9 °C',
+    '+4 to +12 °C':
+        '+4…+12 °C',
+    '+7 to +14 °C':
+        '+7…+14 °C',
+    '+8 to +16 °C':
+        '+8…+16 °C',
+    '−1 to +6 °C':
+        '−1…+6 °C',
+    '−10 to −3 °C':
+        '−10…−3 °C',
+    '−14 to −4 °C':
+        '−14…−4 °C',
+    '−15 to −6 °C':
+        '−15…−6 °C',
+    '−17 to −8 °C':
+        '−17…−8 °C',
+    '−3 to +2 °C':
+        '−3…+2 °C',
+    '−8 to +1 °C':
+        '−8…+1 °C',
+    'January':
+        'Tammikuu',
+    'February':
+        'Helmikuu',
+    'March':
+        'Maaliskuu',
+    'April':
+        'Huhtikuu',
+    'May':
+        'Toukokuu',
+    'June':
+        'Kesäkuu',
+    'July':
+        'Heinäkuu',
+    'August':
+        'Elokuu',
+    'October':
+        'Lokakuu',
+    'November':
+        'Marraskuu',
+    'December':
+        'Joulukuu',
 }.items()})
