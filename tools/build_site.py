@@ -24,7 +24,7 @@ B = {  # uploaded assets
     'i_night_d': '25bd9b2cb4654ab6ca165cf59a204e32', 'i_night_m': '5877997b3a7941c883712d18741956ee',
 }
 
-LIVE = 'https://www.youtube.com/@laplandwhispers/live'
+LIVE = '/live'  # functions/live.js
 SCRIM = 'linear-gradient(to top, rgba(6,10,16,0.86) 0%, rgba(6,10,16,0.56) 34%, rgba(6,10,16,0.2) 70%, rgba(6,10,16,0) 100%)'
 CAP_PAD = 'clamp(88px, 10vw, 150px) var(--pad) clamp(22px, 2.4vw, 34px)'
 LABEL = 'font-size: 13px; font-weight: 500; letter-spacing: 0.03em; font-variant-numeric: tabular-nums; color: var(--glow)'
