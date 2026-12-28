@@ -83,8 +83,18 @@
     film.addEventListener('ended', function () { if (stage.classList.contains('sounding')) quiet(); });
   }
 
-  // Live camera: ask our own server whether it is on air. YouTube loads only when the visitor presses play.
-  var live = document.querySelector('.live');
+  // Live camera: ask our own server whether it is on air. YouTube loads only when the visitor opens the live view.
+  // Every link to #live starts the picture at once, also from the other pages. Until the answer is in, or if
+  // the picture may not play here, the button is a plain link to /live, which opens the broadcast on YouTube.
+  var live = document.querySelector('.live'), start = null, asked = 0;
+  try { if (live && location.hash === '#live' && sessionStorage.getItem('live') === '1') asked = Date.now(); sessionStorage.removeItem('live'); } catch (e) {}
+  Array.prototype.forEach.call(document.querySelectorAll('a[href$="#live"]'), function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+      if (!live) { try { sessionStorage.setItem('live', '1'); } catch (x) {} return; }
+      if (start) { e.preventDefault(); start(); } else asked = Date.now();
+    });
+  });
   if (document.querySelector('[data-live]') && window.fetch) {
     fetch('/api/live').then(function (r) { return r.ok ? r.json() : {}; }).then(function (s) {
       if (!s.live) return;
@@ -99,21 +109,27 @@
       var go = live.querySelector('.live-go');
       go.querySelector('[data-out]').hidden = true; go.querySelector('[data-here]').hidden = false;
       go.setAttribute('role', 'button');
+      start = function () {
+        if (!live.classList.contains('on')) {
+          var f = document.createElement('iframe');
+          f.title = live.getAttribute('aria-label');
+          f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+          f.referrerPolicy = 'strict-origin-when-cross-origin';
+          f.src = 'https://www.youtube-nocookie.com/embed/' + s.id + '?autoplay=1&mute=1&playsinline=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
+          // YouTube sometimes starts a long broadcast hours back: ask for its newest moment.
+          f.addEventListener('load', function () {
+            var now = function () { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'seekTo', args: [1e9, true] }), 'https://www.youtube-nocookie.com'); };
+            setTimeout(now, 1500); setTimeout(now, 5000);
+          });
+          live.classList.add('on'); live.textContent = ''; live.appendChild(f); f.focus({ preventScroll: true });
+        }
+        live.scrollIntoView({ block: 'start' });
+      };
       go.addEventListener('click', function (e) {
         if (e.metaKey || e.ctrlKey || e.shiftKey) return;
-        e.preventDefault();
-        var f = document.createElement('iframe');
-        f.title = live.getAttribute('aria-label');
-        f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
-        f.referrerPolicy = 'strict-origin-when-cross-origin';
-        f.src = 'https://www.youtube-nocookie.com/embed/' + s.id + '?autoplay=1&mute=1&playsinline=1&rel=0&enablejsapi=1&origin=' + encodeURIComponent(location.origin);
-        // YouTube sometimes starts a long broadcast hours back: ask for its newest moment.
-        f.addEventListener('load', function () {
-          var now = function () { f.contentWindow.postMessage(JSON.stringify({ event: 'command', func: 'seekTo', args: [1e9, true] }), 'https://www.youtube-nocookie.com'); };
-          setTimeout(now, 1500); setTimeout(now, 5000);
-        });
-        live.classList.add('on'); live.textContent = ''; live.appendChild(f); f.focus();
+        e.preventDefault(); start();
       });
+      if (Date.now() - asked < 8000) start();   // a late answer must not move a visitor who has read on
     }).catch(function () {});
   }
 
